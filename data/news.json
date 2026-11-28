@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:56:13.435Z",
+  "updatedAt": "2026-11-28T22:02:21.694Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,31 +52,251 @@
       "category": "ai"
     }
   ],
-  "itemCount": 159,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 169,
+  "errors": [],
   "items": [
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
+      "summary": "6 points, 1 comments",
+      "publishedAt": "2026-11-28T21:47:13.000Z"
+    },
     {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "link": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "summary": "TVs can be a lot of money. Make them look their best. It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it…",
-      "publishedAt": "2026-11-28T13:00:00.000Z"
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "summary": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and G…",
+      "publishedAt": "2026-11-28T21:15:00.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "publishedAt": "2026-11-28T20:45:00.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "link": "https://scriptor-pro.github.io/luciole-mono/",
-      "summary": "29 points, 15 comments",
-      "publishedAt": "2026-11-28T12:50:15.000Z"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
+      "summary": "80 points, 31 comments",
+      "publishedAt": "2026-11-28T20:19:37.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in b…",
+      "publishedAt": "2026-11-28T20:15:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "142 points, 98 comments",
+      "publishedAt": "2026-11-28T20:07:37.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "People are pissed about Shrek 5’s new look",
+      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dr…",
+      "publishedAt": "2026-11-28T20:04:57.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Language Modeling Is Compression [pdf]",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "summary": "27 points, 5 comments",
+      "publishedAt": "2026-11-28T20:03:12.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "summary": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup o…",
+      "publishedAt": "2026-11-28T19:15:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn…",
+      "publishedAt": "2026-11-28T19:02:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "summary": "30 points, 23 comments",
+      "publishedAt": "2026-11-28T18:57:47.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui…",
+      "publishedAt": "2026-11-28T18:54:58.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "summary": "The aptly titled SharePower comes in four colors, including a crystal pink option. | Image: Nimble Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Ama…",
+      "publishedAt": "2026-11-28T18:15:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "5.0 Earthquake West of LA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "summary": "102 points, 43 comments",
+      "publishedAt": "2026-11-28T17:53:53.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Moratorium",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "summary": "435 points, 110 comments",
+      "publishedAt": "2026-11-28T17:53:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Patrick Collison you are wrong about street furniture!",
+      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "summary": "137 points, 106 comments",
+      "publishedAt": "2026-11-28T17:49:13.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "publishedAt": "2026-11-28T17:46:47.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea…",
+      "publishedAt": "2026-11-28T17:45:40.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "summary": "The Pixel 11 Pro can now be had starting at $749, which is a far more approachable price. | Photo: David Imel / The Verge Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are g…",
+      "publishedAt": "2026-11-28T17:15:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Computer Disease (2020)",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "156 points, 56 comments",
+      "publishedAt": "2026-11-28T17:12:25.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "publishedAt": "2026-11-28T16:43:39.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "summary": "The Xteink X4 Classic has been a popular product during Black Friday. | Photo: Andrew Liszewski / The Verge We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to s…",
+      "publishedAt": "2026-11-28T16:17:05.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, whic…",
+      "publishedAt": "2026-11-28T16:04:47.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM t…",
+      "publishedAt": "2026-11-28T16:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "448 points, 163 comments",
+      "publishedAt": "2026-11-28T15:55:54.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "summary": "137 points, 52 comments",
+      "publishedAt": "2026-11-28T14:52:45.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "publishedAt": "2026-11-28T14:00:00.000Z"
     },
     {
       "source": "Ars Technica",
@@ -93,7 +313,7 @@
       "category": "general",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "summary": "36 points, 17 comments",
+      "summary": "234 points, 69 comments",
       "publishedAt": "2026-11-28T11:57:04.000Z"
     },
     {
@@ -102,7 +322,7 @@
       "category": "general",
       "title": "Audible removes download option for purchased audiobooks",
       "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "28 points, 9 comments",
+      "summary": "868 points, 367 comments",
       "publishedAt": "2026-11-28T11:51:27.000Z"
     },
     {
@@ -111,16 +331,16 @@
       "category": "general",
       "title": "Farewell",
       "link": "https://github.com/p-e-w/heretic/issues/601",
-      "summary": "333 points, 122 comments",
+      "summary": "948 points, 386 comments",
       "publishedAt": "2026-11-28T11:42:26.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Claude Code sabotage: preliminary benchmarking",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "89 points, 30 comments",
+      "summary": "855 points, 301 comments",
       "publishedAt": "2026-11-28T10:37:40.000Z"
     },
     {
@@ -131,15 +351,6 @@
       "link": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
       "publishedAt": "2026-11-28T10:08:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Diablo II",
-      "link": "https://www.filfre.net/2026/11/diablo-ii/",
-      "summary": "42 points, 12 comments",
-      "publishedAt": "2026-11-28T09:54:19.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -156,53 +367,8 @@
       "category": "general",
       "title": "Knuth: Moratorium on Error Reports",
       "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "summary": "223 points, 113 comments",
+      "summary": "516 points, 245 comments",
       "publishedAt": "2026-11-28T03:49:21.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "summary": "The M5-powered MacBook Air is $300 off in both size configurations for Black Friday. | Photo: Antonio G. Di Benedetto / The Verge If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 i…",
-      "publishedAt": "2026-11-28T03:30:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The absolute best Black Friday deals you can still get",
-      "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and…",
-      "publishedAt": "2026-11-28T03:28:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "summary": "440 points, 117 comments",
-      "publishedAt": "2026-11-28T03:19:20.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "The translucent Beats Studio Buds Plus are down to $89.95, matching their lowest price to date. | Photo: Chris Welch / The Verge Between holiday travel, gifts, and the rising cost of just about everything, expenses can q…",
-      "publishedAt": "2026-11-28T01:30:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced…",
-      "publishedAt": "2026-11-28T00:02:49.000Z"
     },
     {
       "source": "Simon Willison",
@@ -214,78 +380,6 @@
       "publishedAt": "2026-11-27T23:57:17.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-      "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "summary": "The MacBook Pro with PROLED XDR has hit a new low price just a few months after release. | Photo: Antonio G. Di Benedetto / The Verge Black Friday is entering the evening, which means one of the best times of the year to…",
-      "publishedAt": "2026-11-27T23:53:19.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-      "summary": "The Eufy Omni C28 has dropped to a new low of $379.99 for Black Friday. | Photo: Jennifer Pattison Tuohy / The Verge Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now…",
-      "publishedAt": "2026-11-27T23:32:17.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-      "link": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-      "summary": "The fan-favorite folding design returns with the comfortable, slightly improved XM4C headphones. | Photo: John Higgins / The Verge Instead of purely looking forward with its headphone designs, Sony went back to its popul…",
-      "publishedAt": "2026-11-27T23:32:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "link": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "summary": "Yooka-Laylee and the Impossible Lair: Definitive Edition | Image: Playtronic Games Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, S…",
-      "publishedAt": "2026-11-27T23:30:32.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-      "summary": "Blade Runner 2049 looks fantastic, even if you pick up the 1080p Blu-ray version. | Image: Alcon Entertainment No shade to those who love their subscription services, but viewing physical movies is a time-honored traditi…",
-      "publishedAt": "2026-11-27T23:30:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "480 points, 173 comments",
-      "publishedAt": "2026-11-27T23:06:29.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "link": "https://tabernet.es/",
-      "summary": "169 points, 58 comments",
-      "publishedAt": "2026-11-27T23:00:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "link": "https://github.com/convex/convex-backend-skill/issues/64",
-      "summary": "334 points, 110 comments",
-      "publishedAt": "2026-11-27T18:02:45.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -295,15 +389,6 @@
       "publishedAt": "2026-11-27T17:05:37.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "link": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "summary": "558 points, 307 comments",
-      "publishedAt": "2026-11-27T15:40:31.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -311,15 +396,6 @@
       "link": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM re…",
       "publishedAt": "2026-11-27T14:36:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "summary": "107 points, 29 comments",
-      "publishedAt": "2026-11-27T13:30:20.000Z"
     },
     {
       "source": "Ars Technica",
@@ -394,6 +470,15 @@
       "publishedAt": "2026-11-26T19:31:50.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "summary": "15 points, 0 comments",
+      "publishedAt": "2026-11-26T18:25:21.000Z"
+    },
+    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -401,15 +486,6 @@
       "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
       "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
       "publishedAt": "2026-11-26T18:00:29.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Balatro Timeline",
-      "link": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "summary": "443 points, 130 comments",
-      "publishedAt": "2026-11-26T17:20:27.000Z"
     },
     {
       "source": "TechCrunch",
@@ -437,15 +513,6 @@
       "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
       "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pit…",
       "publishedAt": "2026-11-26T15:09:31.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Signals",
-      "link": "https://www.quarter--mile.com/Signals",
-      "summary": "28 points, 20 comments",
-      "publishedAt": "2026-11-26T14:00:05.000Z"
     },
     {
       "source": "Ars Technica",
@@ -502,15 +569,6 @@
       "publishedAt": "2026-11-26T05:08:46.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Sydney Fire Ant Infestation",
-      "link": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-      "summary": "77 points, 48 comments",
-      "publishedAt": "2026-11-26T01:33:02.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -536,6 +594,15 @@
       "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
       "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
       "publishedAt": "2026-11-25T22:36:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Rødhals Man: a life at the end of the Mesolithic world",
+      "link": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+      "summary": "15 points, 0 comments",
+      "publishedAt": "2026-11-25T21:27:55.000Z"
     },
     {
       "source": "Ars Technica",
@@ -691,15 +758,6 @@
       "publishedAt": "2026-11-25T17:00:00.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "WhatsApp now lets you schedule messages in group and individual chats",
-      "link": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
-      "summary": "Users can schedule messages from 10 minutes later to after 14 days.",
-      "publishedAt": "2026-11-25T16:57:51.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -712,10 +770,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "What Is the Metabolism-First Theory for the Origin of Life?",
-      "link": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
-      "summary": "42 points, 8 comments",
-      "publishedAt": "2026-11-25T16:41:41.000Z"
+      "title": "How Old Electromechanical Pinball Machines Work",
+      "link": "https://how-old-pinball-machines-work.mattmakai.com/",
+      "summary": "44 points, 12 comments",
+      "publishedAt": "2026-11-25T16:39:24.000Z"
     },
     {
       "source": "Ars Technica",
@@ -736,24 +794,6 @@
       "publishedAt": "2026-11-25T15:35:17.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "summary": "474 points, 303 comments",
-      "publishedAt": "2026-11-25T15:16:53.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
-      "link": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-      "summary": "The disruption comes at a particularly bad time for the insurance giant, as millions of Americans prepare to travel for the Thanksgiving holiday weekend.",
-      "publishedAt": "2026-11-25T15:08:37.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -770,24 +810,6 @@
       "link": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
       "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
       "publishedAt": "2026-11-25T14:29:43.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Todoist confirms 6% of customers’ details were stolen in data breach",
-      "link": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
-      "summary": "Todoist said a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates.",
-      "publishedAt": "2026-11-25T14:20:28.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "publishedAt": "2026-11-25T14:10:18.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -817,6 +839,15 @@
       "publishedAt": "2026-11-25T06:20:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "summary": "44 points, 14 comments",
+      "publishedAt": "2026-11-25T02:06:32.000Z"
+    },
+    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -833,15 +864,6 @@
       "link": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
       "summary": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
       "publishedAt": "2026-11-24T22:50:11.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "link": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "summary": "186 points, 25 comments",
-      "publishedAt": "2026-11-24T18:10:45.000Z"
     },
     {
       "source": "Simon Willison",
@@ -862,13 +884,13 @@
       "publishedAt": "2026-11-24T16:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Swapping Jolt's sorted collections to a B+tree",
-      "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-      "summary": "12 points, 3 comments",
-      "publishedAt": "2026-11-24T14:06:58.000Z"
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "publishedAt": "2026-11-24T13:07:53.000Z"
     },
     {
       "source": "OpenAI",
@@ -1006,15 +1028,6 @@
       "publishedAt": "2026-11-23T21:20:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "QCon San Francisco 2026: Securing AI Agents in Production",
-      "link": "https://www.infoq.com/news/2026/11/qcon-ai-agent-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "At QCon San Francisco, Google's Amanda Walker framed AI agents as an insider-risk problem operating at machine speed, and described identity, credential and containment patterns for running them safely in production. By…",
-      "publishedAt": "2026-11-23T20:00:00.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1022,6 +1035,15 @@
       "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "publishedAt": "2026-11-23T17:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "publishedAt": "2026-11-23T16:59:40.000Z"
     },
     {
       "source": "OpenAI",
@@ -1105,15 +1127,6 @@
       "publishedAt": "2026-11-20T10:00:00.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "llm-gemini 0.38.1",
-      "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm…",
-      "publishedAt": "2026-11-20T03:01:57.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1195,6 +1208,24 @@
       "publishedAt": "2026-11-19T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "summary": "",
+      "publishedAt": "2026-11-18T21:35:43.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Genie 4 is now available",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "summary": "",
+      "publishedAt": "2026-11-18T18:13:42.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1249,6 +1280,15 @@
       "publishedAt": "2026-11-16T14:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "summary": "",
+      "publishedAt": "2026-11-12T18:00:50.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1276,6 +1316,15 @@
       "publishedAt": "2026-11-11T16:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "publishedAt": "2026-11-11T15:00:15.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1294,6 +1343,15 @@
       "publishedAt": "2026-11-10T19:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini 4 Carbon is now available",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "summary": "",
+      "publishedAt": "2026-11-10T16:03:47.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1310,6 +1368,33 @@
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
       "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
       "publishedAt": "2026-11-10T13:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "publishedAt": "2026-11-10T12:02:28.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Opening the datasets behind our AI weather models",
+      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "publishedAt": "2026-11-10T11:13:04.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "publishedAt": "2026-11-09T19:51:47.000Z"
     },
     {
       "source": "Anthropic",
