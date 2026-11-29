@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:02:21.694Z",
+  "updatedAt": "2026-11-29T06:03:34.055Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -59,10 +59,109 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "link": "https://trost.co/venndetta/",
-      "summary": "6 points, 1 comments",
-      "publishedAt": "2026-11-28T21:47:13.000Z"
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "5 points, 0 comments",
+      "publishedAt": "2026-11-29T05:43:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "link": "https://github.com/petabyt/clanker-rkqemu",
+      "summary": "9 points, 0 comments",
+      "publishedAt": "2026-11-29T04:52:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
+      "summary": "10 points, 2 comments",
+      "publishedAt": "2026-11-29T03:42:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "summary": "154 points, 42 comments",
+      "publishedAt": "2026-11-29T02:24:23.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "summary": "39 points, 13 comments",
+      "publishedAt": "2026-11-29T01:14:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Cryptography Incident Review Group",
+      "link": "https://cirg.org/",
+      "summary": "43 points, 11 comments",
+      "publishedAt": "2026-11-29T01:10:45.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Almost every great Black Friday deal is still available",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn…",
+      "publishedAt": "2026-11-29T00:29:18.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
+      "summary": "54 points, 16 comments",
+      "publishedAt": "2026-11-29T00:09:06.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "publishedAt": "2026-11-28T22:28:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "268 points, 112 comments",
+      "publishedAt": "2026-11-28T22:12:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "summary": "263 points, 160 comments",
+      "publishedAt": "2026-11-28T21:41:36.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "summary": "90 points, 12 comments",
+      "publishedAt": "2026-11-28T21:17:51.000Z"
     },
     {
       "source": "The Verge",
@@ -88,7 +187,7 @@
       "category": "general",
       "title": "Show HN: I made a tiny live replica of SFO",
       "link": "https://tinysfo.com/",
-      "summary": "80 points, 31 comments",
+      "summary": "395 points, 120 comments",
       "publishedAt": "2026-11-28T20:19:37.000Z"
     },
     {
@@ -106,7 +205,7 @@
       "category": "general",
       "title": "Gmail \"Send as\" ends January 2027",
       "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "summary": "142 points, 98 comments",
+      "summary": "360 points, 206 comments",
       "publishedAt": "2026-11-28T20:07:37.000Z"
     },
     {
@@ -119,15 +218,6 @@
       "publishedAt": "2026-11-28T20:04:57.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "summary": "27 points, 5 comments",
-      "publishedAt": "2026-11-28T20:03:12.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -135,24 +225,6 @@
       "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
       "summary": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup o…",
       "publishedAt": "2026-11-28T19:15:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn…",
-      "publishedAt": "2026-11-28T19:02:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "summary": "30 points, 23 comments",
-      "publishedAt": "2026-11-28T18:57:47.000Z"
     },
     {
       "source": "The Verge",
@@ -176,28 +248,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "5.0 Earthquake West of LA",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "summary": "102 points, 43 comments",
+      "summary": "183 points, 111 comments",
       "publishedAt": "2026-11-28T17:53:53.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Moratorium",
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "summary": "435 points, 110 comments",
-      "publishedAt": "2026-11-28T17:53:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Patrick Collison you are wrong about street furniture!",
-      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-      "summary": "137 points, 106 comments",
-      "publishedAt": "2026-11-28T17:49:13.000Z"
     },
     {
       "source": "TechCrunch",
@@ -232,7 +286,7 @@
       "category": "general",
       "title": "Computer Disease (2020)",
       "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "156 points, 56 comments",
+      "summary": "230 points, 88 comments",
       "publishedAt": "2026-11-28T17:12:25.000Z"
     },
     {
@@ -275,19 +329,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Silently degrading the model's capabilities IS sabotage",
+      "title": "Silently degrading the model's capabilities is sabotage",
       "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "summary": "448 points, 163 comments",
+      "summary": "764 points, 309 comments",
       "publishedAt": "2026-11-28T15:55:54.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "summary": "137 points, 52 comments",
-      "publishedAt": "2026-11-28T14:52:45.000Z"
     },
     {
       "source": "TechCrunch",
@@ -311,37 +356,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "summary": "234 points, 69 comments",
-      "publishedAt": "2026-11-28T11:57:04.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Audible removes download option for purchased audiobooks",
       "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "868 points, 367 comments",
+      "summary": "1261 points, 474 comments",
       "publishedAt": "2026-11-28T11:51:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Farewell",
-      "link": "https://github.com/p-e-w/heretic/issues/601",
-      "summary": "948 points, 386 comments",
-      "publishedAt": "2026-11-28T11:42:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "855 points, 301 comments",
-      "publishedAt": "2026-11-28T10:37:40.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -362,13 +380,13 @@
       "publishedAt": "2026-11-28T06:47:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Knuth: Moratorium on Error Reports",
-      "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "summary": "516 points, 245 comments",
-      "publishedAt": "2026-11-28T03:49:21.000Z"
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!…",
+      "publishedAt": "2026-11-28T06:28:23.000Z"
     },
     {
       "source": "Simon Willison",
@@ -443,6 +461,15 @@
       "publishedAt": "2026-11-27T00:26:17.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "summary": "42 points, 6 comments",
+      "publishedAt": "2026-11-26T21:08:12.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -468,15 +495,6 @@
       "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
       "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
       "publishedAt": "2026-11-26T19:31:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "summary": "15 points, 0 comments",
-      "publishedAt": "2026-11-26T18:25:21.000Z"
     },
     {
       "source": "Ars Technica",
@@ -596,15 +614,6 @@
       "publishedAt": "2026-11-25T22:36:45.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Rødhals Man: a life at the end of the Mesolithic world",
-      "link": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
-      "summary": "15 points, 0 comments",
-      "publishedAt": "2026-11-25T21:27:55.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -621,6 +630,15 @@
       "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
       "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
       "publishedAt": "2026-11-25T20:56:44.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Guitar Hero, but for Hand Bells",
+      "link": "https://dingdonghero.com",
+      "summary": "6 points, 1 comments",
+      "publishedAt": "2026-11-25T20:05:04.000Z"
     },
     {
       "source": "TechCrunch",
@@ -731,15 +749,6 @@
       "publishedAt": "2026-11-25T17:33:30.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "X’s latest update for creators focuses on vertical video",
-      "link": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
-      "publishedAt": "2026-11-25T17:28:29.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -765,15 +774,6 @@
       "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
       "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
       "publishedAt": "2026-11-25T16:47:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "How Old Electromechanical Pinball Machines Work",
-      "link": "https://how-old-pinball-machines-work.mattmakai.com/",
-      "summary": "44 points, 12 comments",
-      "publishedAt": "2026-11-25T16:39:24.000Z"
     },
     {
       "source": "Ars Technica",
@@ -821,6 +821,15 @@
       "publishedAt": "2026-11-25T13:57:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Optimizing Rustc's next trait solver",
+      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "summary": "70 points, 1 comments",
+      "publishedAt": "2026-11-25T13:23:58.000Z"
+    },
+    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -842,10 +851,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "summary": "44 points, 14 comments",
-      "publishedAt": "2026-11-25T02:06:32.000Z"
+      "title": "The Rise of Low Precision Floating Point",
+      "link": "https://arxiv.org/abs/2611.00301",
+      "summary": "13 points, 1 comments",
+      "publishedAt": "2026-11-25T00:17:54.000Z"
     },
     {
       "source": "Simon Willison",
@@ -1107,15 +1116,6 @@
       "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
       "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking go…",
       "publishedAt": "2026-11-20T19:21:49.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Quoting Levent Alpöge",
-      "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time,…",
-      "publishedAt": "2026-11-20T16:30:48.000Z"
     },
     {
       "source": "OpenAI",
