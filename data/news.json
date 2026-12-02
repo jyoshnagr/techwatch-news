@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:16:31.053Z",
+  "updatedAt": "2026-12-02T07:36:35.791Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,278 +52,647 @@
       "category": "ai"
     }
   ],
-  "itemCount": 170,
+  "itemCount": 165,
   "errors": [],
   "items": [
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
+      "source": "TechCrunch",
+      "color": "#0aa860",
       "category": "general",
-      "title": "Hetzner Inference API",
-      "link": "https://www.hetzner.com/ai/inference-api/",
-      "summary": "14 points, 3 comments",
-      "publishedAt": "2026-12-01T08:51:47.000Z"
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+      "publishedAt": "2026-12-02T07:00:00.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Bob's Company",
-      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "summary": "5 points, 0 comments",
-      "publishedAt": "2026-12-01T08:46:34.000Z"
+      "title": "Cognitive Surrender – Addyosmani.com",
+      "link": "https://addyosmani.com/blog/cognitive-surrender/",
+      "summary": "76 points, 48 comments",
+      "publishedAt": "2026-12-02T03:58:22.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "TinyGo 0.45.0 Released",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "summary": "95 points, 10 comments",
+      "publishedAt": "2026-12-02T03:49:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "OpenMono: The open-source mono font",
+      "link": "https://openmono.com/",
+      "summary": "116 points, 35 comments",
+      "publishedAt": "2026-12-02T02:50:06.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "link": "https://github.com/Vinay-Umrethe/heretic",
+      "summary": "125 points, 13 comments",
+      "publishedAt": "2026-12-02T02:30:49.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "summary": "234 points, 157 comments",
+      "publishedAt": "2026-12-02T00:52:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Finding your ISP router's credentials",
+      "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "summary": "79 points, 29 comments",
+      "publishedAt": "2026-12-02T00:08:29.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this Decemb…",
+      "publishedAt": "2026-12-01T23:59:01.000Z"
     },
     {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "publishedAt": "2026-12-01T08:30:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "C++ Needs to Catch Up, and Fast",
-      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "summary": "30 points, 13 comments",
-      "publishedAt": "2026-12-01T08:18:00.000Z"
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "publishedAt": "2026-12-01T23:45:58.000Z"
     },
     {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "publishedAt": "2026-12-01T08:00:00.000Z"
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "publishedAt": "2026-12-01T23:25:16.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "datasette 1.0a46",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release:…",
+      "publishedAt": "2026-12-01T23:08:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Warren Buffett has died",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "1661 points, 625 comments",
+      "publishedAt": "2026-12-01T23:04:12.000Z"
     },
     {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "Eight Sleep offers free replacements after update disables some of its older devices",
-      "link": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
-      "publishedAt": "2026-12-01T06:54:40.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Pegasus spyware maker registers as a Canadian lobby",
-      "link": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
-      "summary": "91 points, 17 comments",
-      "publishedAt": "2026-12-01T06:46:14.000Z"
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+      "publishedAt": "2026-12-01T23:00:00.000Z"
     },
     {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
-      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "summary": "During Cyber Monday, you can get the award-winning Sony Bravia 8 II OLED for over 30 percent off. | Photo by John Higgins / The Verge Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the…",
-      "publishedAt": "2026-12-01T06:08:37.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-      "publishedAt": "2026-12-01T06:00:00.000Z"
+      "title": "Congress passed a giant infrastructure bill",
+      "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "summary": "Demonstrators block all entrances to the office of House Democratic Leader Hakeem Jeffries, urging him to vote against the Senate-passed Bipartisan American Affordability and Jobs Act, on November 30th, 2026. | Photo: An…",
+      "publishedAt": "2026-12-01T22:59:01.000Z"
     },
     {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
-      "title": "The best last-minute deals to grab for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure…",
-      "publishedAt": "2026-12-01T06:00:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
-      "summary": "The Bose QuietComfort Gen 2 in eye-catching rosewood mauve. | Photo: John Higgins / The Verge Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 ar…",
-      "publishedAt": "2026-12-01T03:12:56.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "link": "https://blog.cloudflare.com/open-clairic/",
-      "summary": "143 points, 31 comments",
-      "publishedAt": "2026-12-01T03:08:58.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
-      "link": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-      "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart W…",
-      "publishedAt": "2026-12-01T02:46:53.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Post-quantum cryptography is still safe",
-      "link": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "summary": "112 points, 16 comments",
-      "publishedAt": "2026-12-01T01:34:31.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
-      "summary": "Amazon’s Alexa Photo Frame just received its first discount. | Photo: Jennifer Pattison Tuohy / The Verge Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands o…",
-      "publishedAt": "2026-12-01T01:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "summary": "155 points, 93 comments",
-      "publishedAt": "2026-12-01T00:50:51.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-      "summary": "The SE 3 adds an always-on display to Apple’s budget-friendly wearable. | Photo: Amelia Holowaty Krales / The Verge Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm…",
-      "publishedAt": "2026-12-01T00:44:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-      "link": "https://retrocomputing.stackexchange.com/questions/15611",
-      "summary": "86 points, 24 comments",
-      "publishedAt": "2026-12-01T00:27:51.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
-      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "The Hoto 3.6V electric screwdriver kit makes household chores easier and a lot more fun. | Image: Hoto Between holiday travel, gifts, and the rising cost of almost everything, expenses can quickly add up this time of yea…",
-      "publishedAt": "2026-12-01T00:24:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "link": "https://adventofpuzzles.io/",
-      "summary": "220 points, 56 comments",
-      "publishedAt": "2026-12-01T00:01:11.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
-      "link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
-      "summary": "The 8BitDo Ultimate 2 in white. | Image: 8BitDo Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on…",
-      "publishedAt": "2026-12-01T00:00:00.000Z"
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arriv…",
+      "publishedAt": "2026-12-01T22:53:54.000Z"
     },
     {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "publishedAt": "2026-12-01T22:51:08.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events…",
+      "publishedAt": "2026-12-01T22:30:58.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from ear…",
+      "publishedAt": "2026-12-01T22:15:33.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lin…",
+      "publishedAt": "2026-12-01T21:53:09.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "link": "https://www.microcontroland.org/en/projet.html",
+      "summary": "44 points, 9 comments",
+      "publishedAt": "2026-12-01T21:47:47.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+      "publishedAt": "2026-12-01T21:34:28.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Best Buy is selling physical movies in stores again",
+      "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling…",
+      "publishedAt": "2026-12-01T21:33:49.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "publishedAt": "2026-12-01T21:31:12.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "publishedAt": "2026-12-01T21:21:33.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "publishedAt": "2026-12-01T21:21:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "link": "https://caveman.so/news/introducing-caveling-2-mini",
+      "summary": "120 points, 15 comments",
+      "publishedAt": "2026-12-01T21:20:01.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "publishedAt": "2026-12-01T21:10:04.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI…",
+      "publishedAt": "2026-12-01T21:07:43.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "summary": "Approach can also recycle material from ground-up concrete.",
+      "publishedAt": "2026-12-01T21:01:18.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "publishedAt": "2026-12-01T20:50:04.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensivel…",
+      "publishedAt": "2026-12-01T20:48:54.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and…",
+      "publishedAt": "2026-12-01T20:45:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "summary": "232 points, 81 comments",
+      "publishedAt": "2026-12-01T20:39:45.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Meta is launching a new app to help you find local events",
+      "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+      "summary": "Screenshots of Meta’s IRL app from its App Store listing. | Image: Meta Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your…",
+      "publishedAt": "2026-12-01T20:18:03.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "publishedAt": "2026-12-01T20:16:23.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "publishedAt": "2026-12-01T20:11:18.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "link": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent sys…",
+      "publishedAt": "2026-12-01T19:50:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "summary": "There are a variety of games on sale after Cyber Monday, including Star Wars Galactic Racer. | Image: Secret Mode Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Bl…",
+      "publishedAt": "2026-12-01T19:39:34.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "publishedAt": "2026-12-01T19:38:52.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Wrapped 2026: the annual app recaps are back again",
+      "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+      "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up…",
+      "publishedAt": "2026-12-01T19:17:51.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "publishedAt": "2026-12-01T19:17:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "ATProto's private data protocol is now in beta",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "summary": "305 points, 133 comments",
+      "publishedAt": "2026-12-01T19:07:37.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "summary": "New features are rolling out on Android starting today.",
+      "publishedAt": "2026-12-01T19:00:41.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "publishedAt": "2026-12-01T18:59:25.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "publishedAt": "2026-12-01T18:40:54.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "publishedAt": "2026-12-01T18:30:04.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "publishedAt": "2026-12-01T18:07:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "summary": "172 points, 105 comments",
+      "publishedAt": "2026-12-01T18:05:55.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "1351 points, 546 comments",
+      "publishedAt": "2026-12-01T17:52:30.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "publishedAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "publishedAt": "2026-12-01T17:32:56.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "publishedAt": "2026-12-01T17:15:52.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "publishedAt": "2026-12-01T17:15:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "summary": "229 points, 69 comments",
+      "publishedAt": "2026-12-01T17:06:27.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "publishedAt": "2026-12-01T17:01:46.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "publishedAt": "2026-12-01T16:58:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "summary": "559 points, 128 comments",
+      "publishedAt": "2026-12-01T16:55:20.000Z"
+    },
+    {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-01T16:30:00.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "publishedAt": "2026-12-01T16:15:38.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Josh Dunsterville",
+      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by S…",
+      "publishedAt": "2026-12-01T16:10:18.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "publishedAt": "2026-12-01T16:01:24.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "summary": "In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.",
+      "publishedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Cryptopocalypse",
+      "link": "https://www.argmin.net/p/cryptopocalypse",
+      "summary": "576 points, 307 comments",
+      "publishedAt": "2026-12-01T15:37:49.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "summary": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "publishedAt": "2026-12-01T15:18:24.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "publishedAt": "2026-12-01T15:14:44.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…",
+      "publishedAt": "2026-12-01T15:10:22.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Earth just spent a full week above 2° C of warming for the first time",
+      "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+      "summary": "A warming planet crosses a troubling new temperature milestone.",
+      "publishedAt": "2026-12-01T14:15:12.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+      "link": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - aut…",
+      "publishedAt": "2026-12-01T11:00:00.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+      "link": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez",
+      "publishedAt": "2026-12-01T10:08:00.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "datasette 1.0a45",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo…",
+      "publishedAt": "2026-12-01T00:04:32.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
       "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
       "summary": "\"We made our accounting folks extremely ecstatic.\"",
       "publishedAt": "2026-11-30T23:29:26.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-      "publishedAt": "2026-11-30T23:27:25.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
-      "link": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
-      "summary": "In the rain or in the snow, I got the funky Flow. I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived re…",
-      "publishedAt": "2026-11-30T23:10:39.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a gr…",
-      "publishedAt": "2026-11-30T23:06:28.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "summary": "255 points, 126 comments",
-      "publishedAt": "2026-11-30T23:00:42.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "summary": "405 points, 272 comments",
-      "publishedAt": "2026-11-30T22:58:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "link": "https://cirg.org/statements/1/",
-      "summary": "615 points, 317 comments",
-      "publishedAt": "2026-11-30T22:55:32.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Nine European gadgets worth gifting this holiday season",
-      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-      "publishedAt": "2026-11-30T22:40:40.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "link": "https://bel.belfortlabs.com/",
-      "summary": "175 points, 75 comments",
-      "publishedAt": "2026-11-30T22:27:19.000Z"
     },
     {
       "source": "Ars Technica",
@@ -344,15 +713,6 @@
       "publishedAt": "2026-11-30T22:07:30.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Writing a paper is no longer a signal",
-      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "summary": "224 points, 207 comments",
-      "publishedAt": "2026-11-30T21:27:13.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -360,33 +720,6 @@
       "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
       "summary": "(RED) Apple products return for World AIDS day.",
       "publishedAt": "2026-11-30T21:27:12.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "link": "https://usb2shell.com/",
-      "summary": "257 points, 111 comments",
-      "publishedAt": "2026-11-30T21:26:04.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "publishedAt": "2026-11-30T21:17:40.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-      "publishedAt": "2026-11-30T20:59:55.000Z"
     },
     {
       "source": "Ars Technica",
@@ -398,15 +731,6 @@
       "publishedAt": "2026-11-30T20:13:36.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "publishedAt": "2026-11-30T20:09:28.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -414,15 +738,6 @@
       "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowan…",
       "publishedAt": "2026-11-30T19:57:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "link": "https://www.crowdgpt.net/",
-      "summary": "445 points, 167 comments",
-      "publishedAt": "2026-11-30T19:48:01.000Z"
     },
     {
       "source": "Ars Technica",
@@ -443,33 +758,6 @@
       "publishedAt": "2026-11-30T19:38:05.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-      "publishedAt": "2026-11-30T19:14:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
-      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-      "summary": "186 points, 141 comments",
-      "publishedAt": "2026-11-30T18:56:37.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "summary": "240 points, 367 comments",
-      "publishedAt": "2026-11-30T18:49:06.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -479,42 +767,6 @@
       "publishedAt": "2026-11-30T18:28:09.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "The Star Wars: Starfighter teaser is finally here",
-      "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
-      "publishedAt": "2026-11-30T18:18:28.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-      "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-      "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
-      "publishedAt": "2026-11-30T17:39:34.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "publishedAt": "2026-11-30T17:28:24.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "publishedAt": "2026-11-30T17:22:08.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -522,96 +774,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "publishedAt": "2026-11-30T16:44:41.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
-      "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-      "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
-      "publishedAt": "2026-11-30T16:31:39.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "publishedAt": "2026-11-30T16:15:45.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
-      "link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
-      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
-      "publishedAt": "2026-11-30T16:05:58.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "publishedAt": "2026-11-30T15:59:45.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Most adults would rather quit social media than comply with digital ID age checks",
-      "link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.",
-      "publishedAt": "2026-11-30T15:57:46.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "publishedAt": "2026-11-30T15:45:19.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-      "link": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-      "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
-      "publishedAt": "2026-11-30T15:30:00.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "publishedAt": "2026-11-30T15:05:53.000Z"
     },
     {
       "source": "Google AI",
@@ -632,31 +794,13 @@
       "publishedAt": "2026-11-30T14:55:00.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "publishedAt": "2026-11-30T14:40:03.000Z"
-    },
-    {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "We Must Pace the Frontier, Part 2",
-      "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "summary": "497 points, 979 comments",
-      "publishedAt": "2026-11-30T13:35:52.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-      "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
-      "publishedAt": "2026-11-30T12:00:18.000Z"
+      "title": "Advent of Code 2026",
+      "link": "https://adventofcode.com/",
+      "summary": "493 points, 564 comments",
+      "publishedAt": "2026-11-30T11:52:50.000Z"
     },
     {
       "source": "OpenAI",
@@ -698,10 +842,19 @@
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in…",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the…",
       "publishedAt": "2026-11-29T23:58:09.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Gully Cricket",
+      "link": "https://varun.ca/gully-cricket/",
+      "summary": "74 points, 19 comments",
+      "publishedAt": "2026-11-29T22:49:09.000Z"
     },
     {
       "source": "Simon Willison",
@@ -713,22 +866,13 @@
       "publishedAt": "2026-11-29T22:28:22.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "publishedAt": "2026-11-29T18:23:27.000Z"
-    },
-    {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "link": "https://github.com/Th0rgal/satmux",
-      "summary": "111 points, 12 comments",
-      "publishedAt": "2026-11-29T09:50:16.000Z"
+      "title": "Paprika Powers This Village in Serbia",
+      "link": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "summary": "9 points, 0 comments",
+      "publishedAt": "2026-11-29T17:26:28.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -756,15 +900,6 @@
       "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM t…",
       "publishedAt": "2026-11-28T16:00:00.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "summary": "Kindles are getting costlier faster than they're getting better.",
-      "publishedAt": "2026-11-28T12:00:20.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -821,33 +956,6 @@
       "publishedAt": "2026-11-27T14:36:00.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-      "publishedAt": "2026-11-27T12:05:01.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-      "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-      "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-      "publishedAt": "2026-11-27T11:30:04.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-      "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-      "summary": "There’s just one thing we still don’t know: How much will they cost?",
-      "publishedAt": "2026-11-27T08:00:53.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -864,15 +972,6 @@
       "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
       "publishedAt": "2026-11-27T00:26:17.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-      "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-      "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-      "publishedAt": "2026-11-26T18:00:29.000Z"
     },
     {
       "source": "Simon Willison",
@@ -956,24 +1055,6 @@
       "publishedAt": "2026-11-25T14:44:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "Vercel Launched Experimental Board to Coordinate Tasks across Humans and Coding Agents",
-      "link": "https://www.infoq.com/news/2026/11/vercel-board-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Vercel's experimental Board is a headless message store where people and coding agents claim leased tasks, declare dependencies, and sync threads with Slack, GitHub, and Linear. By Daniel Dominguez",
-      "publishedAt": "2026-11-25T13:57:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "QCon San Francisco 2026: Automating Spark Upgrades with Codex Agents at OpenAI",
-      "link": "https://www.infoq.com/news/2026/11/openai-spark-fleet/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "At QCon San Francisco 2026, Mouli Mukherjee, engineering manager for data infrastructure at OpenAI, argued that AI agents are most useful not for rebuilding a data platform, but for the open-ended operational work that i…",
-      "publishedAt": "2026-11-25T06:20:00.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -981,15 +1062,6 @@
       "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
       "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve mo…",
       "publishedAt": "2026-11-24T23:02:07.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to aut…",
-      "publishedAt": "2026-11-24T16:53:59.000Z"
     },
     {
       "source": "Google AI",
@@ -1019,15 +1091,6 @@
       "publishedAt": "2026-11-24T13:00:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "CNCF Research Shows Virtual Machines Remain Central as AI Workloads Evolve",
-      "link": "https://www.infoq.com/news/2026/11/cncf-vm-ai-workloads/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "New research from the Cloud Native Computing Foundation (CNCF) and Linux Foundation Research finds that VMs host an average of 53% of production applications, while emerging AI and agentic workloads are creating addition…",
-      "publishedAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1035,33 +1098,6 @@
       "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "publishedAt": "2026-11-24T11:00:00.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "datasette-charts 0.2a1",
-      "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-      "summary": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens it with the suggestions collapsed for that visit. On table pa…",
-      "publishedAt": "2026-11-24T06:07:19.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "datasette-charts 0.2a0",
-      "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-      "summary": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you usin…",
-      "publishedAt": "2026-11-24T04:24:29.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "datasette-agent 0.7a1",
-      "link": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-      "summary": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hash…",
-      "publishedAt": "2026-11-24T03:45:57.000Z"
     },
     {
       "source": "OpenAI",
@@ -1089,24 +1125,6 @@
       "link": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
       "publishedAt": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a s…",
-      "publishedAt": "2026-11-23T23:40:49.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Ladybird's first alpha release",
-      "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few exte…",
-      "publishedAt": "2026-11-23T21:46:35.000Z"
     },
     {
       "source": "OpenAI",
@@ -1238,15 +1256,6 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Get started with Daybreak Blue",
-      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "publishedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "source": "OpenAI",
-      "color": "#10a37f",
-      "category": "ai",
       "title": "Explore the Codex Security Plugin",
       "link": "https://openai.com/business/learn/codex-security-plugin-demo",
       "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
@@ -1350,60 +1359,6 @@
       "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
       "summary": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture.",
       "publishedAt": "2026-11-11T09:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-      "publishedAt": "2026-11-10T19:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini 4 Carbon is now available",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "summary": "",
-      "publishedAt": "2026-11-10T16:03:47.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-      "publishedAt": "2026-11-10T14:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-      "publishedAt": "2026-11-10T13:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "publishedAt": "2026-11-10T12:02:28.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Opening the datasets behind our AI weather models",
-      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "publishedAt": "2026-11-10T11:13:04.000Z"
     },
     {
       "source": "Anthropic",
