@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:11:14.485Z",
+  "updatedAt": "2026-12-06T06:15:52.909Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -59,28 +59,136 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "link": "https://d20bench.com",
-      "summary": "4 points, 0 comments",
-      "publishedAt": "2026-12-05T21:38:56.000Z"
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": "13 points, 0 comments",
+      "publishedAt": "2026-12-06T05:37:18.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "RSS Still Works",
-      "link": "https://toolbox.rss.here.now/",
-      "summary": "55 points, 18 comments",
-      "publishedAt": "2026-12-05T21:37:19.000Z"
+      "title": "Pioneer Head Unit Animations",
+      "link": "https://github.com/youxufkhan/carozerra",
+      "summary": "5 points, 0 comments",
+      "publishedAt": "2026-12-06T05:08:43.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-      "summary": "7 points, 0 comments",
-      "publishedAt": "2026-12-05T21:37:08.000Z"
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+      "summary": "40 points, 2 comments",
+      "publishedAt": "2026-12-06T04:38:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "107 points, 24 comments",
+      "publishedAt": "2026-12-06T04:03:56.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Practical Quantum Safe Bitcoin",
+      "link": "https://github.com/EspressoSystems/PQSB",
+      "summary": "24 points, 15 comments",
+      "publishedAt": "2026-12-06T03:01:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "summary": "46 points, 2 comments",
+      "publishedAt": "2026-12-06T02:30:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "75 points, 24 comments",
+      "publishedAt": "2026-12-06T02:14:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Open Music Theory",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "summary": "91 points, 16 comments",
+      "publishedAt": "2026-12-06T02:03:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "https://github.com/ActionRetro/nugget-linux",
+      "summary": "100 points, 30 comments",
+      "publishedAt": "2026-12-06T00:37:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "summary": "227 points, 76 comments",
+      "publishedAt": "2026-12-06T00:06:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "link": "https://ghollbeck.github.io/claude-coke-blog/",
+      "summary": "47 points, 25 comments",
+      "publishedAt": "2026-12-06T00:06:27.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat…",
+      "publishedAt": "2026-12-05T23:57:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "link": "https://oleksgorpynich.com/blog/claude-drone",
+      "summary": "129 points, 36 comments",
+      "publishedAt": "2026-12-05T23:13:03.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the sta…",
+      "publishedAt": "2026-12-05T23:12:52.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+      "publishedAt": "2026-12-05T22:46:47.000Z"
     },
     {
       "source": "Hacker News",
@@ -88,35 +196,8 @@
       "category": "general",
       "title": "OpenBridge, a modern standard for industrial UIs",
       "link": "https://www.openbridge.no",
-      "summary": "13 points, 0 comments",
+      "summary": "256 points, 48 comments",
       "publishedAt": "2026-12-05T21:31:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "summary": "32 points, 5 comments",
-      "publishedAt": "2026-12-05T21:20:56.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "I'm Archiving the GTK Bindings",
-      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "summary": "18 points, 4 comments",
-      "publishedAt": "2026-12-05T21:14:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Science Fiction for People Who Hate Science Fiction",
-      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "summary": "17 points, 16 comments",
-      "publishedAt": "2026-12-05T21:10:19.000Z"
     },
     {
       "source": "The Verge",
@@ -126,15 +207,6 @@
       "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
       "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac…",
       "publishedAt": "2026-12-05T20:55:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Anthropic is not living up to its ideals",
-      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "summary": "140 points, 83 comments",
-      "publishedAt": "2026-12-05T20:43:01.000Z"
     },
     {
       "source": "The Verge",
@@ -178,7 +250,7 @@
       "category": "general",
       "title": "The need for at least a third mobile OS option",
       "link": "https://blog.ovalerio.net/archives/3359",
-      "summary": "24 points, 18 comments",
+      "summary": "198 points, 145 comments",
       "publishedAt": "2026-12-05T19:30:07.000Z"
     },
     {
@@ -187,7 +259,7 @@
       "category": "general",
       "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
       "link": "https://dreamstation.systems/personal/dkimdebian.html",
-      "summary": "116 points, 21 comments",
+      "summary": "199 points, 33 comments",
       "publishedAt": "2026-12-05T19:12:56.000Z"
     },
     {
@@ -212,18 +284,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Yes, P-256 is probably cooked",
-      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "summary": "130 points, 68 comments",
-      "publishedAt": "2026-12-05T17:37:21.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "summary": "671 points, 535 comments",
+      "summary": "1037 points, 709 comments",
       "publishedAt": "2026-12-05T17:22:31.000Z"
     },
     {
@@ -277,7 +340,7 @@
       "category": "general",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "link": "https://mistral.ai/products/vibe/",
-      "summary": "255 points, 95 comments",
+      "summary": "371 points, 129 comments",
       "publishedAt": "2026-12-05T15:38:36.000Z"
     },
     {
@@ -299,42 +362,6 @@
       "publishedAt": "2026-12-05T15:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "summary": "88 points, 37 comments",
-      "publishedAt": "2026-12-05T14:23:49.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "link": "https://rlvrbook.com/",
-      "summary": "96 points, 9 comments",
-      "publishedAt": "2026-12-05T14:18:04.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "link": "https://kidger.site/thoughts/just-know-stuff/",
-      "summary": "75 points, 26 comments",
-      "publishedAt": "2026-12-05T13:36:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Why not rewrite ESLint in Rust?",
-      "link": "https://github.com/eslint/eslint/discussions/21626",
-      "summary": "196 points, 195 comments",
-      "publishedAt": "2026-12-05T13:19:55.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -353,24 +380,6 @@
       "publishedAt": "2026-12-05T13:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "summary": "480 points, 250 comments",
-      "publishedAt": "2026-12-05T12:51:07.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "summary": "115 points, 40 comments",
-      "publishedAt": "2026-12-05T12:37:21.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -387,15 +396,6 @@
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "publishedAt": "2026-12-05T09:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "summary": "757 points, 381 comments",
-      "publishedAt": "2026-12-05T06:44:19.000Z"
     },
     {
       "source": "Simon Willison",
@@ -450,15 +450,6 @@
       "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do…",
       "publishedAt": "2026-12-04T23:32:35.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facilit…",
-      "publishedAt": "2026-12-04T22:57:28.000Z"
     },
     {
       "source": "Ars Technica",
@@ -630,6 +621,15 @@
       "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
       "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
       "publishedAt": "2026-12-04T14:59:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Owls in Towels",
+      "link": "https://owlsintowels.org/",
+      "summary": "390 points, 41 comments",
+      "publishedAt": "2026-12-04T14:55:21.000Z"
     },
     {
       "source": "TechCrunch",
@@ -947,6 +947,15 @@
       "publishedAt": "2026-12-02T11:00:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Two-Photon Mesoscope",
+      "link": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "summary": "24 points, 1 comments",
+      "publishedAt": "2026-12-02T10:05:16.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1062,6 +1071,15 @@
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "summary": "",
       "publishedAt": "2026-12-01T17:01:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "link": "https://github.com/baidu/Unlimited-SVG/",
+      "summary": "46 points, 1 comments",
+      "publishedAt": "2026-12-01T16:59:41.000Z"
     },
     {
       "source": "Google DeepMind",
@@ -1197,24 +1215,6 @@
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the…",
       "publishedAt": "2026-11-29T23:58:09.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "sqlite-utils 4.2.2",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbi…",
-      "publishedAt": "2026-11-29T22:28:22.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea…",
-      "publishedAt": "2026-11-28T17:45:40.000Z"
     },
     {
       "source": "Google AI",
