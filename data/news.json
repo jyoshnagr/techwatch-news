@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:57:34.570Z",
+  "updatedAt": "2026-12-18T19:32:28.758Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,35 +52,364 @@
       "category": "ai"
     }
   ],
-  "itemCount": 175,
-  "errors": [],
+  "itemCount": 164,
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    }
+  ],
   "items": [
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
+      "source": "TechCrunch",
+      "color": "#0aa860",
       "category": "general",
-      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-      "link": "https://valuationvertigo.com/map",
-      "summary": "8 points, 2 comments",
-      "publishedAt": "2026-12-18T10:33:35.000Z"
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "publishedAt": "2026-12-18T19:29:10.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: Linear Algebra book (with Lean proofs)",
-      "link": "https://math3.tamnd.com/read/a1/",
-      "summary": "13 points, 7 comments",
-      "publishedAt": "2026-12-18T09:42:33.000Z"
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+      "summary": "3 points, 0 comments",
+      "publishedAt": "2026-12-18T19:22:34.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET…",
+      "publishedAt": "2026-12-18T19:01:12.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-      "link": "https://www.fredrin.com",
-      "summary": "19 points, 12 comments",
-      "publishedAt": "2026-12-18T08:48:20.000Z"
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "summary": "56 points, 8 comments",
+      "publishedAt": "2026-12-18T18:48:12.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "publishedAt": "2026-12-18T18:41:54.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "summary": "64 points, 9 comments",
+      "publishedAt": "2026-12-18T18:20:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "summary": "313 points, 121 comments",
+      "publishedAt": "2026-12-18T18:06:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
+      "summary": "15 points, 0 comments",
+      "publishedAt": "2026-12-18T18:04:36.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "publishedAt": "2026-12-18T17:59:32.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "publishedAt": "2026-12-18T17:45:32.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "publishedAt": "2026-12-18T17:23:52.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "publishedAt": "2026-12-18T17:04:15.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "publishedAt": "2026-12-18T17:00:22.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "publishedAt": "2026-12-18T17:00:17.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "publishedAt": "2026-12-18T16:33:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "367 points, 324 comments",
+      "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scope…",
+      "publishedAt": "2026-12-18T16:18:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "summary": "340 points, 249 comments",
+      "publishedAt": "2026-12-18T16:15:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "summary": "272 points, 110 comments",
+      "publishedAt": "2026-12-18T16:04:39.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "summary": "Is one-handed use obsolete?",
+      "publishedAt": "2026-12-18T15:47:52.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "summary": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks f…",
+      "publishedAt": "2026-12-18T15:21:38.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "007 First Light is getting a sequel",
+      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light…",
+      "publishedAt": "2026-12-18T15:18:04.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "summary": "84 points, 25 comments",
+      "publishedAt": "2026-12-18T14:57:47.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "The Snap Specs are a disaster",
+      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "summary": "This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days…",
+      "publishedAt": "2026-12-18T14:39:32.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie…",
+      "publishedAt": "2026-12-18T14:21:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Future of Libjpeg-Turbo",
+      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "summary": "142 points, 64 comments",
+      "publishedAt": "2026-12-18T14:18:32.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A b…",
+      "publishedAt": "2026-12-18T14:18:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "link": "https://chalmovsky.com/posts/contabo",
+      "summary": "251 points, 53 comments",
+      "publishedAt": "2026-12-18T14:10:45.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platf…",
+      "publishedAt": "2026-12-18T14:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "summary": "66 points, 17 comments",
+      "publishedAt": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Long Live Anna's Archive",
+      "link": "https://murugappan.com/long-live-annas-archive/",
+      "summary": "963 points, 260 comments",
+      "publishedAt": "2026-12-18T13:33:32.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri…",
+      "publishedAt": "2026-12-18T13:00:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "link": "https://news.ycombinator.com/item?id=50950472",
+      "summary": "239 points, 118 comments",
+      "publishedAt": "2026-12-18T12:25:18.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "publishedAt": "2026-12-18T12:00:01.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "summary": "TV privacy was a major talking point at the end of this year, and will be in to 2027. | Image: Kristen Radtke / The Verge; Shutterstock The past few months have seen the biggest conversation around TV privacy in a decade…",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driv…",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "summary": "401 points, 316 comments",
+      "publishedAt": "2026-12-18T11:30:32.000Z"
     },
     {
       "source": "Hacker News",
@@ -88,17 +417,8 @@
       "category": "general",
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "summary": "55 points, 20 comments",
+      "summary": "393 points, 153 comments",
       "publishedAt": "2026-12-18T08:44:07.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "I almost got banned from Hacker News (2022)",
-      "link": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
-      "summary": "21 points, 13 comments",
-      "publishedAt": "2026-12-18T08:39:28.000Z"
     },
     {
       "source": "Simon Willison",
@@ -108,6 +428,24 @@
       "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
       "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding…",
       "publishedAt": "2026-12-18T08:03:51.000Z"
+    },
+    {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "publishedAt": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
       "source": "Simon Willison",
@@ -124,17 +462,8 @@
       "category": "general",
       "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "link": "https://github.com/jonathanmuller/NoModem",
-      "summary": "257 points, 72 comments",
+      "summary": "586 points, 156 comments",
       "publishedAt": "2026-12-18T05:40:48.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "link": "https://github.com/web-casa/divemakeup",
-      "summary": "119 points, 61 comments",
-      "publishedAt": "2026-12-18T05:30:04.000Z"
     },
     {
       "source": "Hacker News",
@@ -142,52 +471,16 @@
       "category": "general",
       "title": "The Hacker News community in your city",
       "link": "https://meet.hn",
-      "summary": "421 points, 134 comments",
+      "summary": "754 points, 260 comments",
       "publishedAt": "2026-12-18T04:55:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "link": "https://www.gr.inc/releases/relic",
-      "summary": "62 points, 24 comments",
-      "publishedAt": "2026-12-18T04:32:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "My first hardware project in Shenzhen",
-      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "summary": "95 points, 35 comments",
-      "publishedAt": "2026-12-18T03:26:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "link": "https://arxiv.org/abs/2612.26424",
-      "summary": "109 points, 26 comments",
-      "publishedAt": "2026-12-18T02:53:49.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e…",
-      "publishedAt": "2026-12-18T02:01:55.000Z"
     },
     {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "publishedAt": "2026-12-18T01:32:25.000Z"
     },
     {
@@ -209,31 +502,13 @@
       "publishedAt": "2026-12-18T00:27:27.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee…",
-      "publishedAt": "2026-12-17T23:52:44.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge At CES this year, a Dreame PR represen…",
-      "publishedAt": "2026-12-17T23:05:35.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part o…",
-      "publishedAt": "2026-12-17T23:04:20.000Z"
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "source": "TechCrunch",
@@ -259,26 +534,8 @@
       "category": "general",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "publishedAt": "2026-12-17T22:16:36.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebo…",
-      "publishedAt": "2026-12-17T22:00:03.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling o…",
-      "publishedAt": "2026-12-17T21:56:23.000Z"
     },
     {
       "source": "Ars Technica",
@@ -288,6 +545,15 @@
       "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "summary": "OpenAI canceled plans to unveil the gadget this year.",
       "publishedAt": "2026-12-17T21:45:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "link": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+      "summary": "59 points, 13 comments",
+      "publishedAt": "2026-12-17T21:25:56.000Z"
     },
     {
       "source": "Simon Willison",
@@ -308,15 +574,6 @@
       "publishedAt": "2026-12-17T21:03:48.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireles…",
-      "publishedAt": "2026-12-17T21:00:00.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -331,7 +588,7 @@
       "category": "general",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "publishedAt": "2026-12-17T20:52:29.000Z"
     },
     {
@@ -342,33 +599,6 @@
       "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
       "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
       "publishedAt": "2026-12-17T20:51:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "384 points, 114 comments",
-      "publishedAt": "2026-12-17T20:44:55.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "372 points, 47 comments",
-      "publishedAt": "2026-12-17T20:30:57.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cord…",
-      "publishedAt": "2026-12-17T20:15:00.000Z"
     },
     {
       "source": "TechCrunch",
@@ -407,15 +637,6 @@
       "publishedAt": "2026-12-17T19:18:22.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "summary": "The latest MacBook Air is an excellent laptop for most people. | Photo: Antonio G. Di Benedetto / The Verge Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more po…",
-      "publishedAt": "2026-12-17T19:15:00.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -425,15 +646,6 @@
       "publishedAt": "2026-12-17T19:01:29.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma…",
-      "publishedAt": "2026-12-17T18:53:08.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -441,15 +653,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
       "summary": "TikTok plans to appeal the Digital Services Act ruling.",
       "publishedAt": "2026-12-17T18:46:25.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "summary": "1398 points, 349 comments",
-      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
       "source": "TechCrunch",
@@ -495,15 +698,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
       "summary": "Is it worth putting some extra power into a standard commuter bike package?",
       "publishedAt": "2026-12-17T17:57:09.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "summary": "482 points, 241 comments",
-      "publishedAt": "2026-12-17T17:43:42.000Z"
     },
     {
       "source": "TechCrunch",
@@ -569,24 +763,6 @@
       "publishedAt": "2026-12-17T17:00:00.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "publishedAt": "2026-12-17T16:57:03.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -594,33 +770,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
       "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
       "publishedAt": "2026-12-17T16:51:38.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "publishedAt": "2026-12-17T16:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "link": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "943 points, 550 comments",
-      "publishedAt": "2026-12-17T15:01:06.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Bill C-22's passage is a generational mistake",
-      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "1511 points, 422 comments",
-      "publishedAt": "2026-12-17T14:24:52.000Z"
     },
     {
       "source": "Ars Technica",
@@ -659,15 +808,6 @@
       "publishedAt": "2026-12-17T12:15:24.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "publishedAt": "2026-12-17T12:00:05.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -682,17 +822,8 @@
       "category": "general",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
       "link": "https://support.google.com/mail/answer/17101213?hl=en",
-      "summary": "324 points, 138 comments",
+      "summary": "461 points, 185 comments",
       "publishedAt": "2026-12-17T06:42:36.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Unshredding the Epstein Files",
-      "link": "https://thijs.net/posts/epstein-files-unshredded",
-      "summary": "696 points, 252 comments",
-      "publishedAt": "2026-12-17T04:44:07.000Z"
     },
     {
       "source": "Simon Willison",
@@ -740,51 +871,6 @@
       "publishedAt": "2026-12-16T22:17:40.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "publishedAt": "2026-12-16T19:46:55.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Internet Friends",
-      "link": "https://xkcd.com/3338/",
-      "summary": "2921 points, 594 comments",
-      "publishedAt": "2026-12-16T18:53:47.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "publishedAt": "2026-12-16T18:47:34.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "publishedAt": "2026-12-16T17:49:10.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -792,15 +878,6 @@
       "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should ha…",
       "publishedAt": "2026-12-16T16:35:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
     },
     {
       "source": "Google AI",
@@ -812,15 +889,6 @@
       "publishedAt": "2026-12-16T16:00:00.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "publishedAt": "2026-12-16T15:14:56.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -828,24 +896,6 @@
       "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize cli…",
       "publishedAt": "2026-12-16T14:56:00.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "publishedAt": "2026-12-16T14:43:16.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "publishedAt": "2026-12-16T12:15:53.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -902,15 +952,6 @@
       "publishedAt": "2026-12-15T23:54:07.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "publishedAt": "2026-12-15T23:33:33.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -938,24 +979,6 @@
       "publishedAt": "2026-12-15T22:27:05.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "publishedAt": "2026-12-15T19:44:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -981,15 +1004,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1035,15 +1049,6 @@
       "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg fo…",
       "publishedAt": "2026-12-15T10:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z"
     },
     {
       "source": "OpenAI",
@@ -1148,9 +1153,9 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "publishedAt": "2026-12-14T00:00:00.000Z"
     },
     {
@@ -1166,9 +1171,9 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "publishedAt": "2026-12-14T00:00:00.000Z"
     },
     {
@@ -1188,15 +1193,6 @@
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1235,15 +1231,6 @@
       "publishedAt": "2026-12-10T17:59:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1278,42 +1265,6 @@
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "publishedAt": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "source": "OpenAI",
-      "color": "#10a37f",
-      "category": "ai",
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "publishedAt": "2026-12-10T15:00:00.000Z"
-    },
-    {
-      "source": "OpenAI",
-      "color": "#10a37f",
-      "category": "ai",
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "publishedAt": "2026-12-10T14:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
-    },
-    {
-      "source": "OpenAI",
-      "color": "#10a37f",
-      "category": "ai",
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1352,24 +1303,6 @@
       "publishedAt": "2026-12-09T17:00:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers",
-      "link": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions.…",
-      "publishedAt": "2026-12-09T14:08:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "How Uber Tests Whether Agent Skills Improve Results",
-      "link": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Uber Engineering have recently described how it tests whether an agent skill improves results by running the same prompts with and without it in an isolated environment, with a judge picking the better answer without kno…",
-      "publishedAt": "2026-12-09T11:40:00.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1386,15 +1319,6 @@
       "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
     },
     {
       "source": "Google AI",
@@ -1431,24 +1355,6 @@
       "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "summary": "",
-      "publishedAt": "2026-12-01T17:01:46.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29.000Z"
     },
     {
       "source": "Anthropic",
