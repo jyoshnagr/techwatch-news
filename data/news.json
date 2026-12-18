@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:23:32.866Z",
+  "updatedAt": "2026-12-18T04:19:36.534Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,14 +52,72 @@
       "category": "ai"
     }
   ],
-  "itemCount": 164,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 175,
+  "errors": [],
   "items": [
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e…",
+      "publishedAt": "2026-12-18T02:01:55.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "publishedAt": "2026-12-18T01:32:25.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "publishedAt": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "summary": "88 points, 68 comments",
+      "publishedAt": "2026-12-18T00:33:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "summary": "65 points, 13 comments",
+      "publishedAt": "2026-12-18T00:32:18.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, th…",
+      "publishedAt": "2026-12-18T00:27:27.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee…",
+      "publishedAt": "2026-12-17T23:52:44.000Z"
+    },
     {
       "source": "The Verge",
       "color": "#fa4616",
@@ -93,17 +151,8 @@
       "category": "general",
       "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
       "link": "https://github.com/FedNazar/KittenRed",
-      "summary": "10 points, 2 comments",
+      "summary": "59 points, 16 comments",
       "publishedAt": "2026-12-17T22:46:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Pangram Bounty Claimed",
-      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "summary": "51 points, 7 comments",
-      "publishedAt": "2026-12-17T22:46:08.000Z"
     },
     {
       "source": "Simon Willison",
@@ -169,15 +218,6 @@
       "publishedAt": "2026-12-17T21:03:48.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "link": "https://www.workatastartup.com/jobs/131519",
-      "summary": "1 points, 0 comments",
-      "publishedAt": "2026-12-17T21:00:10.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -219,7 +259,7 @@
       "category": "general",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "204 points, 48 comments",
+      "summary": "308 points, 85 comments",
       "publishedAt": "2026-12-17T20:44:55.000Z"
     },
     {
@@ -228,7 +268,7 @@
       "category": "general",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "link": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "80 points, 10 comments",
+      "summary": "203 points, 30 comments",
       "publishedAt": "2026-12-17T20:30:57.000Z"
     },
     {
@@ -286,15 +326,6 @@
       "publishedAt": "2026-12-17T19:15:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
-      "summary": "88 points, 27 comments",
-      "publishedAt": "2026-12-17T19:02:31.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -327,7 +358,7 @@
       "category": "general",
       "title": "Mistral 5 Nano and Flash",
       "link": "https://mistral.ai/news/mistral-5/",
-      "summary": "791 points, 219 comments",
+      "summary": "1093 points, 305 comments",
       "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
@@ -338,24 +369,6 @@
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "publishedAt": "2026-12-17T18:29:37.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu…",
-      "publishedAt": "2026-12-17T18:12:25.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "Nintendo Switch Sports Resort features a variety of games that use the console’s motion controls, including bowling. | Image: Nintendo If you’re looking for last-minute deals on Nintendo games and consoles ahead of the h…",
-      "publishedAt": "2026-12-17T18:12:00.000Z"
     },
     {
       "source": "TechCrunch",
@@ -399,7 +412,7 @@
       "category": "general",
       "title": "1Password autofill leaked name, email and partial card numbers",
       "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "summary": "254 points, 127 comments",
+      "summary": "383 points, 185 comments",
       "publishedAt": "2026-12-17T17:43:42.000Z"
     },
     {
@@ -424,18 +437,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
-      "summary": "155 points, 61 comments",
-      "publishedAt": "2026-12-17T17:08:18.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Claude Conjectures",
       "link": "https://www.anthropic.com/conjectures",
-      "summary": "424 points, 243 comments",
+      "summary": "532 points, 313 comments",
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -520,30 +524,12 @@
       "publishedAt": "2026-12-17T16:00:00.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "publishedAt": "2026-12-17T15:21:16.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-      "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-      "publishedAt": "2026-12-17T15:14:50.000Z"
-    },
-    {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "link": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "752 points, 427 comments",
+      "summary": "861 points, 494 comments",
       "publishedAt": "2026-12-17T15:01:06.000Z"
     },
     {
@@ -552,7 +538,7 @@
       "category": "general",
       "title": "Bill C-22's passage is a generational mistake",
       "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "1167 points, 323 comments",
+      "summary": "1347 points, 372 comments",
       "publishedAt": "2026-12-17T14:24:52.000Z"
     },
     {
@@ -561,7 +547,7 @@
       "category": "general",
       "title": "Ask HN: Google disabled my company's billing mail out of the blue",
       "link": "https://news.ycombinator.com/item?id=50936177",
-      "summary": "595 points, 231 comments",
+      "summary": "656 points, 254 comments",
       "publishedAt": "2026-12-17T14:24:41.000Z"
     },
     {
@@ -579,7 +565,7 @@
       "category": "general",
       "title": "BX3D Engine for NES",
       "link": "https://www.bxfoundry.com/bx3d/",
-      "summary": "77 points, 11 comments",
+      "summary": "142 points, 19 comments",
       "publishedAt": "2026-12-17T14:05:39.000Z"
     },
     {
@@ -613,9 +599,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "UK House of Lords to be replaced with elected Senate",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
       "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "summary": "206 points, 201 comments",
+      "summary": "308 points, 317 comments",
       "publishedAt": "2026-12-17T12:12:01.000Z"
     },
     {
@@ -640,9 +626,27 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "link": "https://support.google.com/mail/answer/17101213?hl=en",
+      "summary": "123 points, 53 comments",
+      "publishedAt": "2026-12-17T06:42:36.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "summary": "474 points, 331 comments",
+      "publishedAt": "2026-12-17T05:55:27.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
       "title": "Unshredding the Epstein Files",
       "link": "https://thijs.net/posts/epstein-files-unshredded",
-      "summary": "317 points, 97 comments",
+      "summary": "508 points, 189 comments",
       "publishedAt": "2026-12-17T04:44:07.000Z"
     },
     {
@@ -669,7 +673,7 @@
       "category": "general",
       "title": "Google Search now forcing login after 30 results",
       "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "summary": "300 points, 169 comments",
+      "summary": "411 points, 234 comments",
       "publishedAt": "2026-12-17T00:17:40.000Z"
     },
     {
@@ -691,15 +695,6 @@
       "publishedAt": "2026-12-16T23:54:15.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "summary": "85 points, 81 comments",
-      "publishedAt": "2026-12-16T23:36:45.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -712,10 +707,28 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "link": "https://hexagonmath.org/2612.03048v1",
-      "summary": "73 points, 22 comments",
-      "publishedAt": "2026-12-16T21:53:18.000Z"
+      "title": "Evolving a Coding Font for Astigmatism",
+      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "summary": "200 points, 55 comments",
+      "publishedAt": "2026-12-16T21:03:11.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Own Your Phone",
+      "link": "https://www.ownyourphone.org/",
+      "summary": "1769 points, 509 comments",
+      "publishedAt": "2026-12-16T19:58:25.000Z"
     },
     {
       "source": "Ars Technica",
@@ -732,7 +745,7 @@
       "category": "general",
       "title": "Internet Friends",
       "link": "https://xkcd.com/3338/",
-      "summary": "1549 points, 316 comments",
+      "summary": "2188 points, 443 comments",
       "publishedAt": "2026-12-16T18:53:47.000Z"
     },
     {
@@ -761,6 +774,15 @@
       "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should ha…",
       "publishedAt": "2026-12-16T16:35:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z"
     },
     {
       "source": "Google AI",
@@ -907,13 +929,13 @@
       "publishedAt": "2026-12-15T19:44:38.000Z"
     },
     {
-      "source": "OpenAI",
-      "color": "#10a37f",
+      "source": "Google DeepMind",
+      "color": "#3762e2",
       "category": "ai",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z"
     },
     {
       "source": "OpenAI",
@@ -925,6 +947,15 @@
       "publishedAt": "2026-12-15T18:00:00.000Z"
     },
     {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -932,6 +963,15 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -977,6 +1017,15 @@
       "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg fo…",
       "publishedAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z"
     },
     {
       "source": "OpenAI",
@@ -1132,15 +1181,6 @@
       "publishedAt": "2026-12-13T15:59:00.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with B…",
-      "publishedAt": "2026-12-12T23:54:53.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1148,6 +1188,15 @@
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1184,6 +1233,15 @@
       "link": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The…",
       "publishedAt": "2026-12-10T17:59:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1238,6 +1296,15 @@
       "link": "https://openai.com/index/honoring-human-rights-defenders",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25.000Z"
     },
     {
       "source": "OpenAI",
@@ -1321,6 +1388,15 @@
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1355,6 +1431,24 @@
       "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "publishedAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "publishedAt": "2026-12-01T17:01:46.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "publishedAt": "2026-12-01T16:58:29.000Z"
     },
     {
       "source": "Anthropic",
