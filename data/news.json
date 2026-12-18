@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:19:36.534Z",
+  "updatedAt": "2026-12-18T10:57:34.570Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -56,6 +56,123 @@
   "errors": [],
   "items": [
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+      "link": "https://valuationvertigo.com/map",
+      "summary": "8 points, 2 comments",
+      "publishedAt": "2026-12-18T10:33:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Linear Algebra book (with Lean proofs)",
+      "link": "https://math3.tamnd.com/read/a1/",
+      "summary": "13 points, 7 comments",
+      "publishedAt": "2026-12-18T09:42:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "link": "https://www.fredrin.com",
+      "summary": "19 points, 12 comments",
+      "publishedAt": "2026-12-18T08:48:20.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "55 points, 20 comments",
+      "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "I almost got banned from Hacker News (2022)",
+      "link": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+      "summary": "21 points, 13 comments",
+      "publishedAt": "2026-12-18T08:39:28.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding…",
+      "publishedAt": "2026-12-18T08:03:51.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing…",
+      "publishedAt": "2026-12-18T07:10:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "summary": "257 points, 72 comments",
+      "publishedAt": "2026-12-18T05:40:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "summary": "119 points, 61 comments",
+      "publishedAt": "2026-12-18T05:30:04.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "summary": "421 points, 134 comments",
+      "publishedAt": "2026-12-18T04:55:30.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "link": "https://www.gr.inc/releases/relic",
+      "summary": "62 points, 24 comments",
+      "publishedAt": "2026-12-18T04:32:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "summary": "95 points, 35 comments",
+      "publishedAt": "2026-12-18T03:26:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "summary": "109 points, 26 comments",
+      "publishedAt": "2026-12-18T02:53:49.000Z"
+    },
+    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -81,24 +198,6 @@
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "publishedAt": "2026-12-18T01:02:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Mathocalypse Tracker",
-      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "summary": "88 points, 68 comments",
-      "publishedAt": "2026-12-18T00:33:39.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "link": "https://www.pi.website/blog/pi1",
-      "summary": "65 points, 13 comments",
-      "publishedAt": "2026-12-18T00:32:18.000Z"
     },
     {
       "source": "Simon Willison",
@@ -144,15 +243,6 @@
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
       "publishedAt": "2026-12-17T22:55:45.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "link": "https://github.com/FedNazar/KittenRed",
-      "summary": "59 points, 16 comments",
-      "publishedAt": "2026-12-17T22:46:15.000Z"
     },
     {
       "source": "Simon Willison",
@@ -259,7 +349,7 @@
       "category": "general",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "308 points, 85 comments",
+      "summary": "384 points, 114 comments",
       "publishedAt": "2026-12-17T20:44:55.000Z"
     },
     {
@@ -268,7 +358,7 @@
       "category": "general",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "link": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "203 points, 30 comments",
+      "summary": "372 points, 47 comments",
       "publishedAt": "2026-12-17T20:30:57.000Z"
     },
     {
@@ -358,7 +448,7 @@
       "category": "general",
       "title": "Mistral 5 Nano and Flash",
       "link": "https://mistral.ai/news/mistral-5/",
-      "summary": "1093 points, 305 comments",
+      "summary": "1398 points, 349 comments",
       "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
@@ -412,7 +502,7 @@
       "category": "general",
       "title": "1Password autofill leaked name, email and partial card numbers",
       "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "summary": "383 points, 185 comments",
+      "summary": "482 points, 241 comments",
       "publishedAt": "2026-12-17T17:43:42.000Z"
     },
     {
@@ -432,15 +522,6 @@
       "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
       "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
       "publishedAt": "2026-12-17T17:30:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "summary": "532 points, 313 comments",
-      "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
       "source": "Ars Technica",
@@ -491,7 +572,7 @@
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "publishedAt": "2026-12-17T17:00:00.000Z"
@@ -529,7 +610,7 @@
       "category": "general",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "link": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "861 points, 494 comments",
+      "summary": "943 points, 550 comments",
       "publishedAt": "2026-12-17T15:01:06.000Z"
     },
     {
@@ -538,17 +619,8 @@
       "category": "general",
       "title": "Bill C-22's passage is a generational mistake",
       "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "1347 points, 372 comments",
+      "summary": "1511 points, 422 comments",
       "publishedAt": "2026-12-17T14:24:52.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "link": "https://news.ycombinator.com/item?id=50936177",
-      "summary": "656 points, 254 comments",
-      "publishedAt": "2026-12-17T14:24:41.000Z"
     },
     {
       "source": "Ars Technica",
@@ -558,15 +630,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
       "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
       "publishedAt": "2026-12-17T14:10:45.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "BX3D Engine for NES",
-      "link": "https://www.bxfoundry.com/bx3d/",
-      "summary": "142 points, 19 comments",
-      "publishedAt": "2026-12-17T14:05:39.000Z"
     },
     {
       "source": "Google AI",
@@ -596,15 +659,6 @@
       "publishedAt": "2026-12-17T12:15:24.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "summary": "308 points, 317 comments",
-      "publishedAt": "2026-12-17T12:12:01.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -628,17 +682,8 @@
       "category": "general",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
       "link": "https://support.google.com/mail/answer/17101213?hl=en",
-      "summary": "123 points, 53 comments",
+      "summary": "324 points, 138 comments",
       "publishedAt": "2026-12-17T06:42:36.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "summary": "474 points, 331 comments",
-      "publishedAt": "2026-12-17T05:55:27.000Z"
     },
     {
       "source": "Hacker News",
@@ -646,7 +691,7 @@
       "category": "general",
       "title": "Unshredding the Epstein Files",
       "link": "https://thijs.net/posts/epstein-files-unshredded",
-      "summary": "508 points, 189 comments",
+      "summary": "696 points, 252 comments",
       "publishedAt": "2026-12-17T04:44:07.000Z"
     },
     {
@@ -666,15 +711,6 @@
       "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
       "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) w…",
       "publishedAt": "2026-12-17T00:42:42.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Google Search now forcing login after 30 results",
-      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "summary": "411 points, 234 comments",
-      "publishedAt": "2026-12-17T00:17:40.000Z"
     },
     {
       "source": "OpenAI",
@@ -704,15 +740,6 @@
       "publishedAt": "2026-12-16T22:17:40.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Evolving a Coding Font for Astigmatism",
-      "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "summary": "200 points, 55 comments",
-      "publishedAt": "2026-12-16T21:03:11.000Z"
-    },
-    {
       "source": "Google DeepMind",
       "color": "#3762e2",
       "category": "ai",
@@ -720,15 +747,6 @@
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "summary": "",
       "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Own Your Phone",
-      "link": "https://www.ownyourphone.org/",
-      "summary": "1769 points, 509 comments",
-      "publishedAt": "2026-12-16T19:58:25.000Z"
     },
     {
       "source": "Ars Technica",
@@ -745,7 +763,7 @@
       "category": "general",
       "title": "Internet Friends",
       "link": "https://xkcd.com/3338/",
-      "summary": "2188 points, 443 comments",
+      "summary": "2921 points, 594 comments",
       "publishedAt": "2026-12-16T18:53:47.000Z"
     },
     {
@@ -1152,24 +1170,6 @@
       "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "publishedAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web…",
-      "publishedAt": "2026-12-13T23:45:15.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'l…",
-      "publishedAt": "2026-12-13T22:16:51.000Z"
     },
     {
       "source": "InfoQ AI/ML",
