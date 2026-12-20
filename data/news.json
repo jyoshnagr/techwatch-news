@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:49:49.273Z",
+  "updatedAt": "2026-12-20T03:57:24.704Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,21 +52,70 @@
       "category": "ai"
     }
   ],
-  "itemCount": 164,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 176,
+  "errors": [],
   "items": [
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Don't Pay Claude API Rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "summary": "4 points, 0 comments",
+      "publishedAt": "2026-12-20T03:36:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "35 points, 13 comments",
+      "publishedAt": "2026-12-20T02:44:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "summary": "8 points, 0 comments",
+      "publishedAt": "2026-12-20T02:43:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "summary": "149 points, 24 comments",
+      "publishedAt": "2026-12-20T02:16:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "106 points, 87 comments",
+      "publishedAt": "2026-12-20T00:59:15.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the vid…",
+      "publishedAt": "2026-12-19T23:56:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "544 points, 250 comments",
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
@@ -97,6 +146,15 @@
       "publishedAt": "2026-12-19T21:26:42.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "summary": "57 points, 21 comments",
+      "publishedAt": "2026-12-19T20:49:45.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -120,25 +178,16 @@
       "category": "general",
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
       "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "summary": "32 points, 0 comments",
+      "summary": "82 points, 6 comments",
       "publishedAt": "2026-12-19T20:02:01.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "link": "https://news.ycombinator.com/item?id=50968901",
-      "summary": "280 points, 47 comments",
-      "publishedAt": "2026-12-19T19:18:21.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "link": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "849 points, 289 comments",
+      "summary": "1196 points, 398 comments",
       "publishedAt": "2026-12-19T18:29:30.000Z"
     },
     {
@@ -165,17 +214,8 @@
       "category": "general",
       "title": "Brilliant computer chip Diné weaving",
       "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "summary": "110 points, 15 comments",
+      "summary": "146 points, 19 comments",
       "publishedAt": "2026-12-19T17:58:06.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "summary": "56 points, 4 comments",
-      "publishedAt": "2026-12-19T17:41:33.000Z"
     },
     {
       "source": "TechCrunch",
@@ -190,18 +230,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Precision Clock XL",
-      "link": "https://mitxela.com/projects/precision_clock_xl",
-      "summary": "32 points, 0 comments",
-      "publishedAt": "2026-12-19T17:15:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "link": "https://github.com/the-shop/mitnc",
-      "summary": "1500 points, 384 comments",
+      "summary": "1753 points, 417 comments",
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
@@ -210,7 +241,7 @@
       "category": "general",
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
       "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "summary": "210 points, 202 comments",
+      "summary": "301 points, 275 comments",
       "publishedAt": "2026-12-19T15:15:45.000Z"
     },
     {
@@ -246,7 +277,7 @@
       "category": "general",
       "title": "What code looks like when you're blind",
       "link": "https://quin.fyi/posts/what-code-looks-like.html",
-      "summary": "117 points, 15 comments",
+      "summary": "256 points, 38 comments",
       "publishedAt": "2026-12-19T14:10:05.000Z"
     },
     {
@@ -255,7 +286,7 @@
       "category": "general",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "summary": "1759 points, 654 comments",
+      "summary": "2146 points, 751 comments",
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -298,18 +329,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "summary": "1018 points, 302 comments",
-      "publishedAt": "2026-12-19T08:04:59.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "summary": "90 points, 42 comments",
+      "summary": "234 points, 121 comments",
       "publishedAt": "2026-12-19T03:48:35.000Z"
     },
     {
@@ -406,10 +428,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Digital Watercolors Postcards",
-      "link": "https://postcards.olup.me/windward-point",
-      "summary": "32 points, 3 comments",
-      "publishedAt": "2026-12-18T22:19:41.000Z"
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "summary": "24 points, 10 comments",
+      "publishedAt": "2026-12-18T22:15:24.000Z"
     },
     {
       "source": "Ars Technica",
@@ -419,15 +441,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "publishedAt": "2026-12-18T21:59:31.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Assert – A new way to review software",
-      "link": "https://news.ycombinator.com/item?id=50957838",
-      "summary": "26 points, 19 comments",
-      "publishedAt": "2026-12-18T21:51:21.000Z"
     },
     {
       "source": "Simon Willison",
@@ -516,7 +529,7 @@
       "category": "general",
       "title": "City Wikis could make the internet kinda fun again",
       "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "summary": "86 points, 22 comments",
+      "summary": "218 points, 62 comments",
       "publishedAt": "2026-12-18T18:47:10.000Z"
     },
     {
@@ -651,7 +664,7 @@
       "category": "general",
       "title": "Notes from atop the A.I. summit",
       "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "summary": "57 points, 22 comments",
+      "summary": "190 points, 102 comments",
       "publishedAt": "2026-12-18T13:52:39.000Z"
     },
     {
@@ -723,7 +736,7 @@
       "category": "general",
       "title": "FLAME: Modified LAME MP3 encoder",
       "link": "https://github.com/marcoarment/flame",
-      "summary": "61 points, 18 comments",
+      "summary": "146 points, 57 comments",
       "publishedAt": "2026-12-18T01:47:45.000Z"
     },
     {
@@ -907,6 +920,15 @@
       "publishedAt": "2026-12-17T14:00:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The idea was so cool I just had to try it",
+      "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "summary": "27 points, 0 comments",
+      "publishedAt": "2026-12-17T13:20:14.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -961,6 +983,15 @@
       "publishedAt": "2026-12-16T22:17:40.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z"
+    },
+    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -968,6 +999,15 @@
       "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should ha…",
       "publishedAt": "2026-12-16T16:35:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z"
     },
     {
       "source": "Google AI",
@@ -986,15 +1026,6 @@
       "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize cli…",
       "publishedAt": "2026-12-16T14:56:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "ADHD Simulator",
-      "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "summary": "52 points, 20 comments",
-      "publishedAt": "2026-12-16T11:46:09.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1051,22 +1082,13 @@
       "publishedAt": "2026-12-15T23:54:07.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
+      "source": "Google DeepMind",
+      "color": "#3762e2",
       "category": "ai",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: dataset…",
-      "publishedAt": "2026-12-15T22:58:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The law of leaky abstractions (2002)",
-      "link": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-      "summary": "67 points, 17 comments",
-      "publishedAt": "2026-12-15T18:30:12.000Z"
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z"
     },
     {
       "source": "OpenAI",
@@ -1094,6 +1116,15 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1130,6 +1161,15 @@
       "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg fo…",
       "publishedAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z"
     },
     {
       "source": "OpenAI",
@@ -1222,6 +1262,15 @@
       "publishedAt": "2026-12-13T15:59:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1247,6 +1296,15 @@
       "link": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The…",
       "publishedAt": "2026-12-10T17:59:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1283,6 +1341,15 @@
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "publishedAt": "2026-12-10T16:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1330,6 +1397,24 @@
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1355,6 +1440,24 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "summary": "Here are Google’s latest AI updates from November 2026",
       "publishedAt": "2026-12-03T17:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "publishedAt": "2026-12-01T17:01:46.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "publishedAt": "2026-12-01T16:58:29.000Z"
     },
     {
       "source": "Anthropic",
