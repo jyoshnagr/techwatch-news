@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:06:41.949Z",
+  "updatedAt": "2026-12-20T23:08:36.182Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -56,6 +56,51 @@
   "errors": [],
   "items": [
     {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently,…",
+      "publishedAt": "2026-12-20T22:50:17.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "publishedAt": "2026-12-20T21:48:42.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "publishedAt": "2026-12-20T21:05:06.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "summary": "29 points, 2 comments",
+      "publishedAt": "2026-12-20T20:53:11.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "240 points, 65 comments",
+      "publishedAt": "2026-12-20T19:52:05.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -70,7 +115,7 @@
       "category": "general",
       "title": "3FS: High Performance Distributed Filesystem",
       "link": "https://github.com/deepseek-ai/3fs",
-      "summary": "57 points, 16 comments",
+      "summary": "226 points, 46 comments",
       "publishedAt": "2026-12-20T18:22:56.000Z"
     },
     {
@@ -79,8 +124,17 @@
       "category": "general",
       "title": "A 17 year old macOS bug",
       "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "summary": "15 points, 0 comments",
+      "summary": "110 points, 15 comments",
       "publishedAt": "2026-12-20T18:11:16.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "What models do when humanity disappears",
+      "link": "https://octopus-os.si/experiments/silent-earth/",
+      "summary": "60 points, 26 comments",
+      "publishedAt": "2026-12-20T18:09:31.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -106,7 +160,7 @@
       "category": "general",
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "link": "https://luxir.org/",
-      "summary": "14 points, 0 comments",
+      "summary": "86 points, 16 comments",
       "publishedAt": "2026-12-20T17:54:24.000Z"
     },
     {
@@ -115,17 +169,8 @@
       "category": "general",
       "title": "Lode Runner 2099 (now with online vs/coop play)",
       "link": "https://loderunner2099.techpique.com",
-      "summary": "6 points, 0 comments",
+      "summary": "49 points, 14 comments",
       "publishedAt": "2026-12-20T17:41:43.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-      "summary": "57 points, 31 comments",
-      "publishedAt": "2026-12-20T17:35:58.000Z"
     },
     {
       "source": "TechCrunch",
@@ -146,24 +191,6 @@
       "publishedAt": "2026-12-20T17:05:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "summary": "69 points, 33 comments",
-      "publishedAt": "2026-12-20T16:57:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "It's already too late",
-      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "summary": "510 points, 474 comments",
-      "publishedAt": "2026-12-20T16:41:00.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -178,7 +205,7 @@
       "category": "general",
       "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "summary": "49 points, 18 comments",
+      "summary": "74 points, 46 comments",
       "publishedAt": "2026-12-20T15:23:44.000Z"
     },
     {
@@ -187,7 +214,7 @@
       "category": "general",
       "title": "Ask HN: What are your predictions for 2027?",
       "link": "https://news.ycombinator.com/item?id=50977627",
-      "summary": "66 points, 108 comments",
+      "summary": "299 points, 716 comments",
       "publishedAt": "2026-12-20T15:06:01.000Z"
     },
     {
@@ -214,7 +241,7 @@
       "category": "general",
       "title": "Block Anthropic traffic from your websites",
       "link": "https://github.com/LEXUGE/robotic",
-      "summary": "1165 points, 472 comments",
+      "summary": "1327 points, 566 comments",
       "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
@@ -223,7 +250,7 @@
       "category": "general",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "publishedAt": "2026-12-20T12:05:36.000Z"
     },
     {
@@ -241,7 +268,7 @@
       "category": "general",
       "title": "40C3 – Schedule Calendar",
       "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "summary": "152 points, 24 comments",
+      "summary": "203 points, 37 comments",
       "publishedAt": "2026-12-20T10:20:00.000Z"
     },
     {
@@ -250,7 +277,7 @@
       "category": "general",
       "title": "Show HN: A web browser for going down rabbit holes",
       "link": "https://news.ycombinator.com/item?id=50975131",
-      "summary": "330 points, 158 comments",
+      "summary": "384 points, 172 comments",
       "publishedAt": "2026-12-20T09:50:06.000Z"
     },
     {
@@ -259,7 +286,7 @@
       "category": "general",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "link": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "450 points, 116 comments",
+      "summary": "522 points, 134 comments",
       "publishedAt": "2026-12-20T07:48:49.000Z"
     },
     {
@@ -315,15 +342,6 @@
       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "publishedAt": "2026-12-19T20:05:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "1750 points, 519 comments",
-      "publishedAt": "2026-12-19T18:29:30.000Z"
     },
     {
       "source": "TechCrunch",
@@ -385,7 +403,7 @@
       "category": "general",
       "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "summary": "86 points, 9 comments",
+      "summary": "113 points, 13 comments",
       "publishedAt": "2026-12-19T14:15:53.000Z"
     },
     {
@@ -432,15 +450,6 @@
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
       "publishedAt": "2026-12-19T02:45:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The next version of Bluetooth will stream video",
-      "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-      "summary": "36 points, 21 comments",
-      "publishedAt": "2026-12-19T02:13:35.000Z"
     },
     {
       "source": "TechCrunch",
@@ -709,8 +718,17 @@
       "category": "general",
       "title": "Mistral 5 Architecture Notes",
       "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "summary": "82 points, 2 comments",
+      "summary": "277 points, 36 comments",
       "publishedAt": "2026-12-18T14:51:24.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "summary": "10 points, 4 comments",
+      "publishedAt": "2026-12-18T13:48:10.000Z"
     },
     {
       "source": "Ars Technica",
@@ -725,7 +743,7 @@
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
-      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle",
       "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
       "publishedAt": "2026-12-18T12:00:00.000Z"
@@ -776,30 +794,12 @@
       "publishedAt": "2026-12-18T07:10:13.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "publishedAt": "2026-12-18T01:32:25.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "publishedAt": "2026-12-18T01:02:00.000Z"
-    },
-    {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
       "title": "We Still Need to Memorise",
       "link": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "summary": "234 points, 88 comments",
+      "summary": "288 points, 109 comments",
       "publishedAt": "2026-12-18T00:31:00.000Z"
     },
     {
@@ -889,7 +889,7 @@
       "category": "general",
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "link": "https://mightycamera.com/pro",
-      "summary": "158 points, 49 comments",
+      "summary": "190 points, 60 comments",
       "publishedAt": "2026-12-17T17:41:40.000Z"
     },
     {
@@ -925,8 +925,17 @@
       "category": "general",
       "title": "Rome: Rise and Fall – A new C64 strategy game",
       "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "summary": "122 points, 39 comments",
+      "summary": "175 points, 59 comments",
       "publishedAt": "2026-12-17T15:51:17.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "summary": "89 points, 22 comments",
+      "publishedAt": "2026-12-17T14:00:17.000Z"
     },
     {
       "source": "Google AI",
@@ -1049,7 +1058,7 @@
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
-      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+      "title": "Article: Building Privacy-Aware MCP Servers: an Engineering Runbook",
       "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-bo…",
       "publishedAt": "2026-12-16T09:00:00.000Z"
@@ -1080,15 +1089,6 @@
       "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back…",
-      "publishedAt": "2026-12-15T23:54:07.000Z"
     },
     {
       "source": "Google DeepMind",
