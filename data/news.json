@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:24:40.960Z",
+  "updatedAt": "2026-12-22T05:50:26.654Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,14 +52,135 @@
       "category": "ai"
     }
   ],
-  "itemCount": 164,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 175,
+  "errors": [],
   "items": [
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "link": "https://jason.today/radiance-sweeping-post",
+      "summary": "7 points, 0 comments",
+      "publishedAt": "2026-12-22T04:53:09.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "summary": "24 points, 0 comments",
+      "publishedAt": "2026-12-22T03:39:25.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "summary": "209 points, 49 comments",
+      "publishedAt": "2026-12-22T03:33:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "summary": "167 points, 23 comments",
+      "publishedAt": "2026-12-22T02:25:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": "322 points, 134 comments",
+      "publishedAt": "2026-12-22T02:18:16.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "summary": "360 points, 84 comments",
+      "publishedAt": "2026-12-22T02:10:43.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "link": "https://mesmer.tools/free-tools/tts-generator",
+      "summary": "97 points, 20 comments",
+      "publishedAt": "2026-12-22T00:48:53.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scor…",
+      "publishedAt": "2026-12-21T23:59:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "link": "https://twitter.com/littmath/status/2135122318204526837",
+      "summary": "334 points, 72 comments",
+      "publishedAt": "2026-12-21T23:59:00.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capab…",
+      "publishedAt": "2026-12-21T23:47:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Apple Container (2025)",
+      "link": "https://github.com/apple/container",
+      "summary": "175 points, 32 comments",
+      "publishedAt": "2026-12-21T23:42:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "1456 points, 452 comments",
+      "publishedAt": "2026-12-21T23:34:20.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday…",
+      "publishedAt": "2026-12-21T23:05:26.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal governmen…",
+      "publishedAt": "2026-12-21T22:37:01.000Z"
+    },
     {
       "source": "Ars Technica",
       "color": "#ff4e00",
@@ -73,19 +194,10 @@
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "publishedAt": "2026-12-21T21:55:48.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "summary": "7 points, 0 comments",
-      "publishedAt": "2026-12-21T21:46:34.000Z"
     },
     {
       "source": "TechCrunch",
@@ -93,7 +205,7 @@
       "category": "general",
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
       "publishedAt": "2026-12-21T21:46:02.000Z"
     },
     {
@@ -138,7 +250,7 @@
       "category": "general",
       "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
       "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile…",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
       "publishedAt": "2026-12-21T21:31:09.000Z"
     },
     {
@@ -149,15 +261,6 @@
       "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
       "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
       "publishedAt": "2026-12-21T21:31:05.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "summary": "118 points, 38 comments",
-      "publishedAt": "2026-12-21T21:10:34.000Z"
     },
     {
       "source": "Ars Technica",
@@ -172,18 +275,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "summary": "87 points, 32 comments",
-      "publishedAt": "2026-12-21T20:57:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "macOS Golden Gate 27.3.1 Released",
       "link": "https://support.apple.com/en-us/150285",
-      "summary": "35 points, 14 comments",
+      "summary": "148 points, 83 comments",
       "publishedAt": "2026-12-21T20:56:46.000Z"
     },
     {
@@ -194,15 +288,6 @@
       "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
       "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on Dece…",
       "publishedAt": "2026-12-21T20:50:41.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
-      "summary": "262 points, 78 comments",
-      "publishedAt": "2026-12-21T20:45:25.000Z"
     },
     {
       "source": "Ars Technica",
@@ -237,7 +322,7 @@
       "category": "general",
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "link": "https://commontraces.org/",
-      "summary": "112 points, 19 comments",
+      "summary": "602 points, 231 comments",
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -246,7 +331,7 @@
       "category": "general",
       "title": "Opus 5.6 and Sonnet 5.6",
       "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "724 points, 706 comments",
+      "summary": "1095 points, 1237 comments",
       "publishedAt": "2026-12-21T19:36:02.000Z"
     },
     {
@@ -268,15 +353,6 @@
       "publishedAt": "2026-12-21T19:11:18.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "summary": "79 points, 42 comments",
-      "publishedAt": "2026-12-21T19:10:16.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -293,24 +369,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was…",
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Git 2.98.0 Released",
-      "link": "https://lwn.net/Articles/1115628/",
-      "summary": "49 points, 6 comments",
-      "publishedAt": "2026-12-21T18:24:44.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "summary": "79 points, 24 comments",
-      "publishedAt": "2026-12-21T18:23:27.000Z"
     },
     {
       "source": "TechCrunch",
@@ -331,15 +389,6 @@
       "publishedAt": "2026-12-21T18:05:35.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-      "summary": "563 points, 300 comments",
-      "publishedAt": "2026-12-21T18:04:34.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -354,7 +403,7 @@
       "category": "general",
       "title": "Google Antigravity on Android and iOS",
       "link": "https://antigravity.google/blog/antigravity-mobile/",
-      "summary": "280 points, 96 comments",
+      "summary": "438 points, 148 comments",
       "publishedAt": "2026-12-21T17:48:14.000Z"
     },
     {
@@ -381,7 +430,7 @@
       "category": "general",
       "title": "Pi Roam",
       "link": "https://pi.dev/roam",
-      "summary": "579 points, 169 comments",
+      "summary": "759 points, 216 comments",
       "publishedAt": "2026-12-21T17:05:56.000Z"
     },
     {
@@ -390,7 +439,7 @@
       "category": "general",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "publishedAt": "2026-12-21T17:00:00.000Z"
     },
     {
@@ -430,15 +479,6 @@
       "publishedAt": "2026-12-21T16:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "summary": "239 points, 73 comments",
-      "publishedAt": "2026-12-21T15:50:02.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -473,15 +513,6 @@
       "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of c…",
       "publishedAt": "2026-12-21T15:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Anti-Singularity",
-      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "summary": "207 points, 97 comments",
-      "publishedAt": "2026-12-21T14:56:45.000Z"
     },
     {
       "source": "TechCrunch",
@@ -520,24 +551,6 @@
       "publishedAt": "2026-12-21T14:34:10.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "summary": "198 points, 115 comments",
-      "publishedAt": "2026-12-21T14:31:34.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Darktable 5.8.0",
-      "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "summary": "244 points, 61 comments",
-      "publishedAt": "2026-12-21T14:25:54.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -547,31 +560,13 @@
       "publishedAt": "2026-12-21T14:00:00.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh…",
-      "publishedAt": "2026-12-21T14:00:00.000Z"
-    },
-    {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics/",
-      "summary": "301 points, 136 comments",
-      "publishedAt": "2026-12-21T13:56:21.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "summary": "292 points, 112 comments",
-      "publishedAt": "2026-12-21T12:54:46.000Z"
+      "title": "OpenAI Voyager",
+      "link": "https://openai.com/index/voyager/",
+      "summary": "594 points, 401 comments",
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "source": "Ars Technica",
@@ -583,15 +578,6 @@
       "publishedAt": "2026-12-21T12:00:51.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that,…",
-      "publishedAt": "2026-12-21T12:00:00.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -599,6 +585,15 @@
       "link": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must a…",
       "publishedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "summary": "62 points, 7 comments",
+      "publishedAt": "2026-12-21T08:55:01.000Z"
     },
     {
       "source": "OpenAI",
@@ -631,6 +626,15 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -644,6 +648,15 @@
       "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently,…",
       "publishedAt": "2026-12-20T22:50:17.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "link": "https://github.com/vjeux/slean",
+      "summary": "40 points, 13 comments",
+      "publishedAt": "2026-12-20T22:13:35.000Z"
     },
     {
       "source": "TechCrunch",
@@ -750,7 +763,7 @@
       "category": "general",
       "title": "Vending-Bench 3",
       "link": "https://andonlabs.com/evals/vending-bench-3",
-      "summary": "57 points, 21 comments",
+      "summary": "117 points, 40 comments",
       "publishedAt": "2026-12-19T02:07:57.000Z"
     },
     {
@@ -937,9 +950,9 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -955,9 +968,9 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -1060,22 +1073,22 @@
       "publishedAt": "2026-12-16T23:54:15.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
+      "source": "Google DeepMind",
+      "color": "#3762e2",
       "category": "ai",
-      "title": "xkcd 3338: Internet Friends",
-      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "publishedAt": "2026-12-16T22:17:40.000Z"
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
+      "source": "Google DeepMind",
+      "color": "#3762e2",
       "category": "ai",
-      "title": "California Brown Pelican",
-      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should ha…",
-      "publishedAt": "2026-12-16T16:35:00.000Z"
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z"
     },
     {
       "source": "Google AI",
@@ -1132,13 +1145,13 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "OpenAI",
-      "color": "#10a37f",
+      "source": "Google DeepMind",
+      "color": "#3762e2",
       "category": "ai",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z"
     },
     {
       "source": "OpenAI",
@@ -1150,6 +1163,15 @@
       "publishedAt": "2026-12-15T18:00:00.000Z"
     },
     {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1157,6 +1179,15 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1195,6 +1226,15 @@
       "publishedAt": "2026-12-15T10:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z"
+    },
+    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1211,15 +1251,6 @@
       "link": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "publishedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "source": "OpenAI",
-      "color": "#10a37f",
-      "category": "ai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "publishedAt": "2026-12-14T20:00:00.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1249,6 +1280,15 @@
       "publishedAt": "2026-12-13T15:59:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1265,6 +1305,15 @@
       "link": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduli…",
       "publishedAt": "2026-12-11T11:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1303,6 +1352,15 @@
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1339,6 +1397,24 @@
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1355,6 +1431,24 @@
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "publishedAt": "2026-12-03T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "publishedAt": "2026-12-01T17:01:46.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "publishedAt": "2026-12-01T16:58:29.000Z"
     },
     {
       "source": "Anthropic",
@@ -1389,6 +1483,15 @@
       "category": "ai",
       "title": "Features",
       "link": "https://www.anthropic.com/news/features",
+      "summary": "",
+      "publishedAt": null
+    },
+    {
+      "source": "Anthropic",
+      "color": "#d97757",
+      "category": "ai",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "summary": "",
       "publishedAt": null
     },
@@ -1524,15 +1627,6 @@
       "category": "ai",
       "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
       "link": "https://www.anthropic.com/news/s1-sec",
-      "summary": "",
-      "publishedAt": null
-    },
-    {
-      "source": "Anthropic",
-      "color": "#d97757",
-      "category": "ai",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "summary": "",
       "publishedAt": null
     }
