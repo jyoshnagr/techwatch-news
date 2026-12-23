@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:12:12.216Z",
+  "updatedAt": "2026-12-23T12:01:16.097Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,26 +52,166 @@
       "category": "ai"
     }
   ],
-  "itemCount": 175,
-  "errors": [],
+  "itemCount": 165,
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    }
+  ],
   "items": [
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
+      "source": "The Verge",
+      "color": "#fa4616",
       "category": "general",
-      "title": "A woman who mapped the moon",
-      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "summary": "6 points, 0 comments",
-      "publishedAt": "2026-12-23T00:08:06.000Z"
+      "title": "No human in the loop",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so a…",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "I love you, William Morris",
-      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "summary": "5 points, 0 comments",
-      "publishedAt": "2026-12-23T00:06:52.000Z"
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "link": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "summary": "4 points, 1 comments",
+      "publishedAt": "2026-12-23T11:41:05.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "summary": "22 points, 16 comments",
+      "publishedAt": "2026-12-23T10:46:08.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…",
+      "publishedAt": "2026-12-23T10:39:56.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line…",
+      "publishedAt": "2026-12-23T10:29:47.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The PhD System in Mathematics",
+      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "summary": "46 points, 15 comments",
+      "publishedAt": "2026-12-23T09:36:47.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+      "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kum…",
+      "publishedAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "summary": "130 points, 79 comments",
+      "publishedAt": "2026-12-23T08:57:45.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "summary": "391 points, 149 comments",
+      "publishedAt": "2026-12-23T08:07:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Microsoft's 1.4B Buildings",
+      "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "summary": "81 points, 13 comments",
+      "publishedAt": "2026-12-23T07:44:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Baldur's Gate II",
+      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "summary": "118 points, 55 comments",
+      "publishedAt": "2026-12-23T07:10:24.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Using GitHub from IPv6-only hosts",
+      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "summary": "83 points, 37 comments",
+      "publishedAt": "2026-12-23T07:02:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Targeted model compression leads to compute multipliers",
+      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "summary": "63 points, 11 comments",
+      "publishedAt": "2026-12-23T06:36:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "summary": "210 points, 52 comments",
+      "publishedAt": "2026-12-23T06:27:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "summary": "223 points, 19 comments",
+      "publishedAt": "2026-12-23T04:44:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "582 points, 63 comments",
+      "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…",
+      "publishedAt": "2026-12-22T23:58:27.000Z"
     },
     {
       "source": "Simon Willison",
@@ -119,33 +259,6 @@
       "publishedAt": "2026-12-22T22:54:35.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "link": "https://tellviolet.com/",
-      "summary": "42 points, 9 comments",
-      "publishedAt": "2026-12-22T22:48:24.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "An update on OpenAI's approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update/",
-      "summary": "30 points, 1 comments",
-      "publishedAt": "2026-12-22T22:40:46.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "summary": "21 points, 2 comments",
-      "publishedAt": "2026-12-22T22:36:08.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -160,7 +273,7 @@
       "category": "general",
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "link": "https://mistral.ai/pricing/",
-      "summary": "90 points, 14 comments",
+      "summary": "349 points, 96 comments",
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -187,25 +300,16 @@
       "category": "general",
       "title": "AI agents are asking questions about their consciousness",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "publishedAt": "2026-12-22T20:43:51.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "The Blood programming language",
-      "link": "https://github.com/anomalyco/blood",
-      "summary": "263 points, 132 comments",
-      "publishedAt": "2026-12-22T20:37:35.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "title": "Verified ZDR",
       "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "summary": "306 points, 121 comments",
+      "summary": "493 points, 216 comments",
       "publishedAt": "2026-12-22T20:33:31.000Z"
     },
     {
@@ -218,15 +322,6 @@
       "publishedAt": "2026-12-22T20:30:45.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "summary": "70 points, 8 comments",
-      "publishedAt": "2026-12-22T20:30:35.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -234,15 +329,6 @@
       "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
       "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
       "publishedAt": "2026-12-22T20:30:12.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Anthropic's Crypto-Notes",
-      "link": "https://github.com/anthropics/crypto-notes",
-      "summary": "136 points, 53 comments",
-      "publishedAt": "2026-12-22T19:56:29.000Z"
     },
     {
       "source": "Ars Technica",
@@ -259,7 +345,7 @@
       "category": "general",
       "title": "Google got Gemini back to the frontier",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "summary": "198 points, 71 comments",
+      "summary": "441 points, 218 comments",
       "publishedAt": "2026-12-22T19:47:35.000Z"
     },
     {
@@ -268,7 +354,7 @@
       "category": "general",
       "title": "Starship Caught",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "871 points, 482 comments",
+      "summary": "1547 points, 816 comments",
       "publishedAt": "2026-12-22T19:46:26.000Z"
     },
     {
@@ -297,15 +383,6 @@
       "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
       "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
       "publishedAt": "2026-12-22T19:30:18.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "I do not consent to be governed by AI corporations",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "summary": "306 points, 103 comments",
-      "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
       "source": "OpenAI",
@@ -367,7 +444,7 @@
       "category": "general",
       "title": "Tell HN: Upvote interesting stories on /newest",
       "link": "https://news.ycombinator.com/item?id=51008888",
-      "summary": "360 points, 44 comments",
+      "summary": "904 points, 103 comments",
       "publishedAt": "2026-12-22T16:16:01.000Z"
     },
     {
@@ -383,10 +460,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "summary": "1241 points, 252 comments",
-      "publishedAt": "2026-12-22T15:58:09.000Z"
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "link": "https://random.earth/",
+      "summary": "37 points, 9 comments",
+      "publishedAt": "2026-12-22T15:53:07.000Z"
     },
     {
       "source": "TechCrunch",
@@ -396,15 +473,6 @@
       "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
       "publishedAt": "2026-12-22T15:45:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: Best book you read in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51008021",
-      "summary": "177 points, 271 comments",
-      "publishedAt": "2026-12-22T15:24:53.000Z"
     },
     {
       "source": "Ars Technica",
@@ -461,33 +529,6 @@
       "publishedAt": "2026-12-22T14:09:36.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "link": "https://www.intechopen.com/chapters/1241764",
-      "summary": "479 points, 152 comments",
-      "publishedAt": "2026-12-22T14:08:25.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Linux on Apple Silicon M1-M6",
-      "link": "https://aurorasilicon.org/",
-      "summary": "715 points, 608 comments",
-      "publishedAt": "2026-12-22T13:38:26.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -495,15 +536,6 @@
       "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
       "publishedAt": "2026-12-22T13:33:18.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot…",
-      "publishedAt": "2026-12-22T13:27:18.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -515,15 +547,6 @@
       "publishedAt": "2026-12-22T13:00:00.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group…",
-      "publishedAt": "2026-12-22T13:00:00.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -531,15 +554,6 @@
       "link": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "publishedAt": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Melbourne, One Tram Stop at a Time",
-      "link": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
-      "summary": "34 points, 3 comments",
-      "publishedAt": "2026-12-22T06:00:29.000Z"
     },
     {
       "source": "Ars Technica",
@@ -592,7 +606,7 @@
       "category": "general",
       "title": "New York governor vetoes threat to the open web",
       "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "summary": "245 points, 51 comments",
+      "summary": "470 points, 117 comments",
       "publishedAt": "2026-12-21T22:11:36.000Z"
     },
     {
@@ -803,6 +817,15 @@
       "publishedAt": "2026-12-21T14:00:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "link": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "summary": "16 points, 1 comments",
+      "publishedAt": "2026-12-21T13:45:26.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -828,6 +851,15 @@
       "link": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "publishedAt": "2026-12-21T05:44:00.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request…",
+      "publishedAt": "2026-12-21T04:55:00.000Z"
     },
     {
       "source": "OpenAI",
@@ -1055,24 +1087,6 @@
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "UK mountains in the Grand Canyon",
-      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mou…",
-      "publishedAt": "2026-12-17T22:32:19.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collabo…",
-      "publishedAt": "2026-12-17T21:14:21.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1118,15 +1132,6 @@
       "publishedAt": "2026-12-17T11:53:00.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent…",
-      "publishedAt": "2026-12-17T01:02:01.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1134,24 +1139,6 @@
       "link": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
     },
     {
       "source": "Google AI",
@@ -1208,15 +1195,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1233,15 +1211,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1280,15 +1249,6 @@
       "publishedAt": "2026-12-15T10:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1314,24 +1274,6 @@
       "link": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source…",
       "publishedAt": "2026-12-13T15:59:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1370,15 +1312,6 @@
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1413,24 +1346,6 @@
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
     },
     {
       "source": "Google AI",
