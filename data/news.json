@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:28:21.658Z",
+  "updatedAt": "2026-12-24T05:12:10.392Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -64,9 +64,180 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "title": "A sonnet for another machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary": "233 points, 220 comments",
+      "publishedAt": "2026-12-24T02:13:48.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "summary": "71 points, 22 comments",
+      "publishedAt": "2026-12-24T01:38:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "link": "https://nissestyrelsen.dk/en/index.html",
+      "summary": "16 points, 6 comments",
+      "publishedAt": "2026-12-24T00:50:46.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Dat…",
+      "publishedAt": "2026-12-23T23:55:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "summary": "339 points, 185 comments",
+      "publishedAt": "2026-12-23T23:53:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "192 points, 60 comments",
+      "publishedAt": "2026-12-23T23:51:07.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "In Memoriam: Clint Eastwood",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "publishedAt": "2026-12-23T23:10:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "summary": "160 points, 117 comments",
+      "publishedAt": "2026-12-23T23:10:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ono-Sendai Model 7",
+      "link": "https://runbeyondreality.com/",
+      "summary": "47 points, 20 comments",
+      "publishedAt": "2026-12-23T23:06:06.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "summary": "88 points, 30 comments",
+      "publishedAt": "2026-12-23T22:12:22.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codeba…",
+      "publishedAt": "2026-12-23T22:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarif…",
+      "publishedAt": "2026-12-23T21:40:44.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "summary": "164 points, 90 comments",
+      "publishedAt": "2026-12-23T21:18:15.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the G…",
+      "publishedAt": "2026-12-23T21:09:22.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "summary": "96 points, 37 comments",
+      "publishedAt": "2026-12-23T21:04:41.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "publishedAt": "2026-12-23T21:00:50.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "summary": "179 points, 13 comments",
+      "publishedAt": "2026-12-23T20:57:30.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "link": "https://hexagonmath.org/2612.06298v1",
+      "summary": "90 points, 15 comments",
+      "publishedAt": "2026-12-23T20:45:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "summary": "9 points, 0 comments",
+      "summary": "156 points, 39 comments",
       "publishedAt": "2026-12-23T20:02:11.000Z"
     },
     {
@@ -75,17 +246,8 @@
       "category": "general",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "8 points, 0 comments",
+      "summary": "139 points, 74 comments",
       "publishedAt": "2026-12-23T19:56:25.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "link": "https://gpumart.com/listings",
-      "summary": "33 points, 40 comments",
-      "publishedAt": "2026-12-23T19:34:22.000Z"
     },
     {
       "source": "TechCrunch",
@@ -95,24 +257,6 @@
       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards…",
       "publishedAt": "2026-12-23T19:27:01.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Technobenedictine Way",
-      "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "summary": "7 points, 1 comments",
-      "publishedAt": "2026-12-23T19:21:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-      "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-      "summary": "94 points, 64 comments",
-      "publishedAt": "2026-12-23T19:02:35.000Z"
     },
     {
       "source": "Ars Technica",
@@ -129,8 +273,17 @@
       "category": "general",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the fr…",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f…",
       "publishedAt": "2026-12-23T18:51:10.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "summary": "The Kobo Libra Colour lets you take notes using the Kobo Stylus 2, which is an optional purchase. | Image: Rakuten Kobo Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to…",
+      "publishedAt": "2026-12-23T18:47:35.000Z"
     },
     {
       "source": "Ars Technica",
@@ -142,15 +295,6 @@
       "publishedAt": "2026-12-23T18:30:32.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "No human or AI has collected our security bounty yet",
-      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "summary": "55 points, 33 comments",
-      "publishedAt": "2026-12-23T18:20:05.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -158,15 +302,6 @@
       "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
       "publishedAt": "2026-12-23T18:12:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "What happened to SkyMall's IP addresses?",
-      "link": "https://quin.fyi/posts/skymall.html",
-      "summary": "57 points, 16 comments",
-      "publishedAt": "2026-12-23T17:58:39.000Z"
     },
     {
       "source": "Ars Technica",
@@ -183,7 +318,7 @@
       "category": "general",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "167 points, 78 comments",
+      "summary": "386 points, 177 comments",
       "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
@@ -208,18 +343,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Inference engineering for decision models",
-      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "summary": "63 points, 7 comments",
-      "publishedAt": "2026-12-23T17:15:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Shellvetica",
       "link": "https://eieio.games/shellvetica/",
-      "summary": "548 points, 93 comments",
+      "summary": "993 points, 140 comments",
       "publishedAt": "2026-12-23T17:13:48.000Z"
     },
     {
@@ -246,7 +372,7 @@
       "category": "general",
       "title": "Beating optimized CUDA with ordinary Rust",
       "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "summary": "196 points, 88 comments",
+      "summary": "328 points, 128 comments",
       "publishedAt": "2026-12-23T16:29:20.000Z"
     },
     {
@@ -298,7 +424,7 @@
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
       "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
       "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch ga…",
       "publishedAt": "2026-12-23T15:15:42.000Z"
@@ -349,78 +475,6 @@
       "publishedAt": "2026-12-23T14:03:21.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "link": "https://yle.fi/a/74-20263893",
-      "summary": "211 points, 189 comments",
-      "publishedAt": "2026-12-23T14:00:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "link": "https://github.com/erfanzar/inferrex",
-      "summary": "266 points, 75 comments",
-      "publishedAt": "2026-12-23T13:43:24.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "summary": "The Neo now has competent rivals. | Photo: Antonio G. Di Benedetto / The Verge Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actu…",
-      "publishedAt": "2026-12-23T13:30:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Undocumented Hacker News Features",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented",
-      "summary": "459 points, 140 comments",
-      "publishedAt": "2026-12-23T13:18:34.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The year wearables got creepy",
-      "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when…",
-      "publishedAt": "2026-12-23T13:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "summary": "99 points, 59 comments",
-      "publishedAt": "2026-12-23T12:36:47.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "summary": "104 points, 10 comments",
-      "publishedAt": "2026-12-23T12:33:51.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on…",
-      "publishedAt": "2026-12-23T12:30:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -457,30 +511,21 @@
       "publishedAt": "2026-12-23T09:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Baldur's Gate II",
-      "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "summary": "290 points, 150 comments",
-      "publishedAt": "2026-12-23T07:10:24.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "summary": "428 points, 138 comments",
-      "publishedAt": "2026-12-23T06:27:34.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "source": "OpenAI",
+      "color": "#10a37f",
+      "category": "ai",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "publishedAt": "2026-12-23T00:00:00.000Z"
     },
     {
@@ -613,10 +658,19 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "link": "https://github.com/manurueda/dardo",
-      "summary": "25 points, 5 comments",
-      "publishedAt": "2026-12-22T18:44:32.000Z"
+      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+      "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+      "summary": "12 points, 0 comments",
+      "publishedAt": "2026-12-22T18:25:40.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "summary": "60 points, 32 comments",
+      "publishedAt": "2026-12-22T17:40:08.000Z"
     },
     {
       "source": "TechCrunch",
@@ -664,15 +718,6 @@
       "publishedAt": "2026-12-22T15:45:15.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-      "publishedAt": "2026-12-22T15:22:25.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -680,15 +725,6 @@
       "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "publishedAt": "2026-12-22T15:00:00.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "publishedAt": "2026-12-22T14:12:21.000Z"
     },
     {
       "source": "TechCrunch",
@@ -721,10 +757,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
-      "link": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
-      "summary": "63 points, 6 comments",
-      "publishedAt": "2026-12-22T08:37:11.000Z"
+      "title": "We are entering the software singularity",
+      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "summary": "540 points, 812 comments",
+      "publishedAt": "2026-12-22T00:22:44.000Z"
     },
     {
       "source": "OpenAI",
@@ -808,15 +844,6 @@
       "publishedAt": "2026-12-21T20:27:51.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "publishedAt": "2026-12-21T20:14:47.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -874,18 +901,18 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "publishedAt": "2026-12-21T00:00:00.000Z"
     },
     {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "publishedAt": "2026-12-21T00:00:00.000Z"
     },
     {
@@ -1051,21 +1078,12 @@
       "publishedAt": "2026-12-18T07:10:13.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Quoting Gilad Edelman",
-      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, th…",
-      "publishedAt": "2026-12-18T00:27:27.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -1090,9 +1108,9 @@
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
@@ -1195,15 +1213,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "OpenAI",
-      "color": "#10a37f",
-      "category": "ai",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1265,15 +1274,6 @@
       "link": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "AI failures affect real people. In her QCon London talk Ethical AI is an Engineering Problem, Clara Higuera recommended treating ethics as a tool that should be engineered across the AI lifecycle. She suggested asking qu…",
       "publishedAt": "2026-12-14T10:40:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
-      "link": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source…",
-      "publishedAt": "2026-12-13T15:59:00.000Z"
     },
     {
       "source": "Google AI",
