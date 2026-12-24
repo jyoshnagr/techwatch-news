@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:12:10.392Z",
+  "updatedAt": "2026-12-24T17:04:26.373Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,40 +52,287 @@
       "category": "ai"
     }
   ],
-  "itemCount": 165,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 176,
+  "errors": [],
   "items": [
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
+      "source": "TechCrunch",
+      "color": "#0aa860",
       "category": "general",
-      "title": "A sonnet for another machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "summary": "233 points, 220 comments",
-      "publishedAt": "2026-12-24T02:13:48.000Z"
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "publishedAt": "2026-12-24T16:38:02.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "publishedAt": "2026-12-24T16:01:28.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "link": "https://news.ycombinator.com/item?id=51031812",
-      "summary": "71 points, 22 comments",
-      "publishedAt": "2026-12-24T01:38:28.000Z"
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "link": "https://news.ycombinator.com/item?id=51039208",
+      "summary": "50 points, 47 comments",
+      "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "link": "https://nissestyrelsen.dk/en/index.html",
-      "summary": "16 points, 6 comments",
-      "publishedAt": "2026-12-24T00:50:46.000Z"
+      "title": "Merry Christmas!",
+      "link": "https://news.ycombinator.com/item?id=51039205",
+      "summary": "172 points, 44 comments",
+      "publishedAt": "2026-12-24T15:58:26.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Hackintosh Is Back",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summary": "123 points, 54 comments",
+      "publishedAt": "2026-12-24T15:42:51.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "publishedAt": "2026-12-24T15:40:17.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op…",
+      "publishedAt": "2026-12-24T15:30:00.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "publishedAt": "2026-12-24T15:00:23.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Rust 1.101.0",
+      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "summary": "109 points, 13 comments",
+      "publishedAt": "2026-12-24T14:10:34.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "publishedAt": "2026-12-24T13:45:26.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Loyal Puli 1.5",
+      "link": "https://loyal.ai/puli1.5",
+      "summary": "113 points, 33 comments",
+      "publishedAt": "2026-12-24T13:33:24.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "link": "https://github.com/guilt/buse",
+      "summary": "34 points, 19 comments",
+      "publishedAt": "2026-12-24T13:12:45.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
+      "publishedAt": "2026-12-24T13:08:03.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "publishedAt": "2026-12-24T13:00:41.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "summary": "With a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th. | Image: Lucasfilm The window for getting gifts delivered in time for Christmas is rapidly closi…",
+      "publishedAt": "2026-12-24T13:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "OpenAI has banned composing music in Codex",
+      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "272 points, 144 comments",
+      "publishedAt": "2026-12-24T12:47:51.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe…",
+      "publishedAt": "2026-12-24T12:34:55.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "link": "https://mafrance.app/jugementOVMF.pdf",
+      "summary": "51 points, 35 comments",
+      "publishedAt": "2026-12-24T12:13:57.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "publishedAt": "2026-12-24T12:00:10.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+      "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+      "publishedAt": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l…",
+      "publishedAt": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "summary": "545 points, 94 comments",
+      "publishedAt": "2026-12-24T11:45:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "summary": "1121 points, 570 comments",
+      "publishedAt": "2026-12-24T11:35:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "706 points, 436 comments",
+      "publishedAt": "2026-12-24T11:33:09.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it call…",
+      "publishedAt": "2026-12-24T11:27:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "link": "https://mackgrenfell.com/berlin-wall",
+      "summary": "121 points, 62 comments",
+      "publishedAt": "2026-12-24T11:07:04.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and…",
+      "publishedAt": "2026-12-24T10:50:37.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "summary": "138 points, 63 comments",
+      "publishedAt": "2026-12-24T10:20:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "summary": "217 points, 79 comments",
+      "publishedAt": "2026-12-24T08:12:25.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "link": "https://www.fermionresearch.com/research/neutrino-2/",
+      "summary": "599 points, 280 comments",
+      "publishedAt": "2026-12-24T06:01:58.000Z"
     },
     {
       "source": "Simon Willison",
@@ -97,49 +344,13 @@
       "publishedAt": "2026-12-23T23:55:15.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "summary": "339 points, 185 comments",
-      "publishedAt": "2026-12-23T23:53:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "link": "https://devin.ai/blog/neon-vs-opus",
-      "summary": "192 points, 60 comments",
-      "publishedAt": "2026-12-23T23:51:07.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "publishedAt": "2026-12-23T23:10:59.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "I Stand with ASML",
-      "link": "https://lithowar.com/stand-with-asml/",
-      "summary": "160 points, 117 comments",
-      "publishedAt": "2026-12-23T23:10:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ono-Sendai Model 7",
-      "link": "https://runbeyondreality.com/",
-      "summary": "47 points, 20 comments",
-      "publishedAt": "2026-12-23T23:06:06.000Z"
     },
     {
       "source": "TechCrunch",
@@ -149,15 +360,6 @@
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "publishedAt": "2026-12-23T22:19:38.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Tragedy of WebRTC",
-      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "summary": "88 points, 30 comments",
-      "publishedAt": "2026-12-23T22:12:22.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -178,15 +380,6 @@
       "publishedAt": "2026-12-23T21:40:44.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "summary": "164 points, 90 comments",
-      "publishedAt": "2026-12-23T21:18:15.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -196,15 +389,6 @@
       "publishedAt": "2026-12-23T21:09:22.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "summary": "96 points, 37 comments",
-      "publishedAt": "2026-12-23T21:04:41.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -212,42 +396,6 @@
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "publishedAt": "2026-12-23T21:00:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Paged Out Issue #10 [pdf]",
-      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "summary": "179 points, 13 comments",
-      "publishedAt": "2026-12-23T20:57:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "link": "https://hexagonmath.org/2612.06298v1",
-      "summary": "90 points, 15 comments",
-      "publishedAt": "2026-12-23T20:45:35.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "summary": "156 points, 39 comments",
-      "publishedAt": "2026-12-23T20:02:11.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "139 points, 74 comments",
-      "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
       "source": "TechCrunch",
@@ -313,15 +461,6 @@
       "publishedAt": "2026-12-23T17:50:51.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "386 points, 177 comments",
-      "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -345,17 +484,8 @@
       "category": "general",
       "title": "Shellvetica",
       "link": "https://eieio.games/shellvetica/",
-      "summary": "993 points, 140 comments",
+      "summary": "1251 points, 160 comments",
       "publishedAt": "2026-12-23T17:13:48.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung anno…",
-      "publishedAt": "2026-12-23T16:46:55.000Z"
     },
     {
       "source": "TechCrunch",
@@ -367,24 +497,6 @@
       "publishedAt": "2026-12-23T16:43:29.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "summary": "328 points, 128 comments",
-      "publishedAt": "2026-12-23T16:29:20.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear…",
-      "publishedAt": "2026-12-23T16:07:21.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -392,15 +504,6 @@
       "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "publishedAt": "2026-12-23T16:01:07.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "2026, shipped",
-      "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consid…",
-      "publishedAt": "2026-12-23T16:00:00.000Z"
     },
     {
       "source": "Ars Technica",
@@ -421,33 +524,6 @@
       "publishedAt": "2026-12-23T15:30:14.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch ga…",
-      "publishedAt": "2026-12-23T15:15:42.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt…",
-      "publishedAt": "2026-12-23T15:13:22.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exq…",
-      "publishedAt": "2026-12-23T15:00:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -466,13 +542,13 @@
       "publishedAt": "2026-12-23T14:24:32.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
+      "source": "Hacker News",
+      "color": "#ff6600",
       "category": "general",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "summary": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subw…",
-      "publishedAt": "2026-12-23T14:03:21.000Z"
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+      "summary": "29 points, 22 comments",
+      "publishedAt": "2026-12-23T13:03:36.000Z"
     },
     {
       "source": "Ars Technica",
@@ -509,6 +585,15 @@
       "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kum…",
       "publishedAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Community Sans: an average of crowdsourced handwriting",
+      "link": "https://communitysans.com/",
+      "summary": "61 points, 10 comments",
+      "publishedAt": "2026-12-23T01:25:21.000Z"
     },
     {
       "source": "OpenAI",
@@ -628,24 +713,6 @@
       "publishedAt": "2026-12-22T20:30:12.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-      "publishedAt": "2026-12-22T19:55:05.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-      "publishedAt": "2026-12-22T19:30:18.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -658,19 +725,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
-      "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-      "summary": "12 points, 0 comments",
-      "publishedAt": "2026-12-22T18:25:40.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "summary": "60 points, 32 comments",
-      "publishedAt": "2026-12-22T17:40:08.000Z"
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "link": "https://news.uga.edu/glowing-deer/",
+      "summary": "12 points, 4 comments",
+      "publishedAt": "2026-12-22T17:27:32.000Z"
     },
     {
       "source": "TechCrunch",
@@ -680,15 +738,6 @@
       "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
       "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
       "publishedAt": "2026-12-22T17:21:13.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "publishedAt": "2026-12-22T17:20:26.000Z"
     },
     {
       "source": "TechCrunch",
@@ -727,6 +776,15 @@
       "publishedAt": "2026-12-22T15:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -759,7 +817,7 @@
       "category": "general",
       "title": "We are entering the software singularity",
       "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "summary": "540 points, 812 comments",
+      "summary": "829 points, 1207 comments",
       "publishedAt": "2026-12-22T00:22:44.000Z"
     },
     {
@@ -788,51 +846,6 @@
       "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capab…",
       "publishedAt": "2026-12-21T23:47:39.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "publishedAt": "2026-12-21T21:55:48.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "publishedAt": "2026-12-21T21:46:02.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "publishedAt": "2026-12-21T21:41:00.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "publishedAt": "2026-12-21T21:35:40.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "publishedAt": "2026-12-21T21:31:09.000Z"
     },
     {
       "source": "Simon Willison",
@@ -1168,6 +1181,24 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1213,6 +1244,15 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1220,6 +1260,15 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1258,6 +1307,15 @@
       "publishedAt": "2026-12-15T10:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1267,13 +1325,22 @@
       "publishedAt": "2026-12-14T17:20:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
+      "source": "Google DeepMind",
+      "color": "#3762e2",
       "category": "ai",
-      "title": "Differences between Ethics and Regulation in AI Development",
-      "link": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "AI failures affect real people. In her QCon London talk Ethical AI is an Engineering Problem, Clara Higuera recommended treating ethics as a tool that should be engineered across the AI lifecycle. She suggested asking qu…",
-      "publishedAt": "2026-12-14T10:40:00.000Z"
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1312,6 +1379,15 @@
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1346,6 +1422,24 @@
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
     },
     {
       "source": "Google AI",
