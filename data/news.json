@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:56:58.923Z",
+  "updatedAt": "2026-12-25T05:28:34.129Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,14 +52,27 @@
       "category": "ai"
     }
   ],
-  "itemCount": 164,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 175,
+  "errors": [],
   "items": [
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "summary": "69 points, 9 comments",
+      "publishedAt": "2026-12-25T02:58:54.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "summary": "49 points, 25 comments",
+      "publishedAt": "2026-12-25T02:49:27.000Z"
+    },
     {
       "source": "Simon Willison",
       "color": "#b3541e",
@@ -68,15 +81,6 @@
       "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasett…",
       "publishedAt": "2026-12-24T22:58:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "link": "https://github.com/ombrine/ombrine",
-      "summary": "20 points, 19 comments",
-      "publishedAt": "2026-12-24T22:37:23.000Z"
     },
     {
       "source": "TechCrunch",
@@ -91,18 +95,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "summary": "71 points, 10 comments",
-      "publishedAt": "2026-12-24T21:58:46.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "link": "https://calif.io/research/airdrop",
-      "summary": "72 points, 10 comments",
+      "summary": "222 points, 69 comments",
       "publishedAt": "2026-12-24T21:42:31.000Z"
     },
     {
@@ -120,7 +115,7 @@
       "category": "general",
       "title": "Roc is sans-io",
       "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "summary": "69 points, 14 comments",
+      "summary": "116 points, 16 comments",
       "publishedAt": "2026-12-24T20:40:16.000Z"
     },
     {
@@ -129,7 +124,7 @@
       "category": "general",
       "title": "Backdoor in upstream anacron since Dec 2025",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "225 points, 38 comments",
+      "summary": "426 points, 113 comments",
       "publishedAt": "2026-12-24T19:48:05.000Z"
     },
     {
@@ -145,9 +140,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "An Ode to Header Files",
+      "title": "An Ode to Header Files (2025)",
       "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "summary": "99 points, 68 comments",
+      "summary": "118 points, 89 comments",
       "publishedAt": "2026-12-24T18:33:57.000Z"
     },
     {
@@ -165,7 +160,7 @@
       "category": "general",
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "summary": "173 points, 71 comments",
+      "summary": "226 points, 103 comments",
       "publishedAt": "2026-12-24T17:05:01.000Z"
     },
     {
@@ -190,9 +185,18 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51039205",
+      "summary": "1111 points, 351 comments",
+      "publishedAt": "2026-12-24T15:58:26.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "384 points, 184 comments",
+      "summary": "461 points, 213 comments",
       "publishedAt": "2026-12-24T15:42:51.000Z"
     },
     {
@@ -318,7 +322,7 @@
       "category": "general",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "summary": "625 points, 983 comments",
+      "summary": "741 points, 1049 comments",
       "publishedAt": "2026-12-24T11:23:22.000Z"
     },
     {
@@ -336,7 +340,7 @@
       "category": "general",
       "title": "I built a live commentator for my kids' table hockey game",
       "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "summary": "81 points, 13 comments",
+      "summary": "129 points, 21 comments",
       "publishedAt": "2026-12-24T10:33:33.000Z"
     },
     {
@@ -345,7 +349,7 @@
       "category": "general",
       "title": "The IBM mainframe: How it runs and why it survives (2023)",
       "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "summary": "106 points, 38 comments",
+      "summary": "146 points, 64 comments",
       "publishedAt": "2026-12-24T03:58:11.000Z"
     },
     {
@@ -363,7 +367,7 @@
       "category": "general",
       "title": "The hard problem of consciousness doesn't correlate with anything",
       "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "summary": "142 points, 236 comments",
+      "summary": "224 points, 392 comments",
       "publishedAt": "2026-12-23T23:50:16.000Z"
     },
     {
@@ -426,7 +430,7 @@
       "category": "general",
       "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
       "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "summary": "105 points, 58 comments",
+      "summary": "158 points, 80 comments",
       "publishedAt": "2026-12-23T20:50:59.000Z"
     },
     {
@@ -435,7 +439,7 @@
       "category": "general",
       "title": "Show HN: Say Sans – see how English sounds",
       "link": "https://adam.am/saysans/",
-      "summary": "148 points, 83 comments",
+      "summary": "198 points, 99 comments",
       "publishedAt": "2026-12-23T20:34:29.000Z"
     },
     {
@@ -453,7 +457,7 @@
       "category": "general",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "857 points, 309 comments",
+      "summary": "1281 points, 445 comments",
       "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
@@ -525,7 +529,7 @@
       "category": "general",
       "title": "Shellvetica",
       "link": "https://eieio.games/shellvetica/",
-      "summary": "1330 points, 164 comments",
+      "summary": "1357 points, 165 comments",
       "publishedAt": "2026-12-23T17:13:48.000Z"
     },
     {
@@ -565,15 +569,6 @@
       "publishedAt": "2026-12-23T15:30:14.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-      "link": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
-      "summary": "21 points, 2 comments",
-      "publishedAt": "2026-12-23T15:29:43.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -588,7 +583,7 @@
       "category": "general",
       "title": "I spent three months investigating Pangram's false positives",
       "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "summary": "55 points, 5 comments",
+      "summary": "126 points, 69 comments",
       "publishedAt": "2026-12-23T14:39:11.000Z"
     },
     {
@@ -633,7 +628,7 @@
       "category": "general",
       "title": "Cutting files is a broken abstraction",
       "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "summary": "41 points, 11 comments",
+      "summary": "63 points, 28 comments",
       "publishedAt": "2026-12-23T10:29:11.000Z"
     },
     {
@@ -808,6 +803,15 @@
       "publishedAt": "2026-12-22T15:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -876,7 +880,7 @@
       "category": "general",
       "title": "Getting Started with Open Models",
       "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "summary": "562 points, 75 comments",
+      "summary": "875 points, 122 comments",
       "publishedAt": "2026-12-21T14:59:51.000Z"
     },
     {
@@ -1186,6 +1190,24 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1231,6 +1253,15 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1238,6 +1269,15 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1276,6 +1316,33 @@
       "publishedAt": "2026-12-15T10:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "publishedAt": "2026-12-11T14:59:34.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:06:40.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1312,6 +1379,15 @@
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "publishedAt": "2026-12-10T13:59:25.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1346,6 +1422,24 @@
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z"
     },
     {
       "source": "Google AI",
