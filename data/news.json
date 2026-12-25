@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:04:26.373Z",
+  "updatedAt": "2026-12-24T23:56:58.923Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,9 +52,122 @@
       "category": "ai"
     }
   ],
-  "itemCount": 176,
-  "errors": [],
+  "itemCount": 164,
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    }
+  ],
   "items": [
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasett…",
+      "publishedAt": "2026-12-24T22:58:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "link": "https://github.com/ombrine/ombrine",
+      "summary": "20 points, 19 comments",
+      "publishedAt": "2026-12-24T22:37:23.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "publishedAt": "2026-12-24T22:32:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "summary": "71 points, 10 comments",
+      "publishedAt": "2026-12-24T21:58:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "summary": "72 points, 10 comments",
+      "publishedAt": "2026-12-24T21:42:31.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and…",
+      "publishedAt": "2026-12-24T21:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "summary": "69 points, 14 comments",
+      "publishedAt": "2026-12-24T20:40:16.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "225 points, 38 comments",
+      "publishedAt": "2026-12-24T19:48:05.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "publishedAt": "2026-12-24T18:44:38.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "An Ode to Header Files",
+      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "summary": "99 points, 68 comments",
+      "publishedAt": "2026-12-24T18:33:57.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv…",
+      "publishedAt": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "summary": "173 points, 71 comments",
+      "publishedAt": "2026-12-24T17:05:01.000Z"
+    },
     {
       "source": "TechCrunch",
       "color": "#0aa860",
@@ -77,27 +190,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "link": "https://news.ycombinator.com/item?id=51039208",
-      "summary": "50 points, 47 comments",
-      "publishedAt": "2026-12-24T15:58:39.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Merry Christmas!",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "summary": "172 points, 44 comments",
-      "publishedAt": "2026-12-24T15:58:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Hackintosh Is Back",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "123 points, 54 comments",
+      "summary": "384 points, 184 comments",
       "publishedAt": "2026-12-24T15:42:51.000Z"
     },
     {
@@ -137,40 +232,13 @@
       "publishedAt": "2026-12-24T15:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Rust 1.101.0",
-      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "summary": "109 points, 13 comments",
-      "publishedAt": "2026-12-24T14:10:34.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "publishedAt": "2026-12-24T13:45:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Loyal Puli 1.5",
-      "link": "https://loyal.ai/puli1.5",
-      "summary": "113 points, 33 comments",
-      "publishedAt": "2026-12-24T13:33:24.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "link": "https://github.com/guilt/buse",
-      "summary": "34 points, 19 comments",
-      "publishedAt": "2026-12-24T13:12:45.000Z"
     },
     {
       "source": "The Verge",
@@ -200,15 +268,6 @@
       "publishedAt": "2026-12-24T13:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "OpenAI has banned composing music in Codex",
-      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "summary": "272 points, 144 comments",
-      "publishedAt": "2026-12-24T12:47:51.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -216,15 +275,6 @@
       "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe…",
       "publishedAt": "2026-12-24T12:34:55.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
-      "link": "https://mafrance.app/jugementOVMF.pdf",
-      "summary": "51 points, 35 comments",
-      "publishedAt": "2026-12-24T12:13:57.000Z"
     },
     {
       "source": "Ars Technica",
@@ -254,33 +304,6 @@
       "publishedAt": "2026-12-24T12:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "summary": "545 points, 94 comments",
-      "publishedAt": "2026-12-24T11:45:46.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Judge bans Meta glasses in the Netherlands",
-      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "summary": "1121 points, 570 comments",
-      "publishedAt": "2026-12-24T11:35:41.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "706 points, 436 comments",
-      "publishedAt": "2026-12-24T11:33:09.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -293,10 +316,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "link": "https://mackgrenfell.com/berlin-wall",
-      "summary": "121 points, 62 comments",
-      "publishedAt": "2026-12-24T11:07:04.000Z"
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "summary": "625 points, 983 comments",
+      "publishedAt": "2026-12-24T11:23:22.000Z"
     },
     {
       "source": "The Verge",
@@ -311,28 +334,19 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "summary": "138 points, 63 comments",
-      "publishedAt": "2026-12-24T10:20:46.000Z"
+      "title": "I built a live commentator for my kids' table hockey game",
+      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "summary": "81 points, 13 comments",
+      "publishedAt": "2026-12-24T10:33:33.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "summary": "217 points, 79 comments",
-      "publishedAt": "2026-12-24T08:12:25.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "link": "https://www.fermionresearch.com/research/neutrino-2/",
-      "summary": "599 points, 280 comments",
-      "publishedAt": "2026-12-24T06:01:58.000Z"
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "summary": "106 points, 38 comments",
+      "publishedAt": "2026-12-24T03:58:11.000Z"
     },
     {
       "source": "Simon Willison",
@@ -342,6 +356,15 @@
       "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Dat…",
       "publishedAt": "2026-12-23T23:55:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "summary": "142 points, 236 comments",
+      "publishedAt": "2026-12-23T23:50:16.000Z"
     },
     {
       "source": "Ars Technica",
@@ -398,13 +421,40 @@
       "publishedAt": "2026-12-23T21:00:50.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "summary": "105 points, 58 comments",
+      "publishedAt": "2026-12-23T20:50:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "link": "https://adam.am/saysans/",
+      "summary": "148 points, 83 comments",
+      "publishedAt": "2026-12-23T20:34:29.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
       "title": "Tesla delivers its first Cybercab to a private customer",
       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards…",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standard…",
       "publishedAt": "2026-12-23T19:27:01.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "summary": "857 points, 309 comments",
+      "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
       "source": "Ars Technica",
@@ -423,15 +473,6 @@
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f…",
       "publishedAt": "2026-12-23T18:51:10.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "summary": "The Kobo Libra Colour lets you take notes using the Kobo Stylus 2, which is an optional purchase. | Image: Rakuten Kobo Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to…",
-      "publishedAt": "2026-12-23T18:47:35.000Z"
     },
     {
       "source": "Ars Technica",
@@ -484,7 +525,7 @@
       "category": "general",
       "title": "Shellvetica",
       "link": "https://eieio.games/shellvetica/",
-      "summary": "1251 points, 160 comments",
+      "summary": "1330 points, 164 comments",
       "publishedAt": "2026-12-23T17:13:48.000Z"
     },
     {
@@ -524,6 +565,15 @@
       "publishedAt": "2026-12-23T15:30:14.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "link": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "summary": "21 points, 2 comments",
+      "publishedAt": "2026-12-23T15:29:43.000Z"
+    },
+    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -533,6 +583,15 @@
       "publishedAt": "2026-12-23T14:41:35.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "I spent three months investigating Pangram's false positives",
+      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "summary": "55 points, 5 comments",
+      "publishedAt": "2026-12-23T14:39:11.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -540,15 +599,6 @@
       "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
       "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
       "publishedAt": "2026-12-23T14:24:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
-      "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
-      "summary": "29 points, 22 comments",
-      "publishedAt": "2026-12-23T13:03:36.000Z"
     },
     {
       "source": "Ars Technica",
@@ -578,6 +628,15 @@
       "publishedAt": "2026-12-23T10:29:47.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Cutting files is a broken abstraction",
+      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "summary": "41 points, 11 comments",
+      "publishedAt": "2026-12-23T10:29:11.000Z"
+    },
+    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -585,15 +644,6 @@
       "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kum…",
       "publishedAt": "2026-12-23T09:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Community Sans: an average of crowdsourced handwriting",
-      "link": "https://communitysans.com/",
-      "summary": "61 points, 10 comments",
-      "publishedAt": "2026-12-23T01:25:21.000Z"
     },
     {
       "source": "OpenAI",
@@ -695,15 +745,6 @@
       "publishedAt": "2026-12-22T20:43:51.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
-      "publishedAt": "2026-12-22T20:30:45.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -720,15 +761,6 @@
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "White-tailed deer glow under UV light, generating photoluminescence",
-      "link": "https://news.uga.edu/glowing-deer/",
-      "summary": "12 points, 4 comments",
-      "publishedAt": "2026-12-22T17:27:32.000Z"
     },
     {
       "source": "TechCrunch",
@@ -776,24 +808,6 @@
       "publishedAt": "2026-12-22T15:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "publishedAt": "2026-12-22T13:33:18.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -810,15 +824,6 @@
       "link": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "publishedAt": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "We are entering the software singularity",
-      "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "summary": "829 points, 1207 comments",
-      "publishedAt": "2026-12-22T00:22:44.000Z"
     },
     {
       "source": "OpenAI",
@@ -864,6 +869,15 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Getting Started with Open Models",
+      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "summary": "562 points, 75 comments",
+      "publishedAt": "2026-12-21T14:59:51.000Z"
     },
     {
       "source": "OpenAI",
@@ -1082,15 +1096,6 @@
       "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "llm-openai-via-codex 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing…",
-      "publishedAt": "2026-12-18T07:10:13.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1181,24 +1186,6 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1244,15 +1231,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1260,15 +1238,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1307,42 +1276,6 @@
       "publishedAt": "2026-12-15T10:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-      "link": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for controlling the token cost of multi-agent applications on Amazon Bedrock AgentCore. By Daniel Dominguez",
-      "publishedAt": "2026-12-14T17:20:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1377,15 +1310,6 @@
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "publishedAt": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
     },
     {
       "source": "Google AI",
@@ -1424,24 +1348,6 @@
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1449,15 +1355,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "publishedAt": "2026-12-07T18:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
     },
     {
       "source": "Anthropic",
