@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:28:34.129Z",
+  "updatedAt": "2026-12-25T17:05:52.995Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,26 +52,238 @@
       "category": "ai"
     }
   ],
-  "itemCount": 175,
-  "errors": [],
+  "itemCount": 164,
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    }
+  ],
   "items": [
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Christmas HN Edition?",
+      "link": "https://news.ycombinator.com/item?id=51050983",
+      "summary": "25 points, 13 comments",
+      "publishedAt": "2026-12-25T16:21:43.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Inference Cooperative is AI under users' control",
+      "link": "https://docs.inference.coop/",
+      "summary": "35 points, 3 comments",
+      "publishedAt": "2026-12-25T15:49:54.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gif…",
+      "publishedAt": "2026-12-25T15:45:33.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "69 points, 51 comments",
+      "publishedAt": "2026-12-25T15:34:21.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "link": "https://news.ycombinator.com/item?id=51050386",
+      "summary": "19 points, 14 comments",
+      "publishedAt": "2026-12-25T15:19:36.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "summary": "44 points, 9 comments",
+      "publishedAt": "2026-12-25T14:59:14.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "summary": "221 points, 94 comments",
+      "publishedAt": "2026-12-25T14:59:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "summary": "131 points, 20 comments",
+      "publishedAt": "2026-12-25T14:24:43.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "summary": "18 points, 0 comments",
+      "publishedAt": "2026-12-25T14:05:26.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "link": "https://github.com/cl3m/swift-native",
+      "summary": "30 points, 7 comments",
+      "publishedAt": "2026-12-25T14:02:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "summary": "32 points, 3 comments",
+      "publishedAt": "2026-12-25T14:00:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Grug Brained Developer (2022)",
+      "link": "https://grugbrain.dev/",
+      "summary": "354 points, 119 comments",
+      "publishedAt": "2026-12-25T13:35:44.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his fr…",
+      "publishedAt": "2026-12-25T13:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "summary": "66 points, 12 comments",
+      "publishedAt": "2026-12-25T12:52:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "link": "https://news.ycombinator.com/item?id=51048950",
+      "summary": "81 points, 25 comments",
+      "publishedAt": "2026-12-25T12:47:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "summary": "544 points, 200 comments",
+      "publishedAt": "2026-12-25T12:45:18.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about…",
+      "publishedAt": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty…",
+      "publishedAt": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of…",
+      "publishedAt": "2026-12-25T11:31:54.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "link": "https://japan.kfc.co.jp/news_release/8208",
+      "summary": "154 points, 81 comments",
+      "publishedAt": "2026-12-25T11:12:12.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary": "This holiday season, give the gift of repairability.",
+      "publishedAt": "2026-12-25T11:00:28.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance,…",
+      "publishedAt": "2026-12-25T07:09:00.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchma…",
+      "publishedAt": "2026-12-25T06:06:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "summary": "1237 points, 372 comments",
+      "publishedAt": "2026-12-25T05:34:38.000Z"
+    },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
       "title": "What's New in Ruby 4.1",
       "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "69 points, 9 comments",
+      "summary": "251 points, 111 comments",
       "publishedAt": "2026-12-25T02:58:54.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Zerotier Data Security Incident",
-      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "summary": "49 points, 25 comments",
-      "publishedAt": "2026-12-25T02:49:27.000Z"
     },
     {
       "source": "Simon Willison",
@@ -92,15 +304,6 @@
       "publishedAt": "2026-12-24T22:32:42.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
-      "summary": "222 points, 69 comments",
-      "publishedAt": "2026-12-24T21:42:31.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -113,18 +316,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "summary": "116 points, 16 comments",
-      "publishedAt": "2026-12-24T20:40:16.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Backdoor in upstream anacron since Dec 2025",
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "426 points, 113 comments",
+      "summary": "671 points, 256 comments",
       "publishedAt": "2026-12-24T19:48:05.000Z"
     },
     {
@@ -137,15 +331,6 @@
       "publishedAt": "2026-12-24T18:44:38.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "An Ode to Header Files (2025)",
-      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "summary": "118 points, 89 comments",
-      "publishedAt": "2026-12-24T18:33:57.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -153,15 +338,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv…",
       "publishedAt": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "summary": "226 points, 103 comments",
-      "publishedAt": "2026-12-24T17:05:01.000Z"
     },
     {
       "source": "TechCrunch",
@@ -180,24 +356,6 @@
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "publishedAt": "2026-12-24T16:01:28.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "summary": "1111 points, 351 comments",
-      "publishedAt": "2026-12-24T15:58:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "461 points, 213 comments",
-      "publishedAt": "2026-12-24T15:42:51.000Z"
     },
     {
       "source": "TechCrunch",
@@ -317,42 +475,6 @@
       "publishedAt": "2026-12-24T11:27:03.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "summary": "741 points, 1049 comments",
-      "publishedAt": "2026-12-24T11:23:22.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and…",
-      "publishedAt": "2026-12-24T10:50:37.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "summary": "129 points, 21 comments",
-      "publishedAt": "2026-12-24T10:33:33.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "summary": "146 points, 64 comments",
-      "publishedAt": "2026-12-24T03:58:11.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -360,15 +482,6 @@
       "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Dat…",
       "publishedAt": "2026-12-23T23:55:15.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "summary": "224 points, 392 comments",
-      "publishedAt": "2026-12-23T23:50:16.000Z"
     },
     {
       "source": "Ars Technica",
@@ -398,24 +511,6 @@
       "publishedAt": "2026-12-23T22:00:00.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarif…",
-      "publishedAt": "2026-12-23T21:40:44.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the G…",
-      "publishedAt": "2026-12-23T21:09:22.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -423,24 +518,6 @@
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "publishedAt": "2026-12-23T21:00:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "summary": "158 points, 80 comments",
-      "publishedAt": "2026-12-23T20:50:59.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "link": "https://adam.am/saysans/",
-      "summary": "198 points, 99 comments",
-      "publishedAt": "2026-12-23T20:34:29.000Z"
     },
     {
       "source": "TechCrunch",
@@ -457,7 +534,7 @@
       "category": "general",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "1281 points, 445 comments",
+      "summary": "1830 points, 641 comments",
       "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
@@ -524,15 +601,6 @@
       "publishedAt": "2026-12-23T17:20:38.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Shellvetica",
-      "link": "https://eieio.games/shellvetica/",
-      "summary": "1357 points, 165 comments",
-      "publishedAt": "2026-12-23T17:13:48.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -578,15 +646,6 @@
       "publishedAt": "2026-12-23T14:41:35.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "I spent three months investigating Pangram's false positives",
-      "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "summary": "126 points, 69 comments",
-      "publishedAt": "2026-12-23T14:39:11.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -621,15 +680,6 @@
       "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line…",
       "publishedAt": "2026-12-23T10:29:47.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Cutting files is a broken abstraction",
-      "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "summary": "63 points, 28 comments",
-      "publishedAt": "2026-12-23T10:29:11.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -722,15 +772,6 @@
       "publishedAt": "2026-12-22T21:13:30.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "publishedAt": "2026-12-22T20:54:28.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -803,15 +844,6 @@
       "publishedAt": "2026-12-22T15:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "publishedAt": "2026-12-22T14:02:46.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -880,7 +912,7 @@
       "category": "general",
       "title": "Getting Started with Open Models",
       "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "summary": "875 points, 122 comments",
+      "summary": "1335 points, 183 comments",
       "publishedAt": "2026-12-21T14:59:51.000Z"
     },
     {
@@ -1046,15 +1078,6 @@
       "publishedAt": "2026-12-18T16:00:00.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself…",
-      "publishedAt": "2026-12-18T15:33:37.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1071,15 +1094,6 @@
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "publishedAt": "2026-12-18T11:30:00.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "Quoting Hang Xu",
-      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding…",
-      "publishedAt": "2026-12-18T08:03:51.000Z"
     },
     {
       "source": "OpenAI",
@@ -1190,24 +1204,6 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1235,15 +1231,6 @@
       "publishedAt": "2026-12-16T11:00:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "Article: Building Privacy-Aware MCP Servers: an Engineering Runbook",
-      "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-bo…",
-      "publishedAt": "2026-12-16T09:00:00.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1253,15 +1240,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1269,15 +1247,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1305,42 +1274,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "publishedAt": "2026-12-15T14:00:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-      "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg fo…",
-      "publishedAt": "2026-12-15T10:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1379,15 +1312,6 @@
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1422,24 +1346,6 @@
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
     },
     {
       "source": "Google AI",
