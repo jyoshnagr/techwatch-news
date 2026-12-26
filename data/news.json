@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:55:08.875Z",
+  "updatedAt": "2026-12-26T11:29:14.721Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -59,10 +59,64 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "link": "https://mindstalk.net/vinge/vinge-sing.html",
-      "summary": "13 points, 0 comments",
-      "publishedAt": "2026-12-26T02:23:44.000Z"
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "summary": "8 points, 0 comments",
+      "publishedAt": "2026-12-26T11:10:31.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "10 points, 2 comments",
+      "publishedAt": "2026-12-26T10:26:18.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infir…",
+      "publishedAt": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "summary": "72 points, 32 comments",
+      "publishedAt": "2026-12-26T06:49:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Bookworm is a 3D PDF reader",
+      "link": "https://github.com/resarytrew/bookworm",
+      "summary": "32 points, 7 comments",
+      "publishedAt": "2026-12-26T06:32:15.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "summary": "69 points, 60 comments",
+      "publishedAt": "2026-12-26T06:21:09.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are ma…",
+      "publishedAt": "2026-12-26T05:10:47.000Z"
     },
     {
       "source": "Hacker News",
@@ -70,7 +124,7 @@
       "category": "general",
       "title": "In-browser STM32 bare metal Arduino-like IDE",
       "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "summary": "21 points, 1 comments",
+      "summary": "56 points, 7 comments",
       "publishedAt": "2026-12-26T01:53:14.000Z"
     },
     {
@@ -79,17 +133,8 @@
       "category": "general",
       "title": "Thin NbP wires outperform copper in computer chips",
       "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "summary": "31 points, 24 comments",
+      "summary": "92 points, 57 comments",
       "publishedAt": "2026-12-26T00:39:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Dolphin Progress Release 2612",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "summary": "86 points, 16 comments",
-      "publishedAt": "2026-12-26T00:37:41.000Z"
     },
     {
       "source": "TechCrunch",
@@ -113,19 +158,19 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Evil Attractor States in LLMs",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "summary": "143 points, 93 comments",
-      "publishedAt": "2026-12-25T23:17:07.000Z"
+      "title": "150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "summary": "107 points, 35 comments",
+      "publishedAt": "2026-12-25T22:34:07.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "summary": "73 points, 22 comments",
-      "publishedAt": "2026-12-25T22:34:07.000Z"
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "summary": "483 points, 432 comments",
+      "publishedAt": "2026-12-25T21:29:57.000Z"
     },
     {
       "source": "Hacker News",
@@ -133,7 +178,7 @@
       "category": "general",
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "link": "https://github.com/daedlock/hyperbox",
-      "summary": "144 points, 75 comments",
+      "summary": "187 points, 111 comments",
       "publishedAt": "2026-12-25T20:26:59.000Z"
     },
     {
@@ -142,7 +187,7 @@
       "category": "general",
       "title": "I Built a Ruby Compiler",
       "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "summary": "120 points, 72 comments",
+      "summary": "158 points, 94 comments",
       "publishedAt": "2026-12-25T20:05:39.000Z"
     },
     {
@@ -151,7 +196,7 @@
       "category": "general",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "link": "https://news.ycombinator.com/item?id=51053147",
-      "summary": "261 points, 459 comments",
+      "summary": "442 points, 685 comments",
       "publishedAt": "2026-12-25T19:53:20.000Z"
     },
     {
@@ -160,17 +205,8 @@
       "category": "general",
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "summary": "148 points, 14 comments",
+      "summary": "188 points, 22 comments",
       "publishedAt": "2026-12-25T18:32:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
-      "summary": "155 points, 80 comments",
-      "publishedAt": "2026-12-25T18:26:27.000Z"
     },
     {
       "source": "Hacker News",
@@ -178,7 +214,7 @@
       "category": "general",
       "title": "Freenet 1.0",
       "link": "https://freenet.org/about/news/freenet-1-0/",
-      "summary": "867 points, 291 comments",
+      "summary": "1179 points, 405 comments",
       "publishedAt": "2026-12-25T18:01:56.000Z"
     },
     {
@@ -187,7 +223,7 @@
       "category": "general",
       "title": "World's largest telescope dome perform its first half-turn",
       "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "summary": "103 points, 38 comments",
+      "summary": "132 points, 62 comments",
       "publishedAt": "2026-12-25T17:57:49.000Z"
     },
     {
@@ -196,7 +232,7 @@
       "category": "general",
       "title": "Leonard Bernstein – What is a Melody? [video]",
       "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "summary": "85 points, 12 comments",
+      "summary": "129 points, 16 comments",
       "publishedAt": "2026-12-25T17:44:51.000Z"
     },
     {
@@ -205,7 +241,7 @@
       "category": "general",
       "title": "Inference Cooperative",
       "link": "https://docs.inference.coop/",
-      "summary": "322 points, 114 comments",
+      "summary": "379 points, 128 comments",
       "publishedAt": "2026-12-25T15:49:54.000Z"
     },
     {
@@ -221,18 +257,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Post-Millennium Problem 1",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "summary": "122 points, 50 comments",
-      "publishedAt": "2026-12-25T14:11:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "The Grug Brained Developer (2022)",
       "link": "https://grugbrain.dev/",
-      "summary": "609 points, 198 comments",
+      "summary": "672 points, 209 comments",
       "publishedAt": "2026-12-25T13:35:44.000Z"
     },
     {
@@ -243,15 +270,6 @@
       "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "summary": "A different kind of Negroni. I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his fr…",
       "publishedAt": "2026-12-25T13:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Teletext Museum",
-      "link": "https://teletext.mb21.co.uk/",
-      "summary": "58 points, 14 comments",
-      "publishedAt": "2026-12-25T12:03:11.000Z"
     },
     {
       "source": "The Verge",
@@ -295,7 +313,7 @@
       "category": "general",
       "title": "C-Portify: USB-B to USB-C conversion kit",
       "link": "https://github.com/1c3d1v3r/C-Portify",
-      "summary": "171 points, 39 comments",
+      "summary": "224 points, 69 comments",
       "publishedAt": "2026-12-25T09:12:35.000Z"
     },
     {
@@ -322,7 +340,7 @@
       "category": "general",
       "title": "A proposal for a new KDE design system",
       "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "summary": "134 points, 78 comments",
+      "summary": "241 points, 116 comments",
       "publishedAt": "2026-12-25T04:38:21.000Z"
     },
     {
@@ -1055,15 +1073,6 @@
       "publishedAt": "2026-12-18T19:54:46.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until…",
-      "publishedAt": "2026-12-18T17:30:39.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1242,15 +1251,6 @@
       "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize cli…",
       "publishedAt": "2026-12-16T14:56:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "Presentation: Reliable Retrieval for Production AI Systems",
-      "link": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding…",
-      "publishedAt": "2026-12-16T11:00:00.000Z"
     },
     {
       "source": "OpenAI",
