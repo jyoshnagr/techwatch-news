@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:17:57.011Z",
+  "updatedAt": "2026-12-26T23:25:42.061Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,9 +52,95 @@
       "category": "ai"
     }
   ],
-  "itemCount": 175,
-  "errors": [],
+  "itemCount": 164,
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    }
+  ],
   "items": [
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "summary": "3 points, 0 comments",
+      "publishedAt": "2026-12-26T23:19:56.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Reflections on Gandhi (1949)",
+      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "summary": "16 points, 6 comments",
+      "publishedAt": "2026-12-26T21:38:21.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "publishedAt": "2026-12-26T21:30:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "summary": "85 points, 16 comments",
+      "publishedAt": "2026-12-26T21:18:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Embrace the suck",
+      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "summary": "59 points, 59 comments",
+      "publishedAt": "2026-12-26T21:16:53.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "It’s a tough time for influencers",
+      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "publishedAt": "2026-12-26T20:56:38.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/",
+      "summary": "98 points, 23 comments",
+      "publishedAt": "2026-12-26T20:44:20.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "C/C++: Faster Than Light Compiler",
+      "link": "https://rysana.com/ftlc",
+      "summary": "67 points, 45 comments",
+      "publishedAt": "2026-12-26T20:23:20.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered…",
+      "publishedAt": "2026-12-26T20:19:00.000Z"
+    },
     {
       "source": "TechCrunch",
       "color": "#0aa860",
@@ -70,26 +156,8 @@
       "category": "general",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "summary": "52 points, 5 comments",
+      "summary": "127 points, 52 comments",
       "publishedAt": "2026-12-26T17:35:31.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "summary": "37 points, 7 comments",
-      "publishedAt": "2026-12-26T17:32:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "My blog does not have DNSSEC any more",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "summary": "30 points, 9 comments",
-      "publishedAt": "2026-12-26T16:48:44.000Z"
     },
     {
       "source": "Hacker News",
@@ -97,17 +165,8 @@
       "category": "general",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "summary": "366 points, 141 comments",
+      "summary": "678 points, 283 comments",
       "publishedAt": "2026-12-26T16:19:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Global Blackboard service outage due to security incident",
-      "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "summary": "78 points, 22 comments",
-      "publishedAt": "2026-12-26T16:09:16.000Z"
     },
     {
       "source": "TechCrunch",
@@ -122,18 +181,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "summary": "336 points, 145 comments",
-      "publishedAt": "2026-12-26T15:33:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "link": "https://news.ycombinator.com/item?id=51061881",
-      "summary": "683 points, 474 comments",
+      "summary": "1154 points, 845 comments",
       "publishedAt": "2026-12-26T15:10:46.000Z"
     },
     {
@@ -151,17 +201,8 @@
       "category": "general",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
       "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "summary": "91 points, 108 comments",
+      "summary": "227 points, 254 comments",
       "publishedAt": "2026-12-26T14:51:39.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "link": "https://status.gem.com",
-      "summary": "85 points, 47 comments",
-      "publishedAt": "2026-12-26T14:28:07.000Z"
     },
     {
       "source": "Hacker News",
@@ -169,7 +210,7 @@
       "category": "general",
       "title": "Simpler, Faster, Alternative to Nix",
       "link": "https://namios.dev/#",
-      "summary": "246 points, 121 comments",
+      "summary": "303 points, 152 comments",
       "publishedAt": "2026-12-26T13:08:10.000Z"
     },
     {
@@ -191,15 +232,6 @@
       "publishedAt": "2026-12-26T12:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "summary": "191 points, 52 comments",
-      "publishedAt": "2026-12-26T10:26:18.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -212,18 +244,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Moonotype: A font that runs Lua",
-      "link": "https://moonotype.jross.dev/",
-      "summary": "20 points, 3 comments",
-      "publishedAt": "2026-12-26T08:22:22.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "summary": "61 points, 0 comments",
+      "summary": "139 points, 25 comments",
       "publishedAt": "2026-12-26T06:07:48.000Z"
     },
     {
@@ -241,7 +264,7 @@
       "category": "general",
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "summary": "79 points, 4 comments",
+      "summary": "219 points, 52 comments",
       "publishedAt": "2026-12-26T00:31:37.000Z"
     },
     {
@@ -268,7 +291,7 @@
       "category": "general",
       "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
       "link": "https://arxiv.org/abs/1507.05724",
-      "summary": "21 points, 3 comments",
+      "summary": "61 points, 14 comments",
       "publishedAt": "2026-12-25T22:33:15.000Z"
     },
     {
@@ -277,17 +300,8 @@
       "category": "general",
       "title": "Roughly Here: Finds where you are from network delay alone",
       "link": "https://roughlyhere.com/",
-      "summary": "53 points, 28 comments",
+      "summary": "179 points, 83 comments",
       "publishedAt": "2026-12-25T20:55:43.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Building a Private AI Homelab",
-      "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-      "summary": "39 points, 15 comments",
-      "publishedAt": "2026-12-25T19:46:29.000Z"
     },
     {
       "source": "Hacker News",
@@ -295,7 +309,7 @@
       "category": "general",
       "title": "CosyAI: Cooperative Self-Hosting",
       "link": "https://cosyai.org/cooperative-self-hosting/",
-      "summary": "33 points, 9 comments",
+      "summary": "92 points, 31 comments",
       "publishedAt": "2026-12-25T19:23:56.000Z"
     },
     {
@@ -304,7 +318,7 @@
       "category": "general",
       "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
       "link": "https://github.com/bazelbuild/bazel/issues/32824",
-      "summary": "22 points, 2 comments",
+      "summary": "101 points, 18 comments",
       "publishedAt": "2026-12-25T19:02:26.000Z"
     },
     {
@@ -556,7 +570,7 @@
       "category": "general",
       "title": "We Built the Saturn V",
       "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "summary": "8 points, 2 comments",
+      "summary": "93 points, 26 comments",
       "publishedAt": "2026-12-24T02:53:05.000Z"
     },
     {
@@ -677,6 +691,15 @@
       "publishedAt": "2026-12-23T17:20:38.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Why milk comes in bags in parts of Canada (2020)",
+      "link": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
+      "summary": "19 points, 28 comments",
+      "publishedAt": "2026-12-23T17:18:05.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -684,6 +707,15 @@
       "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "publishedAt": "2026-12-23T16:43:29.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Midnight in Hanoi",
+      "link": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
+      "summary": "19 points, 0 comments",
+      "publishedAt": "2026-12-23T16:02:12.000Z"
     },
     {
       "source": "Ars Technica",
@@ -848,24 +880,6 @@
       "publishedAt": "2026-12-22T21:13:30.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "publishedAt": "2026-12-22T20:43:51.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "publishedAt": "2026-12-22T20:30:12.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -873,15 +887,6 @@
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "publishedAt": "2026-12-22T14:02:46.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1217,24 +1222,6 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1242,15 +1229,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "publishedAt": "2026-12-16T16:00:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
-      "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize cli…",
-      "publishedAt": "2026-12-16T14:56:00.000Z"
     },
     {
       "source": "OpenAI",
@@ -1262,15 +1240,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1278,15 +1247,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1314,33 +1274,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "publishedAt": "2026-12-15T14:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1379,15 +1312,6 @@
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1422,24 +1346,6 @@
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:20:38.000Z"
     },
     {
       "source": "Google AI",
