@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:27:47.478Z",
+  "updatedAt": "2026-12-27T23:31:24.016Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,26 +52,107 @@
       "category": "ai"
     }
   ],
-  "itemCount": 175,
+  "itemCount": 176,
   "errors": [],
   "items": [
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "summary": "19 points, 1 comments",
-      "publishedAt": "2026-12-27T18:46:34.000Z"
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "summary": "27 points, 10 comments",
+      "publishedAt": "2026-12-27T23:05:55.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
-      "link": "https://news.ycombinator.com/item?id=51076681",
-      "summary": "15 points, 15 comments",
-      "publishedAt": "2026-12-27T18:26:01.000Z"
+      "title": "My framework for AI-free game dev",
+      "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "summary": "21 points, 3 comments",
+      "publishedAt": "2026-12-27T22:34:42.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "publishedAt": "2026-12-27T22:15:00.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "publishedAt": "2026-12-27T22:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "link": "https://hackerdude.tech/vault/Anubis/",
+      "summary": "23 points, 3 comments",
+      "publishedAt": "2026-12-27T21:31:43.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "summary": "41 points, 35 comments",
+      "publishedAt": "2026-12-27T21:24:28.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Elizabeth Holmes has a new legal team",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "publishedAt": "2026-12-27T20:46:37.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "publishedAt": "2026-12-27T19:32:22.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary": "140 points, 75 comments",
+      "publishedAt": "2026-12-27T19:28:49.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "summary": "36 points, 6 comments",
+      "publishedAt": "2026-12-27T19:02:55.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "summary": "203 points, 75 comments",
+      "publishedAt": "2026-12-27T18:46:34.000Z"
     },
     {
       "source": "TechCrunch",
@@ -95,18 +176,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Windows 3.1 source code leaked",
-      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "summary": "36 points, 4 comments",
-      "publishedAt": "2026-12-27T16:58:30.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "summary": "183 points, 46 comments",
+      "summary": "410 points, 82 comments",
       "publishedAt": "2026-12-27T16:51:00.000Z"
     },
     {
@@ -115,7 +187,7 @@
       "category": "general",
       "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
       "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "summary": "22 points, 3 comments",
+      "summary": "67 points, 9 comments",
       "publishedAt": "2026-12-27T16:16:26.000Z"
     },
     {
@@ -133,7 +205,7 @@
       "category": "general",
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "summary": "120 points, 63 comments",
+      "summary": "203 points, 97 comments",
       "publishedAt": "2026-12-27T15:05:27.000Z"
     },
     {
@@ -142,7 +214,7 @@
       "category": "general",
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "291 points, 125 comments",
+      "summary": "804 points, 378 comments",
       "publishedAt": "2026-12-27T15:02:38.000Z"
     },
     {
@@ -178,7 +250,7 @@
       "category": "general",
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "link": "https://tinyapps.org/",
-      "summary": "214 points, 29 comments",
+      "summary": "293 points, 56 comments",
       "publishedAt": "2026-12-27T13:45:12.000Z"
     },
     {
@@ -187,17 +259,8 @@
       "category": "general",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "243 points, 170 comments",
+      "summary": "331 points, 255 comments",
       "publishedAt": "2026-12-27T13:29:24.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "link": "https://news.ycombinator.com/item?id=51073273",
-      "summary": "240 points, 265 comments",
-      "publishedAt": "2026-12-27T12:48:39.000Z"
     },
     {
       "source": "Simon Willison",
@@ -232,17 +295,8 @@
       "category": "general",
       "title": "New Collision Attacks on SHA-512",
       "link": "https://eprint.iacr.org/2026/3595",
-      "summary": "423 points, 141 comments",
+      "summary": "522 points, 164 comments",
       "publishedAt": "2026-12-27T11:10:56.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "summary": "206 points, 95 comments",
-      "publishedAt": "2026-12-27T10:48:46.000Z"
     },
     {
       "source": "Hacker News",
@@ -250,7 +304,7 @@
       "category": "general",
       "title": "Asahi Linux Progress Linux 7.4",
       "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "summary": "359 points, 147 comments",
+      "summary": "434 points, 178 comments",
       "publishedAt": "2026-12-27T10:13:54.000Z"
     },
     {
@@ -261,15 +315,6 @@
       "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone…",
       "publishedAt": "2026-12-27T10:05:56.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "summary": "237 points, 46 comments",
-      "publishedAt": "2026-12-27T06:48:48.000Z"
     },
     {
       "source": "TechCrunch",
@@ -297,15 +342,6 @@
       "link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered…",
       "publishedAt": "2026-12-26T20:19:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "summary": "520 points, 42 comments",
-      "publishedAt": "2026-12-26T20:01:22.000Z"
     },
     {
       "source": "TechCrunch",
@@ -398,6 +434,15 @@
       "publishedAt": "2026-12-25T15:45:33.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "MASS: Music Assistant Shelf Selector",
+      "link": "https://beyondtheveg.co.uk/mass/",
+      "summary": "8 points, 0 comments",
+      "publishedAt": "2026-12-25T15:25:04.000Z"
+    },
+    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -470,6 +515,15 @@
       "publishedAt": "2026-12-25T06:06:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "summary": "85 points, 26 comments",
+      "publishedAt": "2026-12-25T02:05:02.000Z"
+    },
+    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -486,6 +540,15 @@
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "publishedAt": "2026-12-24T22:32:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Frequency Modulation Synthesis",
+      "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+      "summary": "25 points, 0 comments",
+      "publishedAt": "2026-12-24T21:23:17.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -569,15 +632,6 @@
       "publishedAt": "2026-12-24T15:00:00.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "publishedAt": "2026-12-24T13:45:26.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -594,15 +648,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
       "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
       "publishedAt": "2026-12-24T13:00:41.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "link": "https://github.com/LewisOrton/tailremote",
-      "summary": "76 points, 26 comments",
-      "publishedAt": "2026-12-24T12:27:54.000Z"
     },
     {
       "source": "Ars Technica",
@@ -628,7 +673,7 @@
       "category": "general",
       "title": "I spent 4 days trying to fake a human mouse",
       "link": "https://sylvestre.dev/blog/human-mouse-movement",
-      "summary": "267 points, 72 comments",
+      "summary": "326 points, 94 comments",
       "publishedAt": "2026-12-24T10:27:21.000Z"
     },
     {
@@ -650,15 +695,6 @@
       "publishedAt": "2026-12-23T23:10:59.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "publishedAt": "2026-12-23T22:19:38.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -677,15 +713,6 @@
       "publishedAt": "2026-12-23T21:00:50.000Z"
     },
     {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standard…",
-      "publishedAt": "2026-12-23T19:27:01.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -693,15 +720,6 @@
       "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
       "publishedAt": "2026-12-23T19:00:10.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f…",
-      "publishedAt": "2026-12-23T18:51:10.000Z"
     },
     {
       "source": "Ars Technica",
@@ -754,7 +772,7 @@
       "category": "general",
       "title": "Predictive store forwarding on Zen 3",
       "link": "https://hexrat.cc/pages/blog/2026_12_23",
-      "summary": "18 points, 1 comments",
+      "summary": "46 points, 11 comments",
       "publishedAt": "2026-12-23T15:53:17.000Z"
     },
     {
@@ -819,15 +837,6 @@
       "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kum…",
       "publishedAt": "2026-12-23T09:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The Vindication of Ernst Mach?",
-      "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-      "summary": "3 points, 1 comments",
-      "publishedAt": "2026-12-23T05:39:38.000Z"
     },
     {
       "source": "OpenAI",
