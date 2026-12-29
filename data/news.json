@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:38:45.790Z",
+  "updatedAt": "2026-12-29T06:14:45.566Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -56,6 +56,132 @@
   "errors": [],
   "items": [
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "rm -rf /usr (2011)",
+      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "summary": "26 points, 3 comments",
+      "publishedAt": "2026-12-29T05:28:12.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Gratitude in the Time of Private Equity",
+      "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "summary": "23 points, 3 comments",
+      "publishedAt": "2026-12-29T03:48:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "link": "https://facebookresearch.github.io/DeFormer/",
+      "summary": "23 points, 4 comments",
+      "publishedAt": "2026-12-29T02:34:20.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "OpenRouter for Uncensored Models",
+      "link": "https://openuncensored.com",
+      "summary": "99 points, 52 comments",
+      "publishedAt": "2026-12-29T01:30:04.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Removing a fraud prevention test from Claude",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "summary": "315 points, 217 comments",
+      "publishedAt": "2026-12-29T01:18:53.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Humane",
+      "link": "https://www.yanirnulman.com/humane",
+      "summary": "139 points, 59 comments",
+      "publishedAt": "2026-12-29T01:13:50.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Inference Cooperative",
+      "link": "https://inference.coop/",
+      "summary": "62 points, 9 comments",
+      "publishedAt": "2026-12-29T00:18:46.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "summary": "177 points, 34 comments",
+      "publishedAt": "2026-12-28T22:13:22.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation…",
+      "publishedAt": "2026-12-28T21:24:37.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "publishedAt": "2026-12-28T21:06:04.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "summary": "853 points, 299 comments",
+      "publishedAt": "2026-12-28T20:36:56.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/",
+      "summary": "1509 points, 333 comments",
+      "publishedAt": "2026-12-28T20:36:07.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -70,26 +196,17 @@
       "category": "general",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "summary": "53 points, 11 comments",
+      "summary": "717 points, 344 comments",
       "publishedAt": "2026-12-28T20:16:25.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Tell HN: Read more \"noob\" stories and comments",
-      "link": "https://news.ycombinator.com/item?id=51093184",
-      "summary": "13 points, 7 comments",
-      "publishedAt": "2026-12-28T19:55:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
-      "link": "https://max.engineer/miyoo-flip-crpgs",
-      "summary": "14 points, 4 comments",
-      "publishedAt": "2026-12-28T19:48:43.000Z"
+      "title": "The Mind of a DeepSeek Engineer",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "summary": "446 points, 231 comments",
+      "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
       "source": "TechCrunch",
@@ -106,7 +223,7 @@
       "category": "general",
       "title": "What will enter the public domain in 2027?",
       "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "summary": "83 points, 13 comments",
+      "summary": "390 points, 119 comments",
       "publishedAt": "2026-12-28T19:39:32.000Z"
     },
     {
@@ -115,7 +232,7 @@
       "category": "general",
       "title": "Mosquito biting preferences at a large music festival",
       "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "summary": "21 points, 9 comments",
+      "summary": "159 points, 92 comments",
       "publishedAt": "2026-12-28T19:36:56.000Z"
     },
     {
@@ -135,15 +252,6 @@
       "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
       "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and ke…",
       "publishedAt": "2026-12-28T19:08:14.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "summary": "85 points, 17 comments",
-      "publishedAt": "2026-12-28T18:06:20.000Z"
     },
     {
       "source": "The Verge",
@@ -167,18 +275,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "File descriptors with strings attached",
-      "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-      "summary": "37 points, 6 comments",
-      "publishedAt": "2026-12-28T17:03:47.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Major breach of Ansible's official registry",
       "link": "https://lava.security/blog/ansible-galaxy-compromise",
-      "summary": "279 points, 64 comments",
+      "summary": "521 points, 136 comments",
       "publishedAt": "2026-12-28T17:00:54.000Z"
     },
     {
@@ -187,17 +286,8 @@
       "category": "general",
       "title": "Claymation with Three.js",
       "link": "https://github.com/fournarin/claymation",
-      "summary": "417 points, 81 comments",
+      "summary": "757 points, 132 comments",
       "publishedAt": "2026-12-28T16:52:49.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "summary": "181 points, 265 comments",
-      "publishedAt": "2026-12-28T16:47:41.000Z"
     },
     {
       "source": "Google AI",
@@ -225,15 +315,6 @@
       "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
       "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a Linke…",
       "publishedAt": "2026-12-28T15:46:39.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "QBasically",
-      "link": "https://www.qbasically.com/",
-      "summary": "150 points, 64 comments",
-      "publishedAt": "2026-12-28T15:40:59.000Z"
     },
     {
       "source": "The Verge",
@@ -290,24 +371,6 @@
       "publishedAt": "2026-12-28T14:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "OpenSSH 10.7",
-      "link": "https://www.openssh.org/releasenotes.html",
-      "summary": "439 points, 110 comments",
-      "publishedAt": "2026-12-28T13:41:43.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "summary": "229 points, 40 comments",
-      "publishedAt": "2026-12-28T13:07:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -324,24 +387,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next…",
       "publishedAt": "2026-12-28T13:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "summary": "159 points, 40 comments",
-      "publishedAt": "2026-12-28T12:43:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "summary": "1474 points, 459 comments",
-      "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
       "source": "The Verge",
@@ -383,19 +428,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "US launches airstrikes on Cuba",
-      "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "summary": "646 points, 1650 comments",
-      "publishedAt": "2026-12-28T07:39:31.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "summary": "2560 points, 696 comments",
-      "publishedAt": "2026-12-28T02:32:15.000Z"
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "link": "https://xorvoid.com/milk_and_cookies.html",
+      "summary": "8 points, 0 comments",
+      "publishedAt": "2026-12-28T09:13:51.000Z"
     },
     {
       "source": "TechCrunch",
@@ -414,6 +450,15 @@
       "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
       "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
       "publishedAt": "2026-12-27T22:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "DOS64SMP – x86-64 DOS Extender",
+      "link": "https://github.com/TheWhiteAmbit/dos64smp",
+      "summary": "42 points, 1 comments",
+      "publishedAt": "2026-12-27T21:19:58.000Z"
     },
     {
       "source": "TechCrunch",
@@ -524,6 +569,24 @@
       "publishedAt": "2026-12-27T10:05:56.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "link": "https://yespress.io/netbsd",
+      "summary": "40 points, 12 comments",
+      "publishedAt": "2026-12-27T08:02:30.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Lockfree Programming: A Mental Model",
+      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "summary": "107 points, 19 comments",
+      "publishedAt": "2026-12-27T02:22:32.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -551,15 +614,6 @@
       "publishedAt": "2026-12-26T20:19:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Biology won't fall to AI the way math did",
-      "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "summary": "28 points, 59 comments",
-      "publishedAt": "2026-12-26T19:49:28.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -567,24 +621,6 @@
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "publishedAt": "2026-12-26T18:25:12.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them…",
-      "publishedAt": "2026-12-26T16:00:00.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "publishedAt": "2026-12-26T15:00:00.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -603,24 +639,6 @@
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are ma…",
       "publishedAt": "2026-12-26T05:10:47.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
-      "link": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
-      "summary": "40 points, 6 comments",
-      "publishedAt": "2026-12-25T23:54:59.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "A look back at the European unicorns of 2026",
-      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "publishedAt": "2026-12-25T23:45:00.000Z"
     },
     {
       "source": "Simon Willison",
@@ -720,15 +738,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
       "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
       "publishedAt": "2026-12-24T13:00:41.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "summary": "175 points, 67 comments",
-      "publishedAt": "2026-12-24T12:23:51.000Z"
     },
     {
       "source": "Ars Technica",
@@ -837,15 +846,6 @@
       "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "publishedAt": "2026-12-23T16:01:07.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "publishedAt": "2026-12-23T15:34:47.000Z"
     },
     {
       "source": "Simon Willison",
