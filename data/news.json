@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:23:12.074Z",
+  "updatedAt": "2026-12-31T17:43:27.349Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,7 +52,7 @@
       "category": "ai"
     }
   ],
-  "itemCount": 161,
+  "itemCount": 158,
   "errors": [
     {
       "source": "Google DeepMind",
@@ -64,46 +64,217 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Request Your Claude Data",
-      "link": "https://declauding.org/",
-      "summary": "56 points, 1 comments",
-      "publishedAt": "2026-12-31T04:22:03.000Z"
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "link": "https://awfulaitools.com/blog",
+      "summary": "57 points, 22 comments",
+      "publishedAt": "2026-12-31T17:22:05.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "We live in a poorly written sci-fi movie",
-      "link": "https://galshaya.com/sci-fi",
-      "summary": "22 points, 2 comments",
-      "publishedAt": "2026-12-31T04:10:11.000Z"
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html",
+      "summary": "43 points, 3 comments",
+      "publishedAt": "2026-12-31T16:39:45.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "publishedAt": "2026-12-31T16:10:00.000Z"
+    },
+    {
+      "source": "TechCrunch",
+      "color": "#0aa860",
+      "category": "general",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "publishedAt": "2026-12-31T16:00:00.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Computer, Please",
-      "link": "https://computerplease.dev/",
-      "summary": "104 points, 39 comments",
-      "publishedAt": "2026-12-31T01:19:32.000Z"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "682 points, 277 comments",
+      "publishedAt": "2026-12-31T15:01:25.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is…",
+      "publishedAt": "2026-12-31T15:00:00.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "summary": "298 points, 79 comments",
-      "publishedAt": "2026-12-31T01:14:32.000Z"
+      "title": "Niri 26.12 Released",
+      "link": "https://lwn.net/Articles/1117144/",
+      "summary": "98 points, 42 comments",
+      "publishedAt": "2026-12-31T14:58:42.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "summary": "77 points, 33 comments",
-      "publishedAt": "2026-12-30T23:00:52.000Z"
+      "title": "Home Assistant, beyond the light switch",
+      "link": "https://dr-knz.net/ha/",
+      "summary": "74 points, 34 comments",
+      "publishedAt": "2026-12-31T14:51:14.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "summary": "159 points, 110 comments",
+      "publishedAt": "2026-12-31T14:48:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "summary": "127 points, 84 comments",
+      "publishedAt": "2026-12-31T14:04:36.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/",
+      "summary": "105 points, 68 comments",
+      "publishedAt": "2026-12-31T13:55:13.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "publishedAt": "2026-12-31T13:00:55.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "2026: a year in art on The Verge",
+      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a…",
+      "publishedAt": "2026-12-31T13:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Goodbye EC-256",
+      "link": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "summary": "54 points, 25 comments",
+      "publishedAt": "2026-12-31T12:59:39.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "179 points, 31 comments",
+      "publishedAt": "2026-12-31T12:15:39.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "The best cars Ars Technica drove in 2026",
+      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "publishedAt": "2026-12-31T12:00:03.000Z"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne…",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M…",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763",
+      "summary": "483 points, 174 comments",
+      "publishedAt": "2026-12-31T10:11:24.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "ARTEX attacks and how to stop them",
+      "link": "https://stopartex.com/ttps",
+      "summary": "132 points, 72 comments",
+      "publishedAt": "2026-12-31T09:42:04.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "1152 points, 402 comments",
+      "publishedAt": "2026-12-31T08:50:46.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "link": "https://github.com/sunmodza/picgrep",
+      "summary": "150 points, 33 comments",
+      "publishedAt": "2026-12-31T07:55:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "summary": "195 points, 60 comments",
+      "publishedAt": "2026-12-31T07:49:12.000Z"
     },
     {
       "source": "The Verge",
@@ -118,28 +289,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "summary": "451 points, 292 comments",
+      "summary": "673 points, 424 comments",
       "publishedAt": "2026-12-30T22:47:32.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Running Windows NT on a PlayStation 2",
-      "link": "https://rgsilva.com/blog/ps2-nt/",
-      "summary": "66 points, 44 comments",
-      "publishedAt": "2026-12-30T22:37:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "summary": "140 points, 44 comments",
-      "publishedAt": "2026-12-30T22:09:49.000Z"
     },
     {
       "source": "Ars Technica",
@@ -160,24 +313,6 @@
       "publishedAt": "2026-12-30T20:12:33.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "RSS is the modern web at a more sensible pace",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "summary": "368 points, 141 comments",
-      "publishedAt": "2026-12-30T20:12:23.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "summary": "75 points, 28 comments",
-      "publishedAt": "2026-12-30T18:58:40.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -196,15 +331,6 @@
       "publishedAt": "2026-12-30T18:25:25.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Down the USB-C rabbit hole",
-      "link": "https://chuck.is/usb-c/",
-      "summary": "371 points, 225 comments",
-      "publishedAt": "2026-12-30T17:21:28.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -214,15 +340,6 @@
       "publishedAt": "2026-12-30T17:05:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "summary": "1027 points, 480 comments",
-      "publishedAt": "2026-12-30T16:50:14.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -230,33 +347,6 @@
       "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
       "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
       "publishedAt": "2026-12-30T16:45:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "summary": "283 points, 127 comments",
-      "publishedAt": "2026-12-30T16:38:42.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "summary": "882 points, 190 comments",
-      "publishedAt": "2026-12-30T16:38:29.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md",
-      "summary": "471 points, 145 comments",
-      "publishedAt": "2026-12-30T16:34:35.000Z"
     },
     {
       "source": "TechCrunch",
@@ -295,6 +385,15 @@
       "publishedAt": "2026-12-30T15:00:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "link": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "summary": "72 points, 68 comments",
+      "publishedAt": "2026-12-30T14:51:36.000Z"
+    },
+    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -302,6 +401,15 @@
       "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t…",
       "publishedAt": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "link": "https://github.com/pgmesa/raxis",
+      "summary": "9 points, 0 comments",
+      "publishedAt": "2026-12-30T14:05:21.000Z"
     },
     {
       "source": "The Verge",
@@ -358,22 +466,13 @@
       "publishedAt": "2026-12-30T12:00:00.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat…",
-      "publishedAt": "2026-12-30T11:00:48.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Why I love Julia",
-      "link": "https://blog.ofdisorder.de/blogs/006.html",
-      "summary": "102 points, 45 comments",
-      "publishedAt": "2026-12-30T09:22:20.000Z"
+      "source": "InfoQ AI/ML",
+      "color": "#7b3fe4",
+      "category": "ai",
+      "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+      "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, Roc…",
+      "publishedAt": "2026-12-30T11:00:00.000Z"
     },
     {
       "source": "Simon Willison",
@@ -403,15 +502,6 @@
       "publishedAt": "2026-12-30T00:02:26.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "summary": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week sudd…",
-      "publishedAt": "2026-12-29T23:24:45.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -419,15 +509,6 @@
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "publishedAt": "2026-12-29T23:23:56.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup…",
-      "publishedAt": "2026-12-29T22:44:41.000Z"
     },
     {
       "source": "Ars Technica",
@@ -455,15 +536,6 @@
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "publishedAt": "2026-12-29T20:15:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Rig the Slot Machine",
-      "link": "https://michaelshi.me/blog/rig-the-slot-machine",
-      "summary": "7 points, 1 comments",
-      "publishedAt": "2026-12-29T20:11:55.000Z"
     },
     {
       "source": "TechCrunch",
@@ -529,6 +601,15 @@
       "publishedAt": "2026-12-29T15:45:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Nice Plaintext Formats",
+      "link": "https://aartaka.me/plaintext-formats.html",
+      "summary": "55 points, 18 comments",
+      "publishedAt": "2026-12-29T15:18:35.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -559,10 +640,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "link": "https://github.com/dndx/phantun",
-      "summary": "15 points, 1 comments",
-      "publishedAt": "2026-12-29T14:27:01.000Z"
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "summary": "61 points, 27 comments",
+      "publishedAt": "2026-12-29T13:33:18.000Z"
     },
     {
       "source": "Ars Technica",
@@ -601,15 +682,6 @@
       "publishedAt": "2026-12-28T22:30:28.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "summary": "75 points, 10 comments",
-      "publishedAt": "2026-12-28T22:04:32.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -635,24 +707,6 @@
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
       "publishedAt": "2026-12-28T21:06:04.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "publishedAt": "2026-12-28T20:33:01.000Z"
-    },
-    {
-      "source": "TechCrunch",
-      "color": "#0aa860",
-      "category": "general",
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-      "publishedAt": "2026-12-28T19:41:10.000Z"
     },
     {
       "source": "Ars Technica",
@@ -716,15 +770,6 @@
       "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
       "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
       "publishedAt": "2026-12-28T12:00:05.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "What's Under VLC's Santa Hat?",
-      "link": "https://priyavr.at/blog/vlc-santa-hat/",
-      "summary": "39 points, 17 comments",
-      "publishedAt": "2026-12-28T04:06:03.000Z"
     },
     {
       "source": "Simon Willison",
@@ -869,24 +914,6 @@
       "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "summary": "Watching Earth from spacecraft to understand what living planets look like.",
       "publishedAt": "2026-12-24T15:00:23.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "publishedAt": "2026-12-24T13:00:41.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "publishedAt": "2026-12-24T12:00:10.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1105,24 +1132,6 @@
       "publishedAt": "2026-12-21T00:00:00.000Z"
     },
     {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-      "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says Git…",
-      "publishedAt": "2026-12-20T18:00:00.000Z"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "color": "#7b3fe4",
-      "category": "ai",
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to rea…",
-      "publishedAt": "2026-12-19T14:17:00.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1292,42 +1301,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "publishedAt": "2026-12-15T14:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "New updates to SynthID Detector",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
       "source": "Anthropic",
