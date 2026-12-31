@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:05:10.366Z",
+  "updatedAt": "2026-12-31T05:23:12.074Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,9 +52,104 @@
       "category": "ai"
     }
   ],
-  "itemCount": 172,
-  "errors": [],
+  "itemCount": 161,
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    }
+  ],
   "items": [
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Request Your Claude Data",
+      "link": "https://declauding.org/",
+      "summary": "56 points, 1 comments",
+      "publishedAt": "2026-12-31T04:22:03.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "We live in a poorly written sci-fi movie",
+      "link": "https://galshaya.com/sci-fi",
+      "summary": "22 points, 2 comments",
+      "publishedAt": "2026-12-31T04:10:11.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
+      "summary": "104 points, 39 comments",
+      "publishedAt": "2026-12-31T01:19:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "summary": "298 points, 79 comments",
+      "publishedAt": "2026-12-31T01:14:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "summary": "77 points, 33 comments",
+      "publishedAt": "2026-12-30T23:00:52.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "summary": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter i…",
+      "publishedAt": "2026-12-30T22:59:07.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "451 points, 292 comments",
+      "publishedAt": "2026-12-30T22:47:32.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "summary": "66 points, 44 comments",
+      "publishedAt": "2026-12-30T22:37:27.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "summary": "140 points, 44 comments",
+      "publishedAt": "2026-12-30T22:09:49.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "publishedAt": "2026-12-30T21:07:58.000Z"
+    },
     {
       "source": "Ars Technica",
       "color": "#ff4e00",
@@ -68,55 +163,19 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "RSS is the best social media network/platform/protocol",
+      "title": "RSS is the modern web at a more sensible pace",
       "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "summary": "84 points, 28 comments",
+      "summary": "368 points, 141 comments",
       "publishedAt": "2026-12-30T20:12:23.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Terminal Graphics Kit",
-      "link": "https://www.tgk.dev/",
-      "summary": "14 points, 8 comments",
-      "publishedAt": "2026-12-30T19:51:05.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "link": "https://massr.net/maths/two-synthetic-rh/",
-      "summary": "24 points, 12 comments",
-      "publishedAt": "2026-12-30T19:38:51.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Past Imperfect: The art of telling the full story",
-      "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "summary": "18 points, 4 comments",
-      "publishedAt": "2026-12-30T19:22:42.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "summary": "20 points, 8 comments",
-      "publishedAt": "2026-12-30T19:16:35.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "My Dinner with Rasputin (1924)",
-      "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "summary": "22 points, 2 comments",
-      "publishedAt": "2026-12-30T19:16:23.000Z"
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "summary": "75 points, 28 comments",
+      "publishedAt": "2026-12-30T18:58:40.000Z"
     },
     {
       "source": "TechCrunch",
@@ -140,36 +199,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Hollowing out the entirety of society and economy",
-      "link": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-      "summary": "69 points, 20 comments",
-      "publishedAt": "2026-12-30T18:10:57.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "295 points, 192 comments",
-      "publishedAt": "2026-12-30T18:09:34.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "summary": "147 points, 47 comments",
-      "publishedAt": "2026-12-30T17:30:17.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Down the USB-C rabbit hole",
       "link": "https://chuck.is/usb-c/",
-      "summary": "215 points, 122 comments",
+      "summary": "371 points, 225 comments",
       "publishedAt": "2026-12-30T17:21:28.000Z"
     },
     {
@@ -187,7 +219,7 @@
       "category": "general",
       "title": "Ladybird is now available for Windows",
       "link": "https://ladybird.org/posts/windows-alpha/",
-      "summary": "642 points, 301 comments",
+      "summary": "1027 points, 480 comments",
       "publishedAt": "2026-12-30T16:50:14.000Z"
     },
     {
@@ -203,9 +235,18 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "summary": "283 points, 127 comments",
+      "publishedAt": "2026-12-30T16:38:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/",
-      "summary": "447 points, 89 comments",
+      "summary": "882 points, 190 comments",
       "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
@@ -214,7 +255,7 @@
       "category": "general",
       "title": "Shrooms.md – recreational drugs for your agent",
       "link": "https://github.com/xraymemory/shrooms.md",
-      "summary": "235 points, 73 comments",
+      "summary": "471 points, 145 comments",
       "publishedAt": "2026-12-30T16:34:35.000Z"
     },
     {
@@ -263,15 +304,6 @@
       "publishedAt": "2026-12-30T14:28:47.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "summary": "421 points, 228 comments",
-      "publishedAt": "2026-12-30T14:15:09.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -279,15 +311,6 @@
       "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
       "summary": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge Ihave never been a big fan of color E Ink displays. I love artwork and photographs with ri…",
       "publishedAt": "2026-12-30T14:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "summary": "157 points, 43 comments",
-      "publishedAt": "2026-12-30T13:37:33.000Z"
     },
     {
       "source": "Ars Technica",
@@ -347,10 +370,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "A list of websites that are closed for the holidays",
-      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "summary": "343 points, 203 comments",
-      "publishedAt": "2026-12-30T10:37:45.000Z"
+      "title": "Why I love Julia",
+      "link": "https://blog.ofdisorder.de/blogs/006.html",
+      "summary": "102 points, 45 comments",
+      "publishedAt": "2026-12-30T09:22:20.000Z"
     },
     {
       "source": "Simon Willison",
@@ -434,6 +457,15 @@
       "publishedAt": "2026-12-29T20:15:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Rig the Slot Machine",
+      "link": "https://michaelshi.me/blog/rig-the-slot-machine",
+      "summary": "7 points, 1 comments",
+      "publishedAt": "2026-12-29T20:11:55.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -459,15 +491,6 @@
       "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By…",
       "publishedAt": "2026-12-29T18:06:00.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-…",
-      "publishedAt": "2026-12-29T16:30:00.000Z"
     },
     {
       "source": "TechCrunch",
@@ -533,6 +556,15 @@
       "publishedAt": "2026-12-29T15:00:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "link": "https://github.com/dndx/phantun",
+      "summary": "15 points, 1 comments",
+      "publishedAt": "2026-12-29T14:27:01.000Z"
+    },
+    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -560,15 +592,6 @@
       "publishedAt": "2026-12-29T11:00:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
-      "link": "https://dreamstation.systems/personal/win83names.html",
-      "summary": "38 points, 11 comments",
-      "publishedAt": "2026-12-29T01:24:31.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -576,6 +599,15 @@
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "summary": "75 points, 10 comments",
+      "publishedAt": "2026-12-28T22:04:32.000Z"
     },
     {
       "source": "TechCrunch",
@@ -641,15 +673,6 @@
       "publishedAt": "2026-12-28T17:05:07.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "link": "https://news.ycombinator.com/item?id=51090202",
-      "summary": "1016 points, 690 comments",
-      "publishedAt": "2026-12-28T16:44:20.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -698,28 +721,10 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "summary": "151 points, 102 comments",
-      "publishedAt": "2026-12-27T20:21:44.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "summary": "142 points, 43 comments",
-      "publishedAt": "2026-12-27T17:39:29.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "",
-      "publishedAt": "2026-12-27T14:50:31.000Z"
+      "title": "What's Under VLC's Santa Hat?",
+      "link": "https://priyavr.at/blog/vlc-santa-hat/",
+      "summary": "39 points, 17 comments",
+      "publishedAt": "2026-12-28T04:06:03.000Z"
     },
     {
       "source": "Simon Willison",
@@ -902,15 +907,6 @@
       "publishedAt": "2026-12-23T23:55:15.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "publishedAt": "2026-12-23T23:10:59.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -999,15 +995,6 @@
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "publishedAt": "2026-12-22T14:02:46.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1253,24 +1240,6 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "publishedAt": "2026-12-16T20:03:38.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:00:35.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1289,15 +1258,6 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "summary": "",
-      "publishedAt": "2026-12-15T18:01:30.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1305,15 +1265,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1341,33 +1292,6 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "publishedAt": "2026-12-15T14:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "publishedAt": "2026-12-15T09:55:26.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T14:59:34.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:06:40.000Z"
     },
     {
       "source": "Google AI",
@@ -1404,24 +1328,6 @@
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "publishedAt": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "color": "#3762e2",
-      "category": "ai",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "publishedAt": "2026-12-10T13:59:25.000Z"
-    },
-    {
-      "source": "Google AI",
-      "color": "#4285f4",
-      "category": "ai",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "publishedAt": "2026-12-09T22:30:00.000Z"
     },
     {
       "source": "Anthropic",
