@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:14:08.746Z",
+  "updatedAt": "2027-01-01T13:26:33.597Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,17 +52,125 @@
       "category": "ai"
     }
   ],
-  "itemCount": 165,
+  "itemCount": 166,
   "errors": [],
   "items": [
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "The $25B Eigenvector [pdf]",
-      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "summary": "24 points, 5 comments",
-      "publishedAt": "2027-01-01T00:33:49.000Z"
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "16 points, 15 comments",
+      "publishedAt": "2027-01-01T13:04:49.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "source": "The Verge",
+      "color": "#fa4616",
+      "category": "general",
+      "title": "What to expect at CES 2027",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding fl…",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "24 points, 3 comments",
+      "publishedAt": "2027-01-01T12:46:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "How not to release historic source code",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "summary": "20 points, 3 comments",
+      "publishedAt": "2027-01-01T12:23:28.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "60 points, 39 comments",
+      "publishedAt": "2027-01-01T12:02:37.000Z"
+    },
+    {
+      "source": "Ars Technica",
+      "color": "#ff4e00",
+      "category": "general",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "publishedAt": "2027-01-01T12:00:59.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "link": "https://vnymay.github.io/Manicule/",
+      "summary": "19 points, 6 comments",
+      "publishedAt": "2027-01-01T11:50:41.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "summary": "141 points, 35 comments",
+      "publishedAt": "2027-01-01T08:13:18.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "summary": "600 points, 140 comments",
+      "publishedAt": "2027-01-01T07:21:10.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "275 points, 87 comments",
+      "publishedAt": "2027-01-01T05:54:22.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and…",
+      "publishedAt": "2027-01-01T01:39:12.000Z"
     },
     {
       "source": "TechCrunch",
@@ -83,15 +191,6 @@
       "publishedAt": "2026-12-31T23:47:39.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "What Do People Do All Day?",
-      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "summary": "86 points, 24 comments",
-      "publishedAt": "2026-12-31T23:45:18.000Z"
-    },
-    {
       "source": "Simon Willison",
       "color": "#b3541e",
       "category": "ai",
@@ -104,27 +203,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Plaud – Cybersecurity Incident",
-      "link": "https://security.plaud.ai/notice",
-      "summary": "24 points, 6 comments",
-      "publishedAt": "2026-12-31T23:32:05.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Firecracker for macOS",
-      "link": "https://github.com/exoharness/firecracker-macos",
-      "summary": "9 points, 0 comments",
-      "publishedAt": "2026-12-31T23:20:07.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "link": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "219 points, 144 comments",
+      "summary": "732 points, 540 comments",
       "publishedAt": "2026-12-31T22:33:02.000Z"
     },
     {
@@ -133,71 +214,17 @@
       "category": "general",
       "title": "Open Problems in History",
       "link": "https://historyproblems.com/about",
-      "summary": "74 points, 30 comments",
+      "summary": "187 points, 51 comments",
       "publishedAt": "2026-12-31T22:28:34.000Z"
     },
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "summary": "63 points, 3 comments",
-      "publishedAt": "2026-12-31T22:13:04.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "119 points, 82 comments",
-      "publishedAt": "2026-12-31T22:05:10.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "link": "https://news.ycombinator.com/item?id=51139409",
-      "summary": "109 points, 58 comments",
-      "publishedAt": "2026-12-31T22:05:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "summary": "27 points, 7 comments",
-      "publishedAt": "2026-12-31T22:05:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Fil-C Forks",
-      "link": "https://fil-c.org/forks",
-      "summary": "75 points, 3 comments",
-      "publishedAt": "2026-12-31T21:41:33.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "No One Knows What's Coming",
-      "link": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "summary": "114 points, 70 comments",
-      "publishedAt": "2026-12-31T21:00:27.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "summary": "663 points, 466 comments",
-      "publishedAt": "2026-12-31T20:43:39.000Z"
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "summary": "132 points, 21 comments",
+      "publishedAt": "2026-12-31T21:37:17.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -230,9 +257,36 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "summary": "710 points, 158 comments",
+      "publishedAt": "2026-12-31T19:19:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": "192 points, 237 comments",
+      "publishedAt": "2026-12-31T19:00:02.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Bliss lies on the other side of boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": "178 points, 31 comments",
+      "publishedAt": "2026-12-31T18:36:08.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "link": "https://river.ai/river-1-base",
-      "summary": "549 points, 129 comments",
+      "summary": "924 points, 233 comments",
       "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
@@ -254,15 +308,6 @@
       "publishedAt": "2026-12-31T18:13:23.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "summary": "631 points, 532 comments",
-      "publishedAt": "2026-12-31T16:22:24.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -272,15 +317,6 @@
       "publishedAt": "2026-12-31T16:10:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "link": "https://alexalejandre.com/interviews/doug-moen/",
-      "summary": "29 points, 2 comments",
-      "publishedAt": "2026-12-31T16:03:25.000Z"
-    },
-    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -288,15 +324,6 @@
       "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
       "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
       "publishedAt": "2026-12-31T16:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "summary": "1301 points, 463 comments",
-      "publishedAt": "2026-12-31T15:01:25.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -360,6 +387,15 @@
       "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M…",
       "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "link": "https://github.com/RoanBrand/espix",
+      "summary": "101 points, 23 comments",
+      "publishedAt": "2026-12-31T05:17:39.000Z"
     },
     {
       "source": "The Verge",
@@ -470,15 +506,6 @@
       "publishedAt": "2026-12-30T14:28:47.000Z"
     },
     {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "summary": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge Ihave never been a big fan of color E Ink displays. I love artwork and photographs with ri…",
-      "publishedAt": "2026-12-30T14:00:00.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -486,15 +513,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
       "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
       "publishedAt": "2026-12-30T13:00:27.000Z"
-    },
-    {
-      "source": "The Verge",
-      "color": "#fa4616",
-      "category": "general",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch…",
-      "publishedAt": "2026-12-30T13:00:00.000Z"
     },
     {
       "source": "Simon Willison",
@@ -522,6 +540,24 @@
       "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, Roc…",
       "publishedAt": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Lisp Interpreter in SQL (2025)",
+      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "summary": "13 points, 0 comments",
+      "publishedAt": "2026-12-30T05:17:55.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "summary": "102 points, 30 comments",
+      "publishedAt": "2026-12-30T04:35:53.000Z"
     },
     {
       "source": "Simon Willison",
@@ -560,15 +596,6 @@
       "publishedAt": "2026-12-29T23:23:56.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-      "link": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-      "summary": "37 points, 4 comments",
-      "publishedAt": "2026-12-29T21:27:10.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -603,6 +630,15 @@
       "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
       "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it…",
       "publishedAt": "2026-12-29T19:44:30.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "\"Read Kierkegaard. And Flush.\"",
+      "link": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "summary": "51 points, 17 comments",
+      "publishedAt": "2026-12-29T19:37:40.000Z"
     },
     {
       "source": "Ars Technica",
@@ -659,15 +695,6 @@
       "publishedAt": "2026-12-29T15:45:00.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "link": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "summary": "40 points, 10 comments",
-      "publishedAt": "2026-12-29T15:33:06.000Z"
-    },
-    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -711,6 +738,15 @@
       "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
       "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rew…",
       "publishedAt": "2026-12-29T11:00:00.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "link": "https://arxiv.org/abs/2404.18603",
+      "summary": "14 points, 0 comments",
+      "publishedAt": "2026-12-29T08:24:01.000Z"
     },
     {
       "source": "Ars Technica",
@@ -920,24 +956,6 @@
       "publishedAt": "2026-12-24T21:00:00.000Z"
     },
     {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "publishedAt": "2026-12-24T18:44:38.000Z"
-    },
-    {
-      "source": "Ars Technica",
-      "color": "#ff4e00",
-      "category": "general",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "publishedAt": "2026-12-24T15:00:23.000Z"
-    },
-    {
       "source": "InfoQ AI/ML",
       "color": "#7b3fe4",
       "category": "ai",
@@ -1026,15 +1044,6 @@
       "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "publishedAt": "2026-12-22T23:53:09.000Z"
-    },
-    {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "asgi-gzip 0.4",
-      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implement…",
-      "publishedAt": "2026-12-22T23:49:26.000Z"
     },
     {
       "source": "OpenAI",
