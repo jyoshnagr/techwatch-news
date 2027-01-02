@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:10:25.530Z",
+  "updatedAt": "2027-01-02T16:47:29.111Z",
   "sources": [
     {
       "name": "OpenAI",
@@ -52,22 +52,107 @@
       "category": "ai"
     }
   ],
-  "itemCount": 157,
-  "errors": [
-    {
-      "source": "Google DeepMind",
-      "error": "Error: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    }
-  ],
+  "itemCount": 164,
+  "errors": [],
   "items": [
     {
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "summary": "4 points, 0 comments",
-      "publishedAt": "2027-01-02T04:43:15.000Z"
+      "title": "AI doesn't seem to have lifted productivity",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "summary": "5 points, 0 comments",
+      "publishedAt": "2027-01-02T16:32:42.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "link": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "summary": "114 points, 24 comments",
+      "publishedAt": "2027-01-02T15:42:35.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "link": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "summary": "52 points, 43 comments",
+      "publishedAt": "2027-01-02T15:19:13.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+      "summary": "60 points, 37 comments",
+      "publishedAt": "2027-01-02T14:31:53.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "The Death of the Screen, for the Better",
+      "link": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+      "summary": "25 points, 31 comments",
+      "publishedAt": "2027-01-02T14:11:25.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "CP/M 2.2 on Physical Hardware",
+      "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "summary": "17 points, 2 comments",
+      "publishedAt": "2027-01-02T14:10:34.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "summary": "201 points, 54 comments",
+      "publishedAt": "2027-01-02T13:29:44.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "link": "https://42-decks.vercel.app/",
+      "summary": "278 points, 99 comments",
+      "publishedAt": "2027-01-02T12:08:03.000Z"
+    },
+    {
+      "source": "Simon Willison",
+      "color": "#b3541e",
+      "category": "ai",
+      "title": "No more trivial problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagi…",
+      "publishedAt": "2027-01-02T09:01:52.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "link": "https://font.subf.dev/?v=8",
+      "summary": "208 points, 60 comments",
+      "publishedAt": "2027-01-02T08:15:53.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "summary": "629 points, 236 comments",
+      "publishedAt": "2027-01-02T05:49:21.000Z"
     },
     {
       "source": "Hacker News",
@@ -75,7 +160,7 @@
       "category": "general",
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "link": "https://ghost.hack.build",
-      "summary": "16 points, 3 comments",
+      "summary": "290 points, 96 comments",
       "publishedAt": "2027-01-02T04:13:42.000Z"
     },
     {
@@ -84,26 +169,8 @@
       "category": "general",
       "title": "Stewart Brand has died",
       "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "summary": "224 points, 35 comments",
+      "summary": "794 points, 146 comments",
       "publishedAt": "2027-01-02T02:42:33.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "link": "https://www.petervijeh.com/projects/iran-strike",
-      "summary": "184 points, 95 comments",
-      "publishedAt": "2027-01-02T01:59:26.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "OpenAudible has been discontinued",
-      "link": "https://openaudible.org/",
-      "summary": "59 points, 29 comments",
-      "publishedAt": "2027-01-02T00:52:42.000Z"
     },
     {
       "source": "Simon Willison",
@@ -115,15 +182,6 @@
       "publishedAt": "2027-01-01T23:58:18.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "summary": "81 points, 130 comments",
-      "publishedAt": "2027-01-01T22:25:11.000Z"
-    },
-    {
       "source": "The Verge",
       "color": "#fa4616",
       "category": "general",
@@ -133,24 +191,6 @@
       "publishedAt": "2027-01-01T21:08:31.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "summary": "181 points, 31 comments",
-      "publishedAt": "2027-01-01T20:54:03.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "summary": "192 points, 62 comments",
-      "publishedAt": "2027-01-01T20:14:16.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -158,15 +198,6 @@
       "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
       "publishedAt": "2027-01-01T19:01:50.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "link": "https://news.ycombinator.com/item?id=51150413",
-      "summary": "365 points, 93 comments",
-      "publishedAt": "2027-01-01T18:48:35.000Z"
     },
     {
       "source": "The Verge",
@@ -185,15 +216,6 @@
       "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "publishedAt": "2027-01-01T18:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/",
-      "summary": "745 points, 243 comments",
-      "publishedAt": "2027-01-01T17:06:58.000Z"
     },
     {
       "source": "Ars Technica",
@@ -235,27 +257,9 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "summary": "535 points, 482 comments",
-      "publishedAt": "2027-01-01T15:43:02.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "The frustrations of Show HN in the AI age",
-      "link": "https://timjansen.id/p/feed/post/21",
-      "summary": "333 points, 200 comments",
-      "publishedAt": "2027-01-01T15:42:20.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "link": "https://news.ycombinator.com/item?id=51147014",
-      "summary": "413 points, 371 comments",
+      "summary": "694 points, 607 comments",
       "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
@@ -275,24 +279,6 @@
       "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
       "summary": "Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. Thi…",
       "publishedAt": "2027-01-01T14:00:00.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "link": "https://ooopsie.dev/",
-      "summary": "199 points, 99 comments",
-      "publishedAt": "2027-01-01T13:29:19.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "link": "https://news.ycombinator.com/item?id=51146328",
-      "summary": "470 points, 962 comments",
-      "publishedAt": "2027-01-01T13:04:49.000Z"
     },
     {
       "source": "The Verge",
@@ -329,15 +315,6 @@
       "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "publishedAt": "2027-01-01T12:00:59.000Z"
-    },
-    {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Ask HN: What hidden gems did you ship in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51144935",
-      "summary": "121 points, 291 comments",
-      "publishedAt": "2027-01-01T10:08:26.000Z"
     },
     {
       "source": "Simon Willison",
@@ -505,10 +482,19 @@
       "source": "Hacker News",
       "color": "#ff6600",
       "category": "general",
-      "title": "Turn your Mermaid architecture into claymotion",
-      "link": "https://suvirbhargav.github.io/claymaid/",
-      "summary": "57 points, 7 comments",
-      "publishedAt": "2026-12-31T08:43:21.000Z"
+      "title": "My 250-kilowatt home radar system",
+      "link": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "summary": "251 points, 36 comments",
+      "publishedAt": "2026-12-30T23:56:19.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Amazon loads its lorries onto trains to cross the Alps",
+      "link": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
+      "summary": "31 points, 5 comments",
+      "publishedAt": "2026-12-30T22:20:21.000Z"
     },
     {
       "source": "Ars Technica",
@@ -518,6 +504,15 @@
       "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
       "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
       "publishedAt": "2026-12-30T21:07:58.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Toronto Subway (Typeface)",
+      "link": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+      "summary": "50 points, 9 comments",
+      "publishedAt": "2026-12-30T20:33:37.000Z"
     },
     {
       "source": "Ars Technica",
@@ -534,7 +529,7 @@
       "category": "general",
       "title": "3D printing: How we print our own server parts",
       "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "summary": "6 points, 1 comments",
+      "summary": "243 points, 116 comments",
       "publishedAt": "2026-12-30T18:55:50.000Z"
     },
     {
@@ -565,6 +560,15 @@
       "publishedAt": "2026-12-30T16:45:00.000Z"
     },
     {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Fonts Can Do What?",
+      "link": "https://techiavellian.com/fonts-can-do-what",
+      "summary": "86 points, 23 comments",
+      "publishedAt": "2026-12-30T16:18:18.000Z"
+    },
+    {
       "source": "TechCrunch",
       "color": "#0aa860",
       "category": "general",
@@ -572,6 +576,15 @@
       "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
       "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
       "publishedAt": "2026-12-30T15:43:18.000Z"
+    },
+    {
+      "source": "Hacker News",
+      "color": "#ff6600",
+      "category": "general",
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "link": "https://hellojomp.com/sdf/",
+      "summary": "45 points, 6 comments",
+      "publishedAt": "2026-12-30T15:30:57.000Z"
     },
     {
       "source": "TechCrunch",
@@ -799,15 +812,6 @@
       "publishedAt": "2026-12-28T19:35:02.000Z"
     },
     {
-      "source": "Hacker News",
-      "color": "#ff6600",
-      "category": "general",
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "summary": "179 points, 47 comments",
-      "publishedAt": "2026-12-28T19:09:21.000Z"
-    },
-    {
       "source": "Ars Technica",
       "color": "#ff4e00",
       "category": "general",
@@ -833,6 +837,15 @@
       "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
       "publishedAt": "2026-12-28T15:13:05.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "publishedAt": "2026-12-27T14:50:31.000Z"
     },
     {
       "source": "Simon Willison",
@@ -1024,15 +1037,6 @@
       "publishedAt": "2026-12-22T23:58:27.000Z"
     },
     {
-      "source": "Simon Willison",
-      "color": "#b3541e",
-      "category": "ai",
-      "title": "datasette-export-database 0.3a3",
-      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another proje…",
-      "publishedAt": "2026-12-22T23:57:20.000Z"
-    },
-    {
       "source": "OpenAI",
       "color": "#10a37f",
       "category": "ai",
@@ -1040,6 +1044,15 @@
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46.000Z"
     },
     {
       "source": "InfoQ AI/ML",
@@ -1240,6 +1253,24 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1258,6 +1289,15 @@
       "publishedAt": "2026-12-16T00:00:00.000Z"
     },
     {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "publishedAt": "2026-12-15T18:01:30.000Z"
+    },
+    {
       "source": "Google AI",
       "color": "#4285f4",
       "category": "ai",
@@ -1265,6 +1305,15 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "publishedAt": "2026-12-15T17:53:30.000Z"
     },
     {
       "source": "Google AI",
@@ -1292,6 +1341,15 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "color": "#3762e2",
+      "category": "ai",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:55:26.000Z"
     },
     {
       "source": "Anthropic",
